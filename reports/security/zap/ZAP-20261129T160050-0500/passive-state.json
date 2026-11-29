@@ -1,0 +1,17 @@
+{
+  "mode": {
+    "mode": "safe"
+  },
+  "active_scans": {
+    "scans": []
+  },
+  "spider_scans": {
+    "scans": []
+  },
+  "ajax_spider": {
+    "status": "stopped"
+  },
+  "passive_queue_final": {
+    "recordsToScan": "0"
+  }
+}

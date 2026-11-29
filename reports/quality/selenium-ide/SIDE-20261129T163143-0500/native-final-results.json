@@ -1,0 +1,116 @@
+{
+  "status": "idle",
+  "results": {
+    "86e1f09b-1110-5b2f-9c62-176970976236": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assert",
+        "target": "observedPath",
+        "value": "/register",
+        "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c"
+      }
+    },
+    "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assert",
+        "target": "observedPath",
+        "value": "/register",
+        "id": "cedd7300-5d07-5bd5-befe-847e49bec491"
+      }
+    },
+    "52b03e06-b5e8-50d9-959b-025a2d1ce90a": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assertValue",
+        "target": "css=input[name=\"email\"]",
+        "value": "side.consultoria@example.invalid",
+        "id": "5c1ed52a-d4e8-5e82-b154-8d04448c9eab"
+      }
+    },
+    "d9b79d4a-026d-5834-afc1-02fa037e53fa": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assertValue",
+        "target": "css=input[name=\"confirmPassword\"]",
+        "value": "Negativa8B",
+        "id": "d84133ef-85cf-5dba-bbd9-2fe6240181bc"
+      }
+    },
+    "2bde6fa0-6348-5fac-a8fc-60daca86fde3": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assert",
+        "target": "observedPath",
+        "value": "/contact",
+        "id": "f77dd610-491c-551a-b854-6c954c148330"
+      }
+    },
+    "dee2d26d-c701-5f77-bfba-6cac5182618c": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assert",
+        "target": "observedPath",
+        "value": "/about",
+        "id": "adf46b7f-f23f-5f87-b2be-7676efd742a8"
+      }
+    },
+    "339f52fc-2723-5788-be57-4492a9e2d4d0": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assert",
+        "target": "observedPath",
+        "value": "/register",
+        "id": "cf0b65d5-60be-5092-8fe7-cc98bb88f3e6"
+      }
+    },
+    "de47d992-48b2-5b2a-8ef6-43adb19a893e": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assert",
+        "target": "observedPath",
+        "value": "/contact",
+        "id": "2e648c99-6cab-5382-bab2-a58f959999ac"
+      }
+    },
+    "641ca5d2-fc22-5d96-8a47-1b81c7512960": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assert",
+        "target": "submitDisabled",
+        "value": "false",
+        "id": "a53a9cda-13c4-5516-8e6a-286d1122873e"
+      }
+    },
+    "45b33d1a-7ec8-58b3-add7-3a6ece5051f4": {
+      "state": "passed",
+      "error": {},
+      "lastCommand": {
+        "command": "assertElementNotPresent",
+        "target": "xpath=//div[text()=\"La contraseña debe tener al menos 8 caracteres por seguridad.\"]",
+        "value": "",
+        "id": "4c8214cb-4a8e-5347-8808-c201c9542d7b"
+      },
+      "message": "aborted during waitForElementVisible:xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]:"
+    },
+    "1573ac24-5286-5f93-9447-84fdeae4c980": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assert",
+        "target": "observedPath",
+        "value": "/contact",
+        "id": "6d630214-df6b-51d6-b96f-a11d5ba64184"
+      }
+    },
+    "f24ea2a7-b4f8-5c48-b4c6-92a8cc579098": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assertElementNotPresent",
+        "target": "css=input[inputmode=\"numeric\"]",
+        "value": "",
+        "id": "81d4b9a7-ce2e-5dc8-b8af-03f1a5fe408a"
+      }
+    }
+  },
+  "interpretation": "Native states preserved, including old abort metadata retained by Selenium IDE for SIDE-010; latest finished event and all command states prove its second attempt passed."
+}

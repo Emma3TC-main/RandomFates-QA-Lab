@@ -1,0 +1,25 @@
+﻿case,action,expected,observed,file,attempt,final_case_status
+E2E-001,home,Inicio y health operativo,Inicio renderizado; health de Blackbox HTTP 200,artifacts/attempt1/E2E-001-home.png,attempt1,PASS
+E2E-002,public-navigation,Navegación pública funcional,Acerca y Contacto accesibles,artifacts/attempt1/E2E-002-public-navigation.png,attempt1,PASS
+E2E-003,failure,El resultado esperado del escenario debe cumplirse,Fallo real; consultar assertion y diagnóstico,artifacts/attempt1/E2E-003-failure.png,attempt1,PASS
+E2E-004,not-found,Pantalla de ruta desconocida,NotFound renderizado,artifacts/attempt1/E2E-004-not-found.png,attempt1,PASS
+E2E-005,anonymous-guard,No acceder al dashboard sin sesión,Redirección al login,artifacts/attempt1/E2E-005-anonymous-guard.png,attempt1,PASS
+E2E-006,otp-challenge,"Login crea desafío, requiere OTP",Pantalla OTP sin access token final,artifacts/attempt1/E2E-006-otp-challenge.png,attempt1,PASS
+E2E-007,otp-session,OTP válido permite sesión USER,Sesión USER y dashboard visibles,artifacts/attempt1/E2E-007-otp-session.png,attempt1,PASS
+E2E-008,dashboard,Dashboard con datos de la API,Vista autenticada y lista API disponibles,artifacts/attempt1/E2E-008-dashboard.png,attempt1,PASS
+E2E-009,logout,Sesión cerrada; dashboard protegido,Tokens eliminados y login visible,artifacts/attempt1/E2E-009-logout.png,attempt1,PASS
+E2E-010,account,La cuenta muestra el usuario autenticado,Correspondencia UI y /auth/me verificada,artifacts/attempt1/E2E-010-account.png,attempt1,PASS
+E2E-011,games-catalog,Navegación USER sin ejecutar juegos,Catálogo de salas visible,artifacts/attempt1/E2E-011-games-catalog.png,attempt1,PASS
+E2E-012,own-raffles,Lista USER A sin recurso privado B,Lista API y representación de fixture propio comprobadas,artifacts/attempt1/E2E-012-own-raffles.png,attempt1,PASS
+E2E-012,foreign-denied,La UI no presenta el detalle ajeno,API deniega detalle privado con HTTP 403,artifacts/attempt1/E2E-012-foreign-denied.png,attempt1,PASS
+E2E-013,validation,Campos vacíos rechazados localmente,Mensaje de validación sin petición de login,artifacts/attempt1/E2E-013-validation.png,attempt1,PASS
+E2E-014,user-admin-denied,Consola restringida a ADMIN con MFA,USER redirigido sin consultar datos administrativos,artifacts/attempt1/E2E-014-user-admin-denied.png,attempt1,PASS
+E2E-015,admin-dashboard,ADMIN real con MFA reciente consulta dashboard,KPI reales y dashboard administrativo disponibles,artifacts/attempt1/E2E-015-admin-dashboard.png,attempt1,PASS
+E2E-016,admin-users,ADMIN puede leer cuentas sin modificarlas,Listado HTTP 200 y pantalla de usuarios; datos enmascarados,artifacts/attempt1/E2E-016-admin-users.png,attempt1,PASS
+E2E-017,failure,El resultado esperado del escenario debe cumplirse,Fallo real; consultar assertion y diagnóstico,artifacts/attempt1/E2E-017-failure.png,attempt1,PASS
+E2E-018,stable-flow,"Flujo login, cuenta y sorteos sin errores relevantes",Se comprobaron consola y respuestas reales del navegador,artifacts/attempt1/E2E-018-stable-flow.png,attempt1,PASS
+E2E-003,register-form,Empezar conduce a registro según el contrato de navegación,Formulario de registro visible; no se envía,artifacts/attempt2/E2E-003-register-form.png,attempt2,PASS
+E2E-017,api-kpi,KPI coincide con el conjunto real de datos,Total de sorteos comparado con API Blackbox,artifacts/attempt2/E2E-017-api-kpi.png,attempt2,PASS
+E2E-SUMMARY,Resumen consolidado,Mostrar resultados nativos y resumen trazable,18 PASS finales; historial inicial 16 PASS y 2 FAIL de automatización,report-captures/reports-summary.png,reporting,EVIDENCE
+E2E-SUMMARY,Reporte nativo inicial,Mostrar resultados nativos y resumen trazable,16 PASS y 2 FAIL preservados,report-captures/native-attempt1.png,reporting,EVIDENCE
+E2E-SUMMARY,Reporte nativo repetición,Mostrar resultados nativos y resumen trazable,E2E-003 y E2E-017 PASS,report-captures/native-attempt2.png,reporting,EVIDENCE

@@ -1,0 +1,91 @@
+{
+  "page": "register",
+  "url": "http://127.0.0.1:5173/register",
+  "headings": [
+    {
+      "level": "H1",
+      "text": "RandomFates"
+    },
+    {
+      "level": "H1",
+      "text": "RandomFates"
+    },
+    {
+      "level": "H2",
+      "text": "Crea tu cuenta de organizador\ny empieza a sortear."
+    },
+    {
+      "level": "H3",
+      "text": "Gestión de participantes"
+    },
+    {
+      "level": "H3",
+      "text": "Historial protegido"
+    },
+    {
+      "level": "H3",
+      "text": "Seguridad avanzada"
+    },
+    {
+      "level": "H1",
+      "text": "RandomFates"
+    },
+    {
+      "level": "H2",
+      "text": "Crear cuenta"
+    },
+    {
+      "level": "H2",
+      "text": "RandomFates"
+    },
+    {
+      "level": "H3",
+      "text": "Plataforma"
+    }
+  ],
+  "forms": [
+    {
+      "name": "email",
+      "type": "email",
+      "placeholder": "tu-correo@ejemplo.com",
+      "labels": [],
+      "required": false,
+      "ariaRequired": null,
+      "ariaInvalid": null,
+      "describedBy": null,
+      "id": ""
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "placeholder": "Mínimo 8 caracteres",
+      "labels": [],
+      "required": false,
+      "ariaRequired": null,
+      "ariaInvalid": null,
+      "describedBy": null,
+      "id": ""
+    },
+    {
+      "name": "confirmPassword",
+      "type": "password",
+      "placeholder": "Repite tu contraseña",
+      "labels": [],
+      "required": false,
+      "ariaRequired": null,
+      "ariaInvalid": null,
+      "describedBy": null,
+      "id": ""
+    }
+  ],
+  "images": [
+    {
+      "alt": "RandomFates logo",
+      "src": "/static/media/Logo.ba6e5ee5808f1ffaf219.png"
+    },
+    {
+      "alt": "RandomFates logo",
+      "src": "/static/media/Logo.ba6e5ee5808f1ffaf219.png"
+    }
+  ]
+}

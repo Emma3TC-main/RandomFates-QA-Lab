@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="RandomFates I2 integration" tests="30" failures="0" errors="0" time="16.993">
+  <testsuite name="I2 remediation: resource lifecycle, history and result access" errors="0" failures="0" skipped="0" timestamp="2026-11-28T02:57:19" time="9.036" tests="5">
+    <testcase classname="I2 remediation: resource lifecycle, history and result access I2-RAF-002 lists, modifies, cancels and soft-deletes with ownership controls" name="I2 remediation: resource lifecycle, history and result access I2-RAF-002 lists, modifies, cancels and soft-deletes with ownership controls" time="0.502" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/resource-lifecycle.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: resource lifecycle, history and result access I2-PAR-002 filters and deletes participants while enforcing ownership and active-execution locks" name="I2 remediation: resource lifecycle, history and result access I2-PAR-002 filters and deletes participants while enforcing ownership and active-execution locks" time="0.245" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/resource-lifecycle.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: resource lifecycle, history and result access I2-PRI-001 lists and removes prizes with ownership and persistence assertions" name="I2 remediation: resource lifecycle, history and result access I2-PRI-001 lists and removes prizes with ownership and persistence assertions" time="0.109" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/resource-lifecycle.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: resource lifecycle, history and result access I2-EXE-002 enforces preconditions and protects execution history" name="I2 remediation: resource lifecycle, history and result access I2-EXE-002 enforces preconditions and protects execution history" time="0.292" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/resource-lifecycle.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: resource lifecycle, history and result access I2-RES-001 separates private result detail while preserving public verify characterization" name="I2 remediation: resource lifecycle, history and result access I2-RES-001 separates private result detail while preserving public verify characterization" time="0.261" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/resource-lifecycle.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 integration: raffle ownership, persistence and result integrity" errors="0" failures="0" skipped="0" timestamp="2026-11-28T02:57:28" time="2.013" tests="5">
+    <testcase classname="I2 integration: raffle ownership, persistence and result integrity I2-RAF-001 enforces validation, ownership and publish preconditions" name="I2 integration: raffle ownership, persistence and result integrity I2-RAF-001 enforces validation, ownership and publish preconditions" time="0.265" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/raffle-execution.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: raffle ownership, persistence and result integrity I2-PAR-001 enforces unique identifiers and Free import restrictions" name="I2 integration: raffle ownership, persistence and result integrity I2-PAR-001 enforces unique identifiers and Free import restrictions" time="0.204" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/raffle-execution.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: raffle ownership, persistence and result integrity I2-EXE-001 persists a complete execution/result/event graph" name="I2 integration: raffle ownership, persistence and result integrity I2-EXE-001 persists a complete execution/result/event graph" time="0.364" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/raffle-execution.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: raffle ownership, persistence and result integrity I2-PC-RAF-005 characterizes execution directly from DRAFT" name="I2 integration: raffle ownership, persistence and result integrity I2-PC-RAF-005 characterizes execution directly from DRAFT" time="0.195" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/raffle-execution.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: raffle ownership, persistence and result integrity I2-PC-API-002 characterizes malformed UUID as internal error" name="I2 integration: raffle ownership, persistence and result integrity I2-PC-API-002 characterizes malformed UUID as internal error" time="0.055" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/raffle-execution.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 integration: billing mock, entitlements and administrative RBAC" errors="0" failures="0" skipped="0" timestamp="2026-11-28T02:57:30" time="1.509" tests="6">
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-BILL-001 creates default plans idempotently" name="I2 integration: billing mock, entitlements and administrative RBAC I2-BILL-001 creates default plans idempotently" time="0.153" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-BILL-002 completes PayPal mock activation and cancellation" name="I2 integration: billing mock, entitlements and administrative RBAC I2-BILL-002 completes PayPal mock activation and cancellation" time="0.228" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-ADM-001 requires ADMIN role and recent MFA" name="I2 integration: billing mock, entitlements and administrative RBAC I2-ADM-001 requires ADMIN role and recent MFA" time="0.098" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-ADM-002 lists users and updates status with the real /ops contract" name="I2 integration: billing mock, entitlements and administrative RBAC I2-ADM-002 lists users and updates status with the real /ops contract" time="0.109" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-PC-SEC-005 characterizes access token after account deactivation" name="I2 integration: billing mock, entitlements and administrative RBAC I2-PC-SEC-005 characterizes access token after account deactivation" time="0.05" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-PC-BILL-005 characterizes expired PREMIUM role entitlements" name="I2 integration: billing mock, entitlements and administrative RBAC I2-PC-BILL-005 characterizes expired PREMIUM role entitlements" time="0.054" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 remediation: subscriptions, payments, plans and audit filters" errors="0" failures="0" skipped="0" timestamp="2026-11-28T02:57:32" time="1.508" tests="3">
+    <testcase classname="I2 remediation: subscriptions, payments, plans and audit filters I2-BILL-003 activates a pending subscription through authorized mock approval" name="I2 remediation: subscriptions, payments, plans and audit filters I2-BILL-003 activates a pending subscription through authorized mock approval" time="0.327" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-audit-remediation.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: subscriptions, payments, plans and audit filters I2-BILL-004 enforces plan administration, free-plan and cross-account payment permissions" name="I2 remediation: subscriptions, payments, plans and audit filters I2-BILL-004 enforces plan administration, free-plan and cross-account payment permissions" time="0.255" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-audit-remediation.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: subscriptions, payments, plans and audit filters I2-ADM-003 filters audit logs and rejects wrong role, stale MFA and invalid pagination" name="I2 remediation: subscriptions, payments, plans and audit filters I2-ADM-003 filters audit logs and rejects wrong role, stale MFA and invalid pagination" time="0.132" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-audit-remediation.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 remediation: sessions, OTP lifecycle, profile and cleanup" errors="0" failures="0" skipped="0" timestamp="2026-11-28T02:57:33" time="1.267" tests="4">
+    <testcase classname="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-AUTH-006 logout revokes one selected session or all active sessions" name="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-AUTH-006 logout revokes one selected session or all active sessions" time="0.168" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/auth-profile-cleanup.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-AUTH-007 resends by rotation and rejects expired or max-attempt OTP challenges" name="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-AUTH-007 resends by rotation and rejects expired or max-attempt OTP challenges" time="0.125" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/auth-profile-cleanup.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-USER-001 updates the own profile and preserves conflict/password controls" name="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-USER-001 updates the own profile and preserves conflict/password controls" time="0.074" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/auth-profile-cleanup.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-OTP-CLEANUP-001 removes only challenges expired for more than 24 hours" name="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-OTP-CLEANUP-001 removes only challenges expired for more than 24 hours" time="0.039" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/auth-profile-cleanup.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 integration: health, errors and authentication" errors="0" failures="0" skipped="0" timestamp="2026-11-28T02:57:34" time="1.305" tests="7">
+    <testcase classname="I2 integration: health, errors and authentication I2-HEALTH-001 returns process and database health" name="I2 integration: health, errors and authentication I2-HEALTH-001 returns process and database health" time="0.122" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-API-001 returns the documented not-found envelope" name="I2 integration: health, errors and authentication I2-API-001 returns the documented not-found envelope" time="0.064" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-AUTH-001 registers, persists a session and exposes /me" name="I2 integration: health, errors and authentication I2-AUTH-001 registers, persists a session and exposes /me" time="0.115" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-AUTH-002 rejects duplicate registration and invalid payloads" name="I2 integration: health, errors and authentication I2-AUTH-002 rejects duplicate registration and invalid payloads" time="0.049" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-AUTH-003 completes OTP, consumes it and issues MFA tokens" name="I2 integration: health, errors and authentication I2-AUTH-003 completes OTP, consumes it and issues MFA tokens" time="0.089" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-AUTH-004 rotates refresh tokens and rejects the old token" name="I2 integration: health, errors and authentication I2-AUTH-004 rotates refresh tokens and rejects the old token" time="0.064" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-AUTH-005 rejects absent and invalid access tokens" name="I2 integration: health, errors and authentication I2-AUTH-005 rejects absent and invalid access tokens" time="0.028" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+  </testsuite>
+</testsuites>

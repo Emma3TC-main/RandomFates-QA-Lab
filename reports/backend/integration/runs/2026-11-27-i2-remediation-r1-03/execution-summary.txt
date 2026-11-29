@@ -1,0 +1,7 @@
+run_id=2026-11-27-i2-remediation-r1-03
+runner_exit=1
+jest_exit=1
+openapi_exit=0
+cleanup_exit=0
+input_integrity_exit=0
+result=FAIL

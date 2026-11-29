@@ -1,0 +1,8 @@
+7d50047a35732d66ef5f7b27624e9da2876a73bc4dd77c1978e861a1a62e13f2  reports/backend/unit/runs/2026-11-21-remediation-01/junit.xml
+7c5f41058e41bece965c08dcb311b8db99f9c62d5a088fdceca907d0c6abdaf4  reports/backend/unit/runs/2026-11-21-remediation-01/coverage/coverage-summary.json
+944d326e7d991f0b6cc073ef31bd16a7359d6a8a7eef9d4d725b92270d1766c1  reports/backend/unit/runs/2026-11-21-remediation-01/coverage/coverage-final.json
+c252b3a40469542c71033331f97d893211bcdc60d44cbcb100dc269969486960  reports/backend/unit/runs/2026-11-21-remediation-01/coverage/lcov.info
+1fc471303676df058e0a21a42265f251a5666aa176d7de23916bf34e4b083872  reports/backend/unit/runs/2026-11-21-remediation-01/coverage/html/index.html
+f4ae4e7a69e81940d79f337b37195cfd1bfe02a3674358f71a7dde05f8ce3f88  reports/backend/unit/runs/2026-11-21-remediation-01/tree-sha256.txt
+aa01f13d79a6702ce22563dffadc50321083a12bee254460d7d4f27773224530  reports/backend/unit/runs/2026-11-21-remediation-01/execution-summary.txt
+93f2e1ea40d644b1b258bcd5219c4aa6624752ae9f19d45bb18b57a220647ab0  docs/work/QA_I1A_REMEDIATION_REPORT.md

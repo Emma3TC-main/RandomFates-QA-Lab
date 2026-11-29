@@ -1,0 +1,19 @@
+opencollection: 1.0.0
+
+info:
+  name: RandomFates Backend API
+
+request:
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+docs:
+  content: Contrato observado del backend. Describe comportamiento implementado, incluidos hallazgos mediante x-known-findings; no implica aceptación de esos defectos.
+  type: text/markdown
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

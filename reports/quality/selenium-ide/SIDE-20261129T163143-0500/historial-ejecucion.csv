@@ -1,0 +1,14 @@
+﻿ID,Intento,Estado,Estado_nativo,Inicio_UTC,Fin_UTC,Aserciones_PASS,Motivo,Evidencia
+SIDE-001,attempt1,PASS,passed,2026-11-29T21:46:35.811917+00:00,2026-11-29T21:46:37.384818+00:00,2,,results/attempt1/SIDE-001.json
+SIDE-002,attempt1,PASS,passed,2026-11-29T21:46:50.651372+00:00,2026-11-29T21:46:51.734158+00:00,3,,results/attempt1/SIDE-002.json
+SIDE-003,attempt1,PASS,passed,2026-11-29T21:46:52.047850+00:00,2026-11-29T21:46:53.338360+00:00,3,,results/attempt1/SIDE-003.json
+SIDE-004,attempt1,PASS,passed,2026-11-29T21:46:53.353739+00:00,2026-11-29T21:46:54.765873+00:00,4,,results/attempt1/SIDE-004.json
+SIDE-005,attempt1,PASS,passed,2026-11-29T21:46:55.123563+00:00,2026-11-29T21:46:56.622825+00:00,2,,results/attempt1/SIDE-005.json
+SIDE-006,attempt1,PASS,passed,2026-11-29T21:46:56.990165+00:00,2026-11-29T21:46:58.360607+00:00,2,,results/attempt1/SIDE-006.json
+SIDE-007,attempt1,PASS,passed,2026-11-29T21:46:58.709388+00:00,2026-11-29T21:47:00.565132+00:00,4,,results/attempt1/SIDE-007.json
+SIDE-008,attempt1,PASS,passed,2026-11-29T21:47:00.589910+00:00,2026-11-29T21:47:02.171556+00:00,2,,results/attempt1/SIDE-008.json
+SIDE-009,attempt1,PASS,passed,2026-11-29T21:47:02.196166+00:00,2026-11-29T21:47:03.999562+00:00,4,,results/attempt1/SIDE-009.json
+SIDE-010,attempt1,BLOCKED,stopped; wait executing before STOP,2026-11-29T21:47:04.565Z,2026-11-29T21:49:37.496Z,3,type vacío no actualizó estado de validación React; wait sin valor de timeout; watchdog y STOP; script corregido,results/attempt1/SIDE-010-interrupted.json
+SIDE-010,attempt2,PASS,passed,2026-11-29T21:52:12.724Z,2026-11-29T21:52:19.389Z,5,,results/attempt2/SIDE-010.json
+SIDE-011,attempt1,PASS,passed,2026-11-29T21:54:07.114139+00:00,2026-11-29T21:54:13.010127+00:00,4,,results/attempt1/SIDE-011.json
+SIDE-012,attempt1,PASS,passed,2026-11-29T21:54:13.791018+00:00,2026-11-29T21:54:19.144719+00:00,3,,results/attempt1/SIDE-012.json

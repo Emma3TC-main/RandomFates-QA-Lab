@@ -1,0 +1,128 @@
+PASS tests/i2/integration/r2-functional-gaps.integration.spec.ts (10.321 s)
+PASS tests/i2/integration/resource-lifecycle.integration.spec.ts
+PASS tests/i2/integration/raffle-execution.integration.spec.ts
+PASS tests/i2/integration/billing-audit-remediation.integration.spec.ts
+PASS tests/i2/integration/auth-profile-cleanup.integration.spec.ts
+PASS tests/i2/integration/billing-admin.integration.spec.ts
+PASS tests/i2/integration/health-auth.integration.spec.ts
+--------------------------------------|---------|----------|---------|---------|--------------------
+File                                  | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s  
+--------------------------------------|---------|----------|---------|---------|--------------------
+All files                             |   94.38 |    72.56 |   96.82 |   95.99 |                    
+ src                                  |     100 |       50 |     100 |     100 |                    
+  app.ts                              |     100 |       50 |     100 |     100 | 28                 
+ src/config                           |   86.95 |    54.16 |     100 |   90.47 |                    
+  env.ts                              |   86.95 |    54.16 |     100 |   90.47 | 51,55              
+ src/infrastructure/events            |     100 |      100 |     100 |     100 |                    
+  domain-events.ts                    |     100 |      100 |     100 |     100 |                    
+ src/infrastructure/mail              |   72.22 |    42.85 |     100 |   72.22 |                    
+  mail.service.ts                     |   72.22 |    42.85 |     100 |   72.22 | 28-51              
+ src/infrastructure/prisma            |    90.9 |    66.66 |     100 |    90.9 |                    
+  prisma.client.ts                    |    90.9 |    66.66 |     100 |    90.9 | 12                 
+ src/infrastructure/security          |     100 |      100 |     100 |     100 |                    
+  jwt.service.ts                      |     100 |      100 |     100 |     100 |                    
+ src/infrastructure/websocket         |     100 |       50 |     100 |     100 |                    
+  realtime.service.ts                 |     100 |       50 |     100 |     100 | 9                  
+ src/modules/audit/controllers        |     100 |      100 |     100 |     100 |                    
+  audit.controller.ts                 |     100 |      100 |     100 |     100 |                    
+ src/modules/audit/routes             |     100 |      100 |     100 |     100 |                    
+  audit.routes.ts                     |     100 |      100 |     100 |     100 |                    
+ src/modules/audit/services           |     100 |     62.5 |     100 |     100 |                    
+  audit.service.ts                    |     100 |     62.5 |     100 |     100 | 15-19,28           
+ src/modules/auth/controllers         |    93.1 |       50 |     100 |     100 |                    
+  auth.controller.ts                  |    93.1 |       50 |     100 |     100 | 36-43              
+ src/modules/auth/routes              |     100 |      100 |     100 |     100 |                    
+  auth.routes.ts                      |     100 |      100 |     100 |     100 |                    
+ src/modules/auth/services            |     100 |      100 |     100 |     100 |                    
+  auth.service.ts                     |     100 |      100 |     100 |     100 |                    
+  otp-cleanup.service.ts              |     100 |      100 |     100 |     100 |                    
+ src/modules/auth/validators          |     100 |      100 |     100 |     100 |                    
+  auth.schemas.ts                     |     100 |      100 |     100 |     100 |                    
+ src/modules/billing/controllers      |   97.72 |       50 |     100 |     100 |                    
+  billing.controller.ts               |   97.72 |       50 |     100 |     100 | 15                 
+ src/modules/billing/gateways         |   39.28 |    17.39 |      50 |   40.74 |                    
+  paypal.gateway.ts                   |   39.28 |    17.39 |      50 |   40.74 | 19-21,31-71,91,140 
+ src/modules/billing/routes           |     100 |      100 |     100 |     100 |                    
+  billing.routes.ts                   |     100 |      100 |     100 |     100 |                    
+ src/modules/billing/services         |   94.73 |    78.65 |     100 |   97.48 |                    
+  billing.service.ts                  |   97.02 |    76.92 |     100 |   97.89 | 296-303            
+  entitlements.service.ts             |   91.42 |       80 |     100 |   96.87 | 196,258            
+ src/modules/billing/validators       |     100 |      100 |     100 |     100 |                    
+  billing.schemas.ts                  |     100 |      100 |     100 |     100 |                    
+ src/modules/executions/controllers   |      95 |       50 |     100 |     100 |                    
+  execution.controller.ts             |      95 |       50 |     100 |     100 | 11-18              
+ src/modules/executions/engine        |   96.15 |       50 |     100 |   97.91 |                    
+  random-engine.ts                    |   96.15 |       50 |     100 |   97.91 | 45                 
+ src/modules/executions/routes        |     100 |      100 |     100 |     100 |                    
+  execution.routes.ts                 |     100 |      100 |     100 |     100 |                    
+ src/modules/executions/services      |   93.15 |    80.95 |      80 |   92.85 |                    
+  execution.service.ts                |   93.15 |    80.95 |      80 |   92.85 | 95-96,227-238      
+ src/modules/executions/validators    |     100 |      100 |     100 |     100 |                    
+  execution.schemas.ts                |     100 |      100 |     100 |     100 |                    
+ src/modules/health/controllers       |     100 |      100 |     100 |     100 |                    
+  health.controller.ts                |     100 |      100 |     100 |     100 |                    
+ src/modules/health/routes            |     100 |      100 |     100 |     100 |                    
+  health.routes.ts                    |     100 |      100 |     100 |     100 |                    
+ src/modules/participants/controllers |   95.83 |       50 |     100 |     100 |                    
+  participant.controller.ts           |   95.83 |       50 |     100 |     100 | 12                 
+ src/modules/participants/routes      |     100 |      100 |     100 |     100 |                    
+  participant.routes.ts               |     100 |      100 |     100 |     100 |                    
+ src/modules/participants/services    |   98.33 |    91.17 |     100 |     100 |                    
+  participant.service.ts              |   98.33 |    91.17 |     100 |     100 | 24,103-156         
+ src/modules/participants/validators  |     100 |      100 |     100 |     100 |                    
+  participant.schemas.ts              |     100 |      100 |     100 |     100 |                    
+ src/modules/prizes/controllers       |      95 |       50 |     100 |     100 |                    
+  prize.controller.ts                 |      95 |       50 |     100 |     100 | 11                 
+ src/modules/prizes/routes            |     100 |      100 |     100 |     100 |                    
+  prize.routes.ts                     |     100 |      100 |     100 |     100 |                    
+ src/modules/prizes/services          |   92.85 |    88.88 |     100 |      96 |                    
+  prize.service.ts                    |   92.85 |    88.88 |     100 |      96 | 54                 
+ src/modules/prizes/validators        |     100 |      100 |     100 |     100 |                    
+  prize.schemas.ts                    |     100 |      100 |     100 |     100 |                    
+ src/modules/raffles/controllers      |   91.42 |       50 |   88.88 |   94.11 |                    
+  raffle.controller.ts                |   91.42 |       50 |   88.88 |   94.11 | 46-47              
+ src/modules/raffles/routes           |     100 |      100 |     100 |     100 |                    
+  raffle.routes.ts                    |     100 |      100 |     100 |     100 |                    
+ src/modules/raffles/services         |   87.75 |       75 |   88.88 |    91.3 |                    
+  raffle.service.ts                   |   87.75 |       75 |   88.88 |    91.3 | 102-116,167        
+ src/modules/raffles/validators       |     100 |      100 |     100 |     100 |                    
+  raffle.schemas.ts                   |     100 |      100 |     100 |     100 |                    
+ src/modules/results/controllers      |   93.33 |       50 |     100 |     100 |                    
+  result.controller.ts                |   93.33 |       50 |     100 |     100 | 7                  
+ src/modules/results/routes           |     100 |      100 |     100 |     100 |                    
+  result.routes.ts                    |     100 |      100 |     100 |     100 |                    
+ src/modules/results/services         |     100 |    92.85 |     100 |     100 |                    
+  result.service.ts                   |     100 |    92.85 |     100 |     100 | 48                 
+ src/modules/users/controllers        |   92.59 |       50 |     100 |   96.15 |                    
+  user.controller.ts                  |   92.59 |       50 |     100 |   96.15 | 33                 
+ src/modules/users/routes             |     100 |      100 |     100 |     100 |                    
+  user.routes.ts                      |     100 |      100 |     100 |     100 |                    
+ src/modules/users/services           |     100 |    95.45 |     100 |     100 |                    
+  user.service.ts                     |     100 |    95.45 |     100 |     100 | 93                 
+ src/modules/users/validators         |     100 |      100 |     100 |     100 |                    
+  user.schemas.ts                     |     100 |      100 |     100 |     100 |                    
+ src/shared/dto                       |     100 |      100 |     100 |     100 |                    
+  api-response.ts                     |     100 |      100 |     100 |     100 |                    
+ src/shared/enums                     |     100 |      100 |     100 |     100 |                    
+  domain.enums.ts                     |     100 |      100 |     100 |     100 |                    
+ src/shared/exceptions                |     100 |        0 |     100 |     100 |                    
+  http.exception.ts                   |     100 |        0 |     100 |     100 | 9-44               
+ src/shared/middlewares               |   93.75 |    70.37 |     100 |    93.1 |                    
+  admin-security.middleware.ts        |    87.5 |    66.66 |     100 |   86.66 | 10,24              
+  auth.middleware.ts                  |    91.3 |       75 |     100 |   90.47 | 22,43              
+  error.middleware.ts                 |     100 |       70 |     100 |     100 | 44-51              
+  rate-limit-middleware.ts            |     100 |      100 |     100 |     100 |                    
+  request-context.middleware.ts       |     100 |      100 |     100 |     100 |                    
+ src/shared/utils                     |   96.96 |    66.66 |     100 |     100 |                    
+  async-handler.ts                    |     100 |      100 |     100 |     100 |                    
+  otp.ts                              |   94.73 |    66.66 |     100 |     100 | 20-23              
+  tokens.ts                           |     100 |      100 |     100 |     100 |                    
+ src/shared/validators                |     100 |      100 |     100 |     100 |                    
+  common.schemas.ts                   |     100 |      100 |     100 |     100 |                    
+--------------------------------------|---------|----------|---------|---------|--------------------
+
+Test Suites: 7 passed, 7 total
+Tests:       38 passed, 38 total
+Snapshots:   0 total
+Time:        21.266 s
+Ran all test suites.

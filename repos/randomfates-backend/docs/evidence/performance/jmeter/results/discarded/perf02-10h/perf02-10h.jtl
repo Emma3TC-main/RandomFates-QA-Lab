@@ -1,0 +1,811 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795746752115,224,Register user transaction,200,"Number of samples in transaction : 1, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-1,,true,,1791,343,1,1,null,0,341,90
+1795746752396,224,Register unique test user,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1791,343,1,1,http://localhost:3000/v1/auth/register,218,0,90
+1795746755132,109,Register user transaction,200,"Number of samples in transaction : 1, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-2,,true,,1790,343,2,2,null,0,18,3
+1795746755149,109,Register unique test user,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1790,343,2,2,http://localhost:3000/v1/auth/register,109,0,3
+1795746753941,674,PERF-02 create and execute one raffle,200,"Number of samples in transaction : 16, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-1,,true,,28552,10379,2,2,null,0,1236,0
+1795746754051,40,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1493,629,1,1,http://localhost:3000/v1/raffles,40,0,0
+1795746754207,44,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/participants,44,0,0
+1795746754347,27,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/participants,27,0,0
+1795746754415,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/participants,20,0,0
+1795746754453,23,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/participants,22,0,0
+1795746754589,25,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/participants,25,0,0
+1795746754645,23,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/participants,23,0,0
+1795746754825,25,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/participants,24,0,0
+1795746754916,25,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/participants,25,0,0
+1795746754962,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/participants,20,0,0
+1795746755094,30,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1339,674,1,2,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/participants,30,0,0
+1795746755200,14,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/prizes,14,0,0
+1795746755291,72,Publish raffle,200,OK,TG-02 PERF-02 raffle execution load 3-1,text,true,,1744,613,2,2,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/publish,72,0,0
+1795746755366,221,Execute raffle,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,3843,616,2,2,http://localhost:3000/v1/raffles/1918206e-7f6c-4f94-b523-3d6e8f7e379d/executions,221,0,0
+1795746755749,49,Get execution,200,OK,TG-02 PERF-02 raffle execution load 3-1,text,true,,3827,586,2,2,http://localhost:3000/v1/executions/92479bb7-2342-487c-a421-714ce1d1fdfc,49,0,0
+1795746755835,16,Get result,200,OK,TG-02 PERF-02 raffle execution load 3-1,text,true,,3048,583,2,2,http://localhost:3000/v1/results/46ffbca1-f6d4-44e1-b1e0-6f0fa784a1cc,15,0,0
+1795746755853,113,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-1,,false,,8591,3603,2,2,null,0,751,0
+1795746755930,32,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,32,0,0
+1795746756135,13,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/4ca13b09-21d0-4dca-b2ec-54b55ffe5491/prizes,13,0,0
+1795746756256,18,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,2,2,http://localhost:3000/v1/raffles/4ca13b09-21d0-4dca-b2ec-54b55ffe5491/publish,18,0,0
+1795746756319,26,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/4ca13b09-21d0-4dca-b2ec-54b55ffe5491/executions,26,0,0
+1795746756509,16,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,16,0,0
+1795746756708,8,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,8,0,0
+1795746756718,108,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-1,,false,,8591,3603,2,2,null,0,663,0
+1795746756845,22,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,22,0,0
+1795746756890,9,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-1,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/f252ffa8-58c8-483f-b8a0-c00c3518fe60/prizes,9,0,0
+1795746757097,30,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,2,2,http://localhost:3000/v1/raffles/f252ffa8-58c8-483f-b8a0-c00c3518fe60/publish,30,0,0
+1795746757233,32,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/f252ffa8-58c8-483f-b8a0-c00c3518fe60/executions,32,0,0
+1795746757459,8,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,8,0,0
+1795746757484,7,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,7,0,0
+1795746755260,578,PERF-02 create and execute one raffle,200,"Number of samples in transaction : 16, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-2,,true,,28550,10379,1,1,null,0,1875,0
+1795746755445,36,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,36,0,0
+1795746755587,65,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/participants,65,0,0
+1795746755705,38,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/participants,38,0,0
+1795746755868,24,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/participants,24,0,0
+1795746755983,32,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/participants,32,0,0
+1795746756135,29,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/participants,28,0,0
+1795746756242,26,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/participants,26,0,0
+1795746756470,44,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/participants,44,0,0
+1795746756583,30,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/participants,30,0,0
+1795746756790,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/participants,20,0,0
+1795746756940,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1339,674,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/participants,21,0,0
+1795746757059,10,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/prizes,10,0,0
+1795746757239,54,Publish raffle,200,OK,TG-02 PERF-02 raffle execution load 3-2,text,true,,1744,613,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/publish,54,0,0
+1795746757348,99,Execute raffle,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,3842,616,2,2,http://localhost:3000/v1/raffles/2b29eede-0d26-4d76-8e20-e2bdcaf1afb4/executions,99,0,0
+1795746757532,37,Get execution,200,OK,TG-02 PERF-02 raffle execution load 3-2,text,true,,3826,586,1,1,http://localhost:3000/v1/executions/490d66ce-bdfe-4dbf-aa96-31cf22471f0c,37,0,0
+1795746757702,13,Get result,200,OK,TG-02 PERF-02 raffle execution load 3-2,text,true,,3047,583,1,1,http://localhost:3000/v1/results/b2037a59-bc75-4017-9419-79f8dd952f97,13,0,0
+1795746757716,93,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-2,,false,,8588,3603,2,2,null,0,447,0
+1795746757760,29,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1494,629,1,1,http://localhost:3000/v1/raffles,29,0,0
+1795746757901,11,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/f785c8b5-4e65-41e0-811c-caa8492a4da8/prizes,11,0,0
+1795746758035,10,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,1,1,http://localhost:3000/v1/raffles/f785c8b5-4e65-41e0-811c-caa8492a4da8/publish,10,0,0
+1795746758063,23,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1083,616,1,1,http://localhost:3000/v1/raffles/f785c8b5-4e65-41e0-811c-caa8492a4da8/executions,23,0,0
+1795746758209,11,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,11,0,0
+1795746758246,9,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,9,0,0
+1795746758129,92,Register user transaction,200,"Number of samples in transaction : 1, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-3,,true,,1791,343,2,2,null,0,127,6
+1795746758256,92,Register unique test user,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1791,343,2,2,http://localhost:3000/v1/auth/register,92,0,6
+1795746758257,106,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-2,,false,,8591,3603,2,2,null,0,560,0
+1795746758335,50,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,49,0,0
+1795746758519,11,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-2,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/b026cc41-a154-4499-b3e7-7e715e71fc7f/prizes,11,0,0
+1795746758610,15,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,2,2,http://localhost:3000/v1/raffles/b026cc41-a154-4499-b3e7-7e715e71fc7f/publish,15,0,0
+1795746758760,15,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/b026cc41-a154-4499-b3e7-7e715e71fc7f/executions,15,0,0
+1795746758841,7,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,7,0,0
+1795746758914,8,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,8,0,0
+1795746758349,484,PERF-02 create and execute one raffle,200,"Number of samples in transaction : 16, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-3,,true,,28549,10379,1,1,null,0,1780,0
+1795746758497,27,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,27,0,0
+1795746758666,22,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/participants,22,0,0
+1795746758796,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/participants,20,0,0
+1795746758867,24,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/participants,24,0,0
+1795746758921,78,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/participants,78,0,0
+1795746759127,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/participants,21,0,0
+1795746759331,22,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/participants,22,0,0
+1795746759479,23,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/participants,23,0,0
+1795746759552,23,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/participants,23,0,0
+1795746759730,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/participants,20,0,0
+1795746759829,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1339,674,1,1,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/participants,21,0,0
+1795746760015,11,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/prizes,11,0,0
+1795746760125,42,Publish raffle,200,OK,TG-02 PERF-02 raffle execution load 3-3,text,true,,1744,613,1,1,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/publish,42,0,0
+1795746760238,108,Execute raffle,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,3841,616,1,1,http://localhost:3000/v1/raffles/37db42ce-ef1b-4de9-9287-09dce1642d59/executions,108,0,0
+1795746760501,12,Get execution,200,OK,TG-02 PERF-02 raffle execution load 3-3,text,true,,3826,586,1,1,http://localhost:3000/v1/executions/717e1722-ebcc-48bb-937b-2045ff3decda,12,0,0
+1795746760602,10,Get result,200,OK,TG-02 PERF-02 raffle execution load 3-3,text,true,,3047,583,1,1,http://localhost:3000/v1/results/396258bc-7edf-4dcc-bb17-ea45b216345d,10,0,0
+1795746761118,82,Register user transaction,200,"Number of samples in transaction : 1, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-4,,true,,1791,343,2,2,null,0,116,2
+1795746761234,82,Register unique test user,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1791,343,2,2,http://localhost:3000/v1/auth/register,82,0,2
+1795746760613,82,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-3,,false,,8590,3603,2,2,null,0,854,0
+1795746760811,30,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1494,629,1,1,http://localhost:3000/v1/raffles,30,0,0
+1795746761001,9,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/526f0178-cbe8-4462-af05-f792d974784c/prizes,9,0,0
+1795746761083,11,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1093,613,1,1,http://localhost:3000/v1/raffles/526f0178-cbe8-4462-af05-f792d974784c/publish,11,0,0
+1795746761192,15,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/526f0178-cbe8-4462-af05-f792d974784c/executions,15,0,0
+1795746761387,8,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,8,0,0
+1795746761540,9,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,9,0,0
+1795746761550,167,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-3,,false,,8590,3603,2,2,null,0,500,0
+1795746761587,26,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,26,0,0
+1795746761650,11,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-3,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/24cd10d0-b9d6-49f8-b19d-8f11702a7086/prizes,11,0,0
+1795746761843,91,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1093,613,2,2,http://localhost:3000/v1/raffles/24cd10d0-b9d6-49f8-b19d-8f11702a7086/publish,91,0,0
+1795746762087,22,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/24cd10d0-b9d6-49f8-b19d-8f11702a7086/executions,22,0,0
+1795746762137,8,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,8,0,0
+1795746762207,9,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-3,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,9,0,0
+1795746761317,553,PERF-02 create and execute one raffle,200,"Number of samples in transaction : 16, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-4,,true,,28550,10379,1,1,null,0,1378,0
+1795746761477,24,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,24,0,0
+1795746761598,51,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/participants,51,0,0
+1795746761683,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/participants,20,0,0
+1795746761838,89,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/participants,89,0,0
+1795746761952,39,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/participants,39,0,0
+1795746762100,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/participants,20,0,0
+1795746762227,18,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/participants,18,0,0
+1795746762333,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/participants,20,0,0
+1795746762412,19,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/participants,19,0,0
+1795746762458,19,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/participants,19,0,0
+1795746762506,18,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1339,674,1,1,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/participants,18,0,0
+1795746762699,27,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/prizes,27,0,0
+1795746762767,43,Publish raffle,200,OK,TG-02 PERF-02 raffle execution load 3-4,text,true,,1744,613,1,1,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/publish,43,0,0
+1795746762921,123,Execute raffle,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,3842,616,1,1,http://localhost:3000/v1/raffles/982a9f2d-6edd-46e2-9c7c-e5954a06fdc2/executions,123,0,0
+1795746763199,13,Get execution,200,OK,TG-02 PERF-02 raffle execution load 3-4,text,true,,3826,586,1,1,http://localhost:3000/v1/executions/6594a840-25d1-4a60-94fb-e1e71d052c44,13,0,0
+1795746763238,10,Get result,200,OK,TG-02 PERF-02 raffle execution load 3-4,text,true,,3047,583,1,1,http://localhost:3000/v1/results/094553f5-f953-46a9-90c1-36ac184bbdff,10,0,0
+1795746763249,88,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-4,,false,,8590,3603,2,3,null,0,800,0
+1795746763431,30,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1494,629,1,1,http://localhost:3000/v1/raffles,30,0,0
+1795746763636,10,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/09275dcc-5dc7-4ff6-ad80-69a775c79d7b/prizes,10,0,0
+1795746763762,11,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,1,1,http://localhost:3000/v1/raffles/09275dcc-5dc7-4ff6-ad80-69a775c79d7b/publish,11,0,0
+1795746763918,21,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,1,1,http://localhost:3000/v1/raffles/09275dcc-5dc7-4ff6-ad80-69a775c79d7b/executions,21,0,0
+1795746763986,9,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1843,559,1,1,http://localhost:3000/v1/executions/NOT_FOUND,9,0,0
+1795746764129,7,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,3,http://localhost:3000/v1/results/NOT_FOUND,7,0,0
+1795746764124,96,Register user transaction,200,"Number of samples in transaction : 1, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-5,,true,,1791,343,2,2,null,0,48,2
+1795746764172,96,Register unique test user,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1791,343,2,2,http://localhost:3000/v1/auth/register,96,0,2
+1795746764137,75,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-4,,false,,8589,3603,2,2,null,0,545,0
+1795746764237,23,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,23,0,0
+1795746764264,9,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-4,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/00335e0c-9800-4d0b-bcf6-036a30c85fd5/prizes,9,0,0
+1795746764390,11,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1092,613,2,2,http://localhost:3000/v1/raffles/00335e0c-9800-4d0b-bcf6-036a30c85fd5/publish,11,0,0
+1795746764598,18,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/00335e0c-9800-4d0b-bcf6-036a30c85fd5/executions,17,0,0
+1795746764663,7,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,7,0,0
+1795746764749,7,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-4,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,7,0,0
+1795746764269,473,PERF-02 create and execute one raffle,200,"Number of samples in transaction : 16, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-5,,true,,28550,10379,1,1,null,0,1608,0
+1795746764429,29,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,29,0,0
+1795746764491,22,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/participants,22,0,0
+1795746764676,17,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/participants,17,0,0
+1795746764771,43,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/participants,43,0,0
+1795746764912,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/participants,20,0,0
+1795746765095,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/participants,20,0,0
+1795746765151,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/participants,20,0,0
+1795746765221,22,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/participants,22,0,0
+1795746765291,22,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/participants,22,0,0
+1795746765415,27,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/participants,27,0,0
+1795746765641,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1339,674,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/participants,20,0,0
+1795746765824,12,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/prizes,12,0,0
+1795746765902,65,Publish raffle,200,OK,TG-02 PERF-02 raffle execution load 3-5,text,true,,1744,613,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/publish,65,0,0
+1795746766109,108,Execute raffle,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,3842,616,1,1,http://localhost:3000/v1/raffles/2de60d2d-4dbe-475c-a4d1-00303729e51e/executions,107,0,0
+1795746766301,14,Get execution,200,OK,TG-02 PERF-02 raffle execution load 3-5,text,true,,3826,586,1,1,http://localhost:3000/v1/executions/de38b645-8be5-47b2-b4dc-8ee0e0ed6924,14,0,0
+1795746766338,12,Get result,200,OK,TG-02 PERF-02 raffle execution load 3-5,text,true,,3047,583,1,1,http://localhost:3000/v1/results/6a7ce8fc-6a08-4f57-ba7b-66dcc57271f7,12,0,0
+1795746766351,97,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-5,,false,,8590,3603,1,1,null,0,582,0
+1795746766472,37,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1494,629,1,1,http://localhost:3000/v1/raffles,37,0,0
+1795746766669,13,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/fabe6c5d-186a-4a71-a869-bd21e72e85b7/prizes,12,0,0
+1795746766684,10,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,1,1,http://localhost:3000/v1/raffles/fabe6c5d-186a-4a71-a869-bd21e72e85b7/publish,10,0,0
+1795746766791,22,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1085,616,1,1,http://localhost:3000/v1/raffles/fabe6c5d-186a-4a71-a869-bd21e72e85b7/executions,22,0,0
+1795746766914,8,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,1,1,http://localhost:3000/v1/executions/NOT_FOUND,8,0,0
+1795746767022,7,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,1,1,http://localhost:3000/v1/results/NOT_FOUND,7,0,0
+1795746767132,79,Register user transaction,200,"Number of samples in transaction : 1, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-6,,true,,1791,343,2,2,null,0,177,2
+1795746767309,79,Register unique test user,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1791,343,2,2,http://localhost:3000/v1/auth/register,79,0,2
+1795746767030,93,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-5,,false,,8591,3603,2,2,null,0,687,0
+1795746767208,23,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,23,0,0
+1795746767279,9,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-5,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/d304e199-e4b7-4b3a-923d-82d573e93e99/prizes,9,0,0
+1795746767426,28,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,2,2,http://localhost:3000/v1/raffles/d304e199-e4b7-4b3a-923d-82d573e93e99/publish,28,0,0
+1795746767607,18,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/d304e199-e4b7-4b3a-923d-82d573e93e99/executions,18,0,0
+1795746767728,9,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,9,0,0
+1795746767803,6,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-5,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,6,0,0
+1795746767388,460,PERF-02 create and execute one raffle,200,"Number of samples in transaction : 16, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-6,,true,,28550,10379,1,1,null,0,1547,0
+1795746767559,33,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,33,0,0
+1795746767664,23,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/participants,23,0,0
+1795746767736,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/participants,20,0,0
+1795746767891,53,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/participants,53,0,0
+1795746767973,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/participants,20,0,0
+1795746768048,19,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/participants,19,0,0
+1795746768142,18,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/participants,18,0,0
+1795746768211,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/participants,20,0,0
+1795746768297,22,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/participants,22,0,0
+1795746768389,19,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/participants,19,0,0
+1795746768523,19,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1339,674,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/participants,19,0,0
+1795746768708,11,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/prizes,11,0,0
+1795746768832,44,Publish raffle,200,OK,TG-02 PERF-02 raffle execution load 3-6,text,true,,1744,613,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/publish,43,0,0
+1795746769069,113,Execute raffle,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,3842,616,1,1,http://localhost:3000/v1/raffles/658f73d9-1d44-452e-9879-14b56fe9d31b/executions,113,0,0
+1795746769228,13,Get execution,200,OK,TG-02 PERF-02 raffle execution load 3-6,text,true,,3826,586,1,1,http://localhost:3000/v1/executions/ea955e2a-99b3-439d-8e08-047e5869bf38,13,0,0
+1795746769382,12,Get result,200,OK,TG-02 PERF-02 raffle execution load 3-6,text,true,,3047,583,1,1,http://localhost:3000/v1/results/30be9913-d9cf-4451-a1b3-e26e2f526d9f,12,0,0
+1795746769395,88,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-6,,false,,8591,3603,1,1,null,0,584,0
+1795746769490,31,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1494,629,1,1,http://localhost:3000/v1/raffles,31,0,0
+1795746769524,10,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/0a45d14d-dad4-4f70-9768-b37b6d268b7b/prizes,10,0,0
+1795746769686,12,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,1,1,http://localhost:3000/v1/raffles/0a45d14d-dad4-4f70-9768-b37b6d268b7b/publish,12,0,0
+1795746769842,18,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,1,1,http://localhost:3000/v1/raffles/0a45d14d-dad4-4f70-9768-b37b6d268b7b/executions,18,0,0
+1795746769868,9,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,1,1,http://localhost:3000/v1/executions/NOT_FOUND,9,0,0
+1795746770059,8,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,1,1,http://localhost:3000/v1/results/NOT_FOUND,8,0,0
+1795746770136,137,Register user transaction,200,"Number of samples in transaction : 1, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-7,,true,,1791,343,2,2,null,0,187,2
+1795746770322,137,Register unique test user,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1791,343,2,2,http://localhost:3000/v1/auth/register,137,0,2
+1795746770068,319,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-6,,false,,8591,3603,2,2,null,0,606,0
+1795746770225,225,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,225,0,0
+1795746770527,52,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-6,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/85729995-35ff-4c87-8c45-3cd467966095/prizes,52,0,0
+1795746770775,11,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,2,2,http://localhost:3000/v1/raffles/85729995-35ff-4c87-8c45-3cd467966095/publish,11,0,0
+1795746770827,15,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/85729995-35ff-4c87-8c45-3cd467966095/executions,15,0,0
+1795746770898,8,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,8,0,0
+1795746770984,8,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,8,0,0
+1795746770460,444,PERF-02 create and execute one raffle,200,"Number of samples in transaction : 16, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-7,,true,,28548,10379,1,1,null,0,1664,0
+1795746770591,28,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,28,0,0
+1795746770687,24,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/participants,24,0,0
+1795746770811,19,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/participants,19,0,0
+1795746771022,43,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/participants,43,0,0
+1795746771193,18,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/participants,18,0,0
+1795746771353,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/participants,20,0,0
+1795746771474,22,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/participants,22,0,0
+1795746771534,19,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/participants,19,0,0
+1795746771619,16,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/participants,16,0,0
+1795746771738,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/participants,19,0,0
+1795746771795,19,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1339,674,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/participants,19,0,0
+1795746771997,11,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1223,630,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/prizes,11,0,0
+1795746772156,47,Publish raffle,200,OK,TG-02 PERF-02 raffle execution load 3-7,text,true,,1744,613,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/publish,47,0,0
+1795746772348,116,Execute raffle,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,3842,616,1,1,http://localhost:3000/v1/raffles/c7bfc612-ee78-4873-ab34-6314f4d24bfb/executions,116,0,0
+1795746772490,11,Get execution,200,OK,TG-02 PERF-02 raffle execution load 3-7,text,true,,3826,586,1,1,http://localhost:3000/v1/executions/87212fbe-a7ae-4c83-a2a1-6c4caa8cc36a,11,0,0
+1795746772558,11,Get result,200,OK,TG-02 PERF-02 raffle execution load 3-7,text,true,,3047,583,1,1,http://localhost:3000/v1/results/881d8705-202f-4134-bfb1-5482fccc09e6,11,0,0
+1795746772570,89,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-7,,false,,8591,3603,2,2,null,0,537,0
+1795746772643,32,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1494,629,1,1,http://localhost:3000/v1/raffles,32,0,0
+1795746772869,9,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/8b484d0c-2ff8-4ccb-9d70-f863b38ea340/prizes,9,0,0
+1795746772988,11,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,1,1,http://localhost:3000/v1/raffles/8b484d0c-2ff8-4ccb-9d70-f863b38ea340/publish,11,0,0
+1795746773019,19,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,1,1,http://localhost:3000/v1/raffles/8b484d0c-2ff8-4ccb-9d70-f863b38ea340/executions,19,0,0
+1795746773143,10,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,10,0,0
+1795746773187,8,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,8,0,0
+1795746773126,78,Register user transaction,200,"Number of samples in transaction : 1, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-8,,true,,1791,343,2,2,null,0,126,2
+1795746773252,78,Register unique test user,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1791,343,2,2,http://localhost:3000/v1/auth/register,78,0,2
+1795746773196,86,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-7,,false,,8591,3603,2,2,null,0,647,0
+1795746773198,20,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,20,0,0
+1795746773234,10,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-7,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/b6a9b920-80a8-4c49-b580-471f5bbf56ea/prizes,10,0,0
+1795746773399,25,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,2,2,http://localhost:3000/v1/raffles/b6a9b920-80a8-4c49-b580-471f5bbf56ea/publish,25,0,0
+1795746773623,16,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/b6a9b920-80a8-4c49-b580-471f5bbf56ea/executions,16,0,0
+1795746773746,8,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,8,0,0
+1795746773921,7,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-7,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,7,0,0
+1795746773331,454,PERF-02 create and execute one raffle,200,"Number of samples in transaction : 16, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-8,,true,,28549,10379,1,1,null,0,1527,0
+1795746773432,33,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,33,0,0
+1795746773491,22,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/participants,22,0,0
+1795746773561,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/participants,21,0,0
+1795746773669,19,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/participants,19,0,0
+1795746773844,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/participants,20,0,0
+1795746773884,19,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/participants,19,0,0
+1795746774079,47,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/participants,47,0,0
+1795746774319,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1336,672,1,1,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/participants,20,0,0
+1795746774343,17,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/participants,17,0,0
+1795746774518,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/participants,20,0,0
+1795746774642,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1339,674,1,1,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/participants,20,0,0
+1795746774738,11,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/prizes,11,0,0
+1795746774785,45,Publish raffle,200,OK,TG-02 PERF-02 raffle execution load 3-8,text,true,,1744,613,1,1,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/publish,45,0,0
+1795746775019,117,Execute raffle,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,3842,616,1,1,http://localhost:3000/v1/raffles/79f6d652-ae67-4a2c-b0a6-af198e022bc5/executions,116,0,0
+1795746775189,13,Get execution,200,OK,TG-02 PERF-02 raffle execution load 3-8,text,true,,3826,586,1,1,http://localhost:3000/v1/executions/82f248be-966f-460f-b7fd-86380e99ddf3,13,0,0
+1795746775301,10,Get result,200,OK,TG-02 PERF-02 raffle execution load 3-8,text,true,,3047,583,1,1,http://localhost:3000/v1/results/7dd9a0d5-0736-4d52-aee1-2e639547ea5b,10,0,0
+1795746775312,80,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-8,,false,,8591,3603,1,1,null,0,649,0
+1795746775494,29,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1494,629,1,1,http://localhost:3000/v1/raffles,29,0,0
+1795746775560,8,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/ab4aaad7-865b-4075-99e8-4d057b0b95e0/prizes,8,0,0
+1795746775692,11,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,1,1,http://localhost:3000/v1/raffles/ab4aaad7-865b-4075-99e8-4d057b0b95e0/publish,11,0,0
+1795746775903,18,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,1,1,http://localhost:3000/v1/raffles/ab4aaad7-865b-4075-99e8-4d057b0b95e0/executions,18,0,0
+1795746776018,8,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,1,1,http://localhost:3000/v1/executions/NOT_FOUND,8,0,0
+1795746776035,6,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,1,1,http://localhost:3000/v1/results/NOT_FOUND,6,0,0
+1795746776126,77,Register user transaction,200,"Number of samples in transaction : 1, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-9,,true,,1791,343,2,2,null,0,60,1
+1795746776186,77,Register unique test user,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1791,343,2,2,http://localhost:3000/v1/auth/register,77,0,1
+1795746776042,109,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-8,,false,,8590,3603,2,2,null,0,752,0
+1795746776112,22,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,22,0,0
+1795746776271,7,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-8,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/b026a793-efda-4fc0-a705-db2db9f5fc12/prizes,7,0,0
+1795746776367,27,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,2,2,http://localhost:3000/v1/raffles/b026a793-efda-4fc0-a705-db2db9f5fc12/publish,27,0,0
+1795746776481,19,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/b026a793-efda-4fc0-a705-db2db9f5fc12/executions,19,0,0
+1795746776685,10,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,10,0,0
+1795746776878,24,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-8,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1847,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,24,0,0
+1795746776264,442,PERF-02 create and execute one raffle,200,"Number of samples in transaction : 16, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-9,,true,,28549,10379,1,1,null,0,1757,0
+1795746776412,35,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,35,0,0
+1795746776513,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/participants,20,0,0
+1795746776632,16,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/participants,16,0,0
+1795746776822,23,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/participants,23,0,0
+1795746776868,24,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1337,672,2,2,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/participants,24,0,0
+1795746777065,25,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/participants,25,0,0
+1795746777193,33,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/participants,33,0,0
+1795746777408,17,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/participants,17,0,0
+1795746777530,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/participants,21,0,0
+1795746777745,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1337,672,1,1,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/participants,20,0,0
+1795746777782,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1339,674,1,1,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/participants,21,0,0
+1795746777940,10,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/prizes,10,0,0
+1795746778028,47,Publish raffle,200,OK,TG-02 PERF-02 raffle execution load 3-9,text,true,,1744,613,1,1,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/publish,47,0,0
+1795746778214,106,Execute raffle,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,3842,616,1,1,http://localhost:3000/v1/raffles/b1e489b7-a598-4b42-9bbe-428b2e6ee8d9/executions,106,0,0
+1795746778371,13,Get execution,200,OK,TG-02 PERF-02 raffle execution load 3-9,text,true,,3826,586,1,1,http://localhost:3000/v1/executions/f90a9b4d-c816-40fc-812b-f605c133b01c,13,0,0
+1795746778452,11,Get result,200,OK,TG-02 PERF-02 raffle execution load 3-9,text,true,,3046,583,1,1,http://localhost:3000/v1/results/365ae7b2-8feb-4ea1-961b-1374da7bd1a4,11,0,0
+1795746778463,84,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-9,,false,,8591,3603,1,2,null,0,553,0
+1795746778651,29,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1494,629,1,1,http://localhost:3000/v1/raffles,29,0,0
+1795746778699,9,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/7ba45ed6-af47-4a22-b9a9-0dc22171398a/prizes,9,0,0
+1795746778854,10,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,1,1,http://localhost:3000/v1/raffles/7ba45ed6-af47-4a22-b9a9-0dc22171398a/publish,10,0,0
+1795746778876,19,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,1,1,http://localhost:3000/v1/raffles/7ba45ed6-af47-4a22-b9a9-0dc22171398a/executions,19,0,0
+1795746779026,9,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,1,1,http://localhost:3000/v1/executions/NOT_FOUND,9,0,0
+1795746779091,8,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,1,2,http://localhost:3000/v1/results/NOT_FOUND,8,0,0
+1795746779130,98,Register user transaction,200,"Number of samples in transaction : 1, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-10,,true,,1791,343,2,2,null,0,115,1
+1795746779245,98,Register unique test user,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1791,343,2,2,http://localhost:3000/v1/auth/register,98,0,1
+1795746779100,116,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-9,,false,,8591,3603,2,2,null,0,494,0
+1795746779140,24,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,24,0,0
+1795746779309,11,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-9,text,true,,1225,630,2,2,http://localhost:3000/v1/raffles/7caf7258-eb1c-4193-9f90-a2d18daf5225/prizes,11,0,0
+1795746779398,17,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,2,2,http://localhost:3000/v1/raffles/7caf7258-eb1c-4193-9f90-a2d18daf5225/publish,17,0,0
+1795746779510,44,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,2,2,http://localhost:3000/v1/raffles/7caf7258-eb1c-4193-9f90-a2d18daf5225/executions,44,0,0
+1795746779611,10,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,2,2,http://localhost:3000/v1/executions/NOT_FOUND,10,0,0
+1795746779699,10,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,2,2,http://localhost:3000/v1/results/NOT_FOUND,10,0,0
+1795746779344,455,PERF-02 create and execute one raffle,200,"Number of samples in transaction : 16, number of failing samples : 0",TG-02 PERF-02 raffle execution load 3-10,,true,,28562,10389,1,1,null,0,1690,0
+1795746779485,49,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1494,629,2,2,http://localhost:3000/v1/raffles,49,0,0
+1795746779723,31,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1338,673,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/participants,31,0,0
+1795746779952,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1337,673,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/participants,21,0,0
+1795746780026,24,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1338,673,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/participants,24,0,0
+1795746780066,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1338,673,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/participants,21,0,0
+1795746780281,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1338,673,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/participants,20,0,0
+1795746780442,23,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1338,673,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/participants,23,0,0
+1795746780494,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1338,673,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/participants,20,0,0
+1795746780567,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1338,673,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/participants,21,0,0
+1795746780601,21,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1338,673,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/participants,21,0,0
+1795746780805,20,Create one participant,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1340,675,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/participants,20,0,0
+1795746780913,9,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/prizes,9,0,0
+1795746781054,41,Publish raffle,200,OK,TG-02 PERF-02 raffle execution load 3-10,text,true,,1744,613,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/publish,41,0,0
+1795746781206,107,Execute raffle,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,3843,616,1,1,http://localhost:3000/v1/raffles/943434a2-64c6-4c34-bf68-74af0e517b4e/executions,107,0,0
+1795746781408,15,Get execution,200,OK,TG-02 PERF-02 raffle execution load 3-10,text,true,,3827,586,1,1,http://localhost:3000/v1/executions/df23cd4e-34a6-4cd8-91df-384e2f6a771b,15,0,0
+1795746781477,12,Get result,200,OK,TG-02 PERF-02 raffle execution load 3-10,text,true,,3048,583,1,1,http://localhost:3000/v1/results/93de8817-3119-48a8-8848-be4619b51f17,12,0,0
+1795746781489,82,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-10,,false,,8591,3603,1,1,null,0,553,0
+1795746781532,29,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1494,629,1,1,http://localhost:3000/v1/raffles,29,0,0
+1795746781677,10,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/9cdc7d84-f092-458a-aa61-78564d27063d/prizes,10,0,0
+1795746781846,12,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,1,1,http://localhost:3000/v1/raffles/9cdc7d84-f092-458a-aa61-78564d27063d/publish,12,0,0
+1795746781913,15,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,1,1,http://localhost:3000/v1/raffles/9cdc7d84-f092-458a-aa61-78564d27063d/executions,15,0,0
+1795746782022,8,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,1,1,http://localhost:3000/v1/executions/NOT_FOUND,8,0,0
+1795746782116,8,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,1,1,http://localhost:3000/v1/results/NOT_FOUND,8,0,0
+1795746782125,96,PERF-02 create and execute one raffle,409,"Number of samples in transaction : 6, number of failing samples : 4",TG-02 PERF-02 raffle execution load 3-10,,false,,8591,3603,1,1,null,0,669,0
+1795746782158,22,Create raffle,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1494,629,1,1,http://localhost:3000/v1/raffles,22,0,0
+1795746782376,9,Create prize,201,Created,TG-02 PERF-02 raffle execution load 3-10,text,true,,1225,630,1,1,http://localhost:3000/v1/raffles/0fbb7af8-bc6c-4d93-aa5c-1d9968705619/prizes,9,0,0
+1795746782541,25,Publish raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[200]]]
+
+/",1094,613,1,1,http://localhost:3000/v1/raffles/0fbb7af8-bc6c-4d93-aa5c-1d9968705619/publish,25,0,0
+1795746782626,24,Execute raffle,409,Conflict,TG-02 PERF-02 raffle execution load 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[409]]]
+
+****** comparison: [[[201]]]
+
+/",1086,616,1,1,http://localhost:3000/v1/raffles/0fbb7af8-bc6c-4d93-aa5c-1d9968705619/executions,23,0,0
+1795746782790,8,Get execution,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1844,559,1,1,http://localhost:3000/v1/executions/NOT_FOUND,8,0,0
+1795746782882,8,Get result,500,Internal Server Error,TG-02 PERF-02 raffle execution load 3-10,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[5]]]00
+
+****** comparison: [[[2]]]00
+
+/",1848,556,1,1,http://localhost:3000/v1/results/NOT_FOUND,8,0,0

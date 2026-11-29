@@ -1,0 +1,71 @@
+{
+  "cleanupRequested": false,
+  "before": {
+    "identity": {
+      "database_name": "randomfates_i2_test",
+      "user_name": "randomfates_i2",
+      "server_version": "16.15"
+    },
+    "expectedDomainTables": 16,
+    "presentDomainTables": 16,
+    "technicalMigrationTablePresent": true,
+    "migrations": [
+      {
+        "migration_name": "20261126_i2_initial",
+        "applied": true
+      }
+    ],
+    "counts": {
+      "audit_logs": 0,
+      "auth_otp_challenges": 0,
+      "executions": 0,
+      "import_jobs": 0,
+      "participants": 0,
+      "payments": 0,
+      "plans": 0,
+      "prizes": 0,
+      "raffles": 0,
+      "realtime_events": 0,
+      "result_winners": 0,
+      "results": 0,
+      "sessions": 0,
+      "subscriptions": 0,
+      "usage_metrics": 0,
+      "users": 0
+    }
+  },
+  "after": {
+    "identity": {
+      "database_name": "randomfates_i2_test",
+      "user_name": "randomfates_i2",
+      "server_version": "16.15"
+    },
+    "expectedDomainTables": 16,
+    "presentDomainTables": 16,
+    "technicalMigrationTablePresent": true,
+    "migrations": [
+      {
+        "migration_name": "20261126_i2_initial",
+        "applied": true
+      }
+    ],
+    "counts": {
+      "audit_logs": 0,
+      "auth_otp_challenges": 0,
+      "executions": 0,
+      "import_jobs": 0,
+      "participants": 0,
+      "payments": 0,
+      "plans": 0,
+      "prizes": 0,
+      "raffles": 0,
+      "realtime_events": 0,
+      "result_winners": 0,
+      "results": 0,
+      "sessions": 0,
+      "subscriptions": 0,
+      "usage_metrics": 0,
+      "users": 0
+    }
+  }
+}

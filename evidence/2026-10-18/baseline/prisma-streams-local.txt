@@ -1,0 +1,10 @@
+@prisma/streams-local@0.1.2
+node_modules/@prisma/streams-local
+  @prisma/streams-local@"0.1.2" from @prisma/dev@0.24.3
+  node_modules/@prisma/dev
+    @prisma/dev@"0.24.3" from prisma@7.8.0
+    node_modules/prisma
+      prisma@"^7.8.0" from the root project
+      peerOptional prisma@"*" from @prisma/client@7.8.0
+      node_modules/@prisma/client
+        @prisma/client@"^7.8.0" from the root project

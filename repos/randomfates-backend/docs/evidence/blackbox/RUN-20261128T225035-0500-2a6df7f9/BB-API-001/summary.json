@@ -1,0 +1,73 @@
+{
+  "run_id": "RUN-20261128T225035-0500-2a6df7f9",
+  "case_id": "BB-API-001",
+  "state": "PASS",
+  "http_expected": 200,
+  "http_observed": 200,
+  "method": "GET",
+  "request_url": "http://127.0.0.1:13000/v1/health",
+  "response_time_ms": 17,
+  "started_at": "2026-11-28T22:50:53.0243935-05:00",
+  "finished_at": "2026-11-28T22:50:55.9686694-05:00",
+  "cli_exit_code": 0,
+  "process_duration_ms": 2927,
+  "assertions": [
+    {
+      "uid": "T-kTbSKgimv2ilbusp6W7",
+      "lhsExpr": "res.status",
+      "rhsExpr": "eq 200",
+      "rhsOperand": "200",
+      "operator": "eq",
+      "status": "pass"
+    },
+    {
+      "uid": "BgzhEv9ol3bq5QUPhdhet",
+      "lhsExpr": "res.body.success",
+      "rhsExpr": "isTruthy",
+      "rhsOperand": "",
+      "operator": "isTruthy",
+      "status": "pass"
+    },
+    {
+      "uid": "RX0YhaFFYmDXCu8bf5dzW",
+      "lhsExpr": "res.body.message",
+      "rhsExpr": "isString",
+      "rhsOperand": "",
+      "operator": "isString",
+      "status": "pass"
+    }
+  ],
+  "tests": [
+    {
+      "description": "BB-API-001 | HTTP 200",
+      "status": "pass",
+      "uid": "m62uTvBqRIrb8MrfpK21-"
+    },
+    {
+      "description": "BB-API-001 | JSON y sobre de respuesta",
+      "status": "pass",
+      "uid": "hoP9WRfimcsTrdDAYR1vg"
+    },
+    {
+      "description": "BB-API-001 | Campo data presente",
+      "status": "pass",
+      "uid": "GfMs8VNjWte9ZOWgvYCi7"
+    },
+    {
+      "description": "Estado y timestamp presentes",
+      "status": "pass",
+      "uid": "s1QdeeHw1yQs0N0zmXAyv"
+    }
+  ],
+  "supplemental_checks": {
+    "success_is_true": "PASS",
+    "data.status_equals_ok": "PASS",
+    "source": "results.json, response.data; verificación adicional del reporte real, sin modificar ni sumar Tests de Bruno"
+  },
+  "reports": {
+    "json": "BB-API-001/results.json",
+    "junit": "BB-API-001/results.xml",
+    "html": "BB-API-001/results.html"
+  },
+  "warning": "toBrunoAuth failed: Unsupported auth type; no fatal, CLI exit 0"
+}

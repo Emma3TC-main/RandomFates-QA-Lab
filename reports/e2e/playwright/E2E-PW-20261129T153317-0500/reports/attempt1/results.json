@@ -1,0 +1,997 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\playwright.config.cjs",
+    "rootDir": "C:/Users/PC/AppData/Local/RandomFates-QA/playwright-e2e/tests",
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\runs\\E2E-PW-20261129T153317-0500\\private\\attempt1\\results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\runs\\E2E-PW-20261129T153317-0500\\private\\attempt1\\junit.xml"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\runs\\E2E-PW-20261129T153317-0500\\private\\attempt1\\html",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/PC/AppData/Local/RandomFates-QA/playwright-e2e/runs/E2E-PW-20261129T153317-0500/private/attempt1/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/PC/AppData/Local/RandomFates-QA/playwright-e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "randomfates.spec.cjs"
+        ],
+        "timeout": 65000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "randomfates.spec.cjs",
+      "file": "randomfates.spec.cjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "E2E-001 | Inicio y conexión real a Blackbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1942,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Frontend 200, health Blackbox 200 y success verdadero",
+                      "duration": 9
+                    },
+                    {
+                      "title": "Renderizado del encabezado principal",
+                      "duration": 41
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:41:36.553Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-d5073b46e1cca147b763",
+          "file": "randomfates.spec.cjs",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "E2E-002 | Navegación pública Acerca y Contacto",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1696,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Acerca navega a /about y muestra su contenido",
+                      "duration": 126
+                    },
+                    {
+                      "title": "Contacto navega a /contact y muestra su formulario",
+                      "duration": 11
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:41:38.755Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-b2b07fa3e594927e6144",
+          "file": "randomfates.spec.cjs",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "E2E-003 | Control principal Empezar ahora",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12918,
+                  "error": {
+                    "message": "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /\\/login$/\nReceived string:  \"http://127.0.0.1:5173/register\"\nTimeout: 10000ms\n\nCall log:\n  - Expect \"toHaveURL\" with timeout 10000ms\n    14 × unexpected value \"http://127.0.0.1:5173/register\"\n",
+                    "stack": "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /\\/login$/\nReceived string:  \"http://127.0.0.1:5173/register\"\nTimeout: 10000ms\n\nCall log:\n  - Expect \"toHaveURL\" with timeout 10000ms\n    14 × unexpected value \"http://127.0.0.1:5173/register\"\n\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:18:104\n    at check (C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\helpers.cjs:60:49)\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:18:8",
+                    "location": {
+                      "file": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs",
+                      "column": 104,
+                      "line": 18
+                    },
+                    "snippet": "  16 | test('E2E-003 | Control principal Empezar ahora',async({page,audit})=>{\n  17 |  await page.goto('/');await page.getByRole('button',{name:'Empezar ahora',exact:true}).click();\n> 18 |  await check(audit,'El visitante llega al formulario de inicio de sesión',async()=>{await expect(page).toHaveURL(/\\/login$/);await expect(page.getByRole('heading',{name:'Iniciar sesión',exact:true})).toBeVisible();});\n     |                                                                                                        ^\n  19 |  await shot(page,audit,'login-form','Empezar conduce a login','Formulario de acceso visible');\n  20 | });\n  21 | test('E2E-004 | Ruta inexistente y retorno seguro',async({page,audit})=>{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs",
+                        "column": 104,
+                        "line": 18
+                      },
+                      "message": "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /\\/login$/\nReceived string:  \"http://127.0.0.1:5173/register\"\nTimeout: 10000ms\n\nCall log:\n  - Expect \"toHaveURL\" with timeout 10000ms\n    14 × unexpected value \"http://127.0.0.1:5173/register\"\n\n\n  16 | test('E2E-003 | Control principal Empezar ahora',async({page,audit})=>{\n  17 |  await page.goto('/');await page.getByRole('button',{name:'Empezar ahora',exact:true}).click();\n> 18 |  await check(audit,'El visitante llega al formulario de inicio de sesión',async()=>{await expect(page).toHaveURL(/\\/login$/);await expect(page.getByRole('heading',{name:'Iniciar sesión',exact:true})).toBeVisible();});\n     |                                                                                                        ^\n  19 |  await shot(page,audit,'login-form','Empezar conduce a login','Formulario de acceso visible');\n  20 | });\n  21 | test('E2E-004 | Ruta inexistente y retorno seguro',async({page,audit})=>{\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:18:104\n    at check (C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\helpers.cjs:60:49)\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:18:8"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "El visitante llega al formulario de inicio de sesión",
+                      "duration": 10016,
+                      "error": {
+                        "message": "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /\\/login$/\nReceived string:  \"http://127.0.0.1:5173/register\"\nTimeout: 10000ms\n\nCall log:\n  - Expect \"toHaveURL\" with timeout 10000ms\n    14 × unexpected value \"http://127.0.0.1:5173/register\"\n",
+                        "stack": "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /\\/login$/\nReceived string:  \"http://127.0.0.1:5173/register\"\nTimeout: 10000ms\n\nCall log:\n  - Expect \"toHaveURL\" with timeout 10000ms\n    14 × unexpected value \"http://127.0.0.1:5173/register\"\n\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:18:104\n    at check (C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\helpers.cjs:60:49)\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:18:8",
+                        "location": {
+                          "file": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs",
+                          "column": 104,
+                          "line": 18
+                        },
+                        "snippet": "  16 | test('E2E-003 | Control principal Empezar ahora',async({page,audit})=>{\n  17 |  await page.goto('/');await page.getByRole('button',{name:'Empezar ahora',exact:true}).click();\n> 18 |  await check(audit,'El visitante llega al formulario de inicio de sesión',async()=>{await expect(page).toHaveURL(/\\/login$/);await expect(page.getByRole('heading',{name:'Iniciar sesión',exact:true})).toBeVisible();});\n     |                                                                                                        ^\n  19 |  await shot(page,audit,'login-form','Empezar conduce a login','Formulario de acceso visible');\n  20 | });\n  21 | test('E2E-004 | Ruta inexistente y retorno seguro',async({page,audit})=>{"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:41:40.469Z",
+                  "annotations": [],
+                  "attachments": [],
+                  "errorLocation": {
+                    "file": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs",
+                    "column": 104,
+                    "line": 18
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-7c8e13577a4780a0375c",
+          "file": "randomfates.spec.cjs",
+          "line": 16,
+          "column": 1
+        },
+        {
+          "title": "E2E-004 | Ruta inexistente y retorno seguro",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1693,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "La ruta desconocida muestra NotFound",
+                      "duration": 36
+                    },
+                    {
+                      "title": "El enlace de recuperación vuelve al inicio",
+                      "duration": 11
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:41:54.665Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-8bacf0f4af9285383145",
+          "file": "randomfates.spec.cjs",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "E2E-005 | Protección de dashboard sin sesión",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1057,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Visitante redirigido a login sin datos del dashboard",
+                      "duration": 32
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:41:56.656Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-7c8cb8210ec9c784dc07",
+          "file": "randomfates.spec.cjs",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "E2E-006 | Inicio de autenticación sin token final",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1753,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "POST /auth/login devuelve 200 y desafío OTP, sin sesión final",
+                      "duration": 17
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:41:57.733Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-d3296f3cc666b8e5698d",
+          "file": "randomfates.spec.cjs",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "E2E-007 | Verificación OTP y sesión USER",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2835,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "POST /auth/login devuelve 200 y desafío OTP, sin sesión final",
+                      "duration": 16
+                    },
+                    {
+                      "title": "Expect \"poll toBe\"",
+                      "duration": 339
+                    },
+                    {
+                      "title": "OTP real devuelve 200 y sesión del rol requerido",
+                      "duration": 35,
+                      "steps": [
+                        {
+                          "title": "Expect \"poll toEqual\"",
+                          "duration": 23
+                        }
+                      ]
+                    },
+                    {
+                      "title": "El USER llega a Resumen General tras OTP",
+                      "duration": 11
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:41:59.499Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-beb0be111db49e68ac5a",
+          "file": "randomfates.spec.cjs",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "E2E-008 | Dashboard autenticado con datos reales",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1667,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Contexto aislado reutiliza sesión obtenida por login y OTP reales",
+                      "duration": 48
+                    },
+                    {
+                      "title": "Dashboard obtiene sorteos reales HTTP 200",
+                      "duration": 34
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:02.347Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-48a8b7590ce3f50ddf26",
+          "file": "randomfates.spec.cjs",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "E2E-009 | Logout elimina sesión y protege rutas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3141,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "POST /auth/login devuelve 200 y desafío OTP, sin sesión final",
+                      "duration": 18
+                    },
+                    {
+                      "title": "Expect \"poll toBe\"",
+                      "duration": 351
+                    },
+                    {
+                      "title": "OTP real devuelve 200 y sesión del rol requerido",
+                      "duration": 34,
+                      "steps": [
+                        {
+                          "title": "Expect \"poll toEqual\"",
+                          "duration": 8
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Logout HTTP 200 elimina tokens locales",
+                      "duration": 17
+                    },
+                    {
+                      "title": "El dashboard vuelve a exigir login",
+                      "duration": 13
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:04.028Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-afc1587112ea30261d76",
+          "file": "randomfates.spec.cjs",
+          "line": 47,
+          "column": 1
+        },
+        {
+          "title": "E2E-010 | Cuenta sintética consultada por la UI",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1642,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Contexto aislado reutiliza sesión obtenida por login y OTP reales",
+                      "duration": 54
+                    },
+                    {
+                      "title": "La cuenta consulta /auth/me real con HTTP 200",
+                      "duration": 4
+                    },
+                    {
+                      "title": "Correo visible coincide con /auth/me y con USER A",
+                      "duration": 10
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:07.186Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-e2421aa2395902c03eb3",
+          "file": "randomfates.spec.cjs",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "E2E-011 | Navegación USER por sorteos y catálogo de juegos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1339,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Contexto aislado reutiliza sesión obtenida por login y OTP reales",
+                      "duration": 53
+                    },
+                    {
+                      "title": "Sorteos accesible para USER",
+                      "duration": 10
+                    },
+                    {
+                      "title": "Catálogo de juegos accesible sin jugar",
+                      "duration": 14
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:08.843Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-50180d29f679eefdd549",
+          "file": "randomfates.spec.cjs",
+          "line": 59,
+          "column": 1
+        },
+        {
+          "title": "E2E-012 | USER A no ve el sorteo privado de USER B",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2084,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Contexto aislado reutiliza sesión obtenida por login y OTP reales",
+                      "duration": 53
+                    },
+                    {
+                      "title": "La lista propia incluye fixture A y excluye fixture B",
+                      "duration": 39
+                    },
+                    {
+                      "title": "Acceso directo al recurso ajeno devuelve 403",
+                      "duration": 19
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:10.197Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-9ce0f37441369363a98e",
+          "file": "randomfates.spec.cjs",
+          "line": 66,
+          "column": 1
+        },
+        {
+          "title": "E2E-013 | Validación negativa de credenciales vacías",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1134,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "El formulario informa campos obligatorios y no llama login",
+                      "duration": 13
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:12.299Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-2c1857393e901a1bebc3",
+          "file": "randomfates.spec.cjs",
+          "line": 79,
+          "column": 1
+        },
+        {
+          "title": "E2E-014 | USER no accede a consola administrativa",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1464,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Contexto aislado reutiliza sesión obtenida por login y OTP reales",
+                      "duration": 53
+                    },
+                    {
+                      "title": "Guard administrativo redirige USER al acceso ADMIN",
+                      "duration": 34
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:13.448Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-5ad00bf47cdfef3bb41d",
+          "file": "randomfates.spec.cjs",
+          "line": 85,
+          "column": 1
+        },
+        {
+          "title": "E2E-015 | ADMIN con OTP accede a dashboard",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3215,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "POST /auth/login devuelve 200 y desafío OTP, sin sesión final",
+                      "duration": 18
+                    },
+                    {
+                      "title": "Expect \"poll toBe\"",
+                      "duration": 334
+                    },
+                    {
+                      "title": "OTP real devuelve 200 y sesión del rol requerido",
+                      "duration": 27,
+                      "steps": [
+                        {
+                          "title": "Expect \"poll toEqual\"",
+                          "duration": 17
+                        }
+                      ]
+                    },
+                    {
+                      "title": "ADMIN obtiene KPI HTTP 200 y dashboard visible",
+                      "duration": 23
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:14.926Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-7117d82bc405d514b1c5",
+          "file": "randomfates.spec.cjs",
+          "line": 90,
+          "column": 1
+        },
+        {
+          "title": "E2E-016 | Consulta administrativa de usuarios",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1443,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Contexto aislado reutiliza sesión obtenida por login y OTP reales",
+                      "duration": 29
+                    },
+                    {
+                      "title": "Consulta ADMIN HTTP 200 con cuentas sintéticas existentes",
+                      "duration": 37
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:18.155Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-386e9d1854f65a4ff50e",
+          "file": "randomfates.spec.cjs",
+          "line": 95,
+          "column": 1
+        },
+        {
+          "title": "E2E-017 | KPI del dashboard representa respuesta API",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11821,
+                  "error": {
+                    "message": "Error: expect(locator).toBeVisible() failed\n\nLocator:  getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  10000ms\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })\n",
+                    "stack": "Error: expect(locator).toBeVisible() failed\n\nLocator:  getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  10000ms\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })\n\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:105:84\n    at check (C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\helpers.cjs:60:49)\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:102:8",
+                    "location": {
+                      "file": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs",
+                      "column": 84,
+                      "line": 105
+                    },
+                    "snippet": "  103 |    expect(r.status()).toBe(200);expect(Array.isArray(b.data)).toBe(true);\n  104 |    const label=page.getByText('SORTEOS TOTALES',{exact:true});const card=label.locator('..');\n> 105 |    await expect(card.getByRole('heading',{name:String(b.data.length),exact:true})).toBeVisible();\n      |                                                                                    ^\n  106 |  });\n  107 |  await shot(page,audit,'api-kpi','KPI coincide con el conjunto real de datos','Total de sorteos comparado con API Blackbox');\n  108 | });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs",
+                        "column": 84,
+                        "line": 105
+                      },
+                      "message": "Error: expect(locator).toBeVisible() failed\n\nLocator:  getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  10000ms\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })\n\n\n  103 |    expect(r.status()).toBe(200);expect(Array.isArray(b.data)).toBe(true);\n  104 |    const label=page.getByText('SORTEOS TOTALES',{exact:true});const card=label.locator('..');\n> 105 |    await expect(card.getByRole('heading',{name:String(b.data.length),exact:true})).toBeVisible();\n      |                                                                                    ^\n  106 |  });\n  107 |  await shot(page,audit,'api-kpi','KPI coincide con el conjunto real de datos','Total de sorteos comparado con API Blackbox');\n  108 | });\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:105:84\n    at check (C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\helpers.cjs:60:49)\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:102:8"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Contexto aislado reutiliza sesión obtenida por login y OTP reales",
+                      "duration": 55
+                    },
+                    {
+                      "title": "KPI Sorteos totales coincide con longitud de la respuesta real",
+                      "duration": 10015,
+                      "error": {
+                        "message": "Error: expect(locator).toBeVisible() failed\n\nLocator:  getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  10000ms\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })\n",
+                        "stack": "Error: expect(locator).toBeVisible() failed\n\nLocator:  getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  10000ms\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 10000ms\n  - waiting for getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })\n\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:105:84\n    at check (C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\helpers.cjs:60:49)\n    at C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs:102:8",
+                        "location": {
+                          "file": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs",
+                          "column": 84,
+                          "line": 105
+                        },
+                        "snippet": "  103 |    expect(r.status()).toBe(200);expect(Array.isArray(b.data)).toBe(true);\n  104 |    const label=page.getByText('SORTEOS TOTALES',{exact:true});const card=label.locator('..');\n> 105 |    await expect(card.getByRole('heading',{name:String(b.data.length),exact:true})).toBeVisible();\n      |                                                                                    ^\n  106 |  });\n  107 |  await shot(page,audit,'api-kpi','KPI coincide con el conjunto real de datos','Total de sorteos comparado con API Blackbox');\n  108 | });"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:19.617Z",
+                  "annotations": [],
+                  "attachments": [],
+                  "errorLocation": {
+                    "file": "C:\\Users\\PC\\AppData\\Local\\RandomFates-QA\\playwright-e2e\\tests\\randomfates.spec.cjs",
+                    "column": 84,
+                    "line": 105
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-6540936ffc7e93d4195e",
+          "file": "randomfates.spec.cjs",
+          "line": 100,
+          "column": 1
+        },
+        {
+          "title": "E2E-018 | Consola, red y recursos en flujo representativo",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 65000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2245,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Contexto aislado reutiliza sesión obtenida por login y OTP reales",
+                      "duration": 49
+                    },
+                    {
+                      "title": "La cuenta consulta /auth/me real con HTTP 200",
+                      "duration": 5
+                    },
+                    {
+                      "title": "Sin errores JS ni errores console ni HTTP inesperados en el flujo",
+                      "duration": 6
+                    }
+                  ],
+                  "startTime": "2026-11-29T20:42:32.721Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fc0158ca83475d9c1649-dedbaf1d6a35440dde06",
+          "file": "randomfates.spec.cjs",
+          "line": 109,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T20:41:35.598Z",
+    "duration": 59775.952,
+    "expected": 16,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

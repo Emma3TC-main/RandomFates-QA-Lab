@@ -1,0 +1,43 @@
+# Matriz de trazabilidad
+
+Los identificadores CAR-01 a CAR-22 siguen el orden de las 22 características de la tabla 5 del plan. La existencia de documentación no equivale a implementación ni a prueba aprobada: esos estados se muestran por separado. Ningún caso fue ejecutado durante esta corrección.
+
+| ID | Característica del plan | Implementación/código relevante | Documentación y casos | Estado de implementación | Estado de prueba |
+| --- | --- | --- | --- | --- | --- |
+| CAR-01 | Motor de aleatoriedad verificable | `random-engine.ts`, `execution.service.ts`, `result.service.ts` | [Escenario 03](escenarios/03-ejecucion-resultados-persistencia.md): RNG-01/02, EXE-01 | Implementado; la verificación pública consulta evidencia persistida, no recompone la semilla | Pendiente de ejecución |
+| CAR-02 | Validación y limpieza de participantes | `participant.schemas.ts`, `participant.service.ts`, `CsvParticipantsImporter.jsx` | [Escenario 02](escenarios/02-sorteos-participantes-premios.md): PAR-01 a PAR-04 | Parcial: validación manual y lote JSON etiquetado CSV; no parser XLSX backend | Pendiente de ejecución |
+| CAR-03 | Transiciones de estado | `raffle.service.ts`, `execution.service.ts`, enums de dominio | [Escenarios 02](escenarios/02-sorteos-participantes-premios.md) y [03](escenarios/03-ejecucion-resultados-persistencia.md): RAF-03, EXE-01 a EXE-04 | Implementado con riesgos de concurrencia/atomicidad registrados | Pendiente de ejecución |
+| CAR-04 | Registro, login y recuperación de acceso | `auth.service.ts`, rutas/controladores auth; sin reset completo | [Escenario 01](escenarios/01-autenticacion-y-acceso.md): AUTH-01 a AUTH-04, AUTH-08 | Parcial: registro/login/OTP implementados; recuperación ausente | Pendiente de ejecución; AUTH-08 previsto N/A |
+| CAR-05 | JWT y refresh tokens | `jwt.service.ts`, `auth.service.ts`, modelo `Session`, `client.js` | [Escenario 01](escenarios/01-autenticacion-y-acceso.md) y [05](escenarios/05-api-frontend-e2e.md): AUTH-05/06, FE-03 | Implementado; refresh frontend ante 401 | Pendiente de ejecución |
+| CAR-06 | Roles y autorización RBAC | `auth.middleware.ts`, `admin-security.middleware.ts`, comprobaciones de propietario | [Escenarios 01](escenarios/01-autenticacion-y-acceso.md), [04](escenarios/04-planes-pagos-administracion.md) y [06](escenarios/06-no-funcionales-y-regresion.md): AUTH-07, ADM-04, SEC-02 | Implementado para `USER`, `PREMIUM`, `ADMIN`, propiedad y MFA reciente donde corresponde | Pendiente de ejecución |
+| CAR-07 | Gestión de sorteos | rutas/controlador/servicio de raffles | [Escenario 02](escenarios/02-sorteos-participantes-premios.md): RAF-01 a RAF-04 | Implementado para crear, consultar, editar, publicar, cancelar y borrado lógico | Pendiente de ejecución |
+| CAR-08 | Gestión de participantes y premios | módulos participants/prizes | [Escenario 02](escenarios/02-sorteos-participantes-premios.md): PAR-01 a PAR-04, PRI-01/02 | Parcial: altas/listas/bajas; actualización no expuesta | Pendiente de ejecución |
+| CAR-09 | Ejecución y resultado auditable | `execution.service.ts`, `result.service.ts`, motor aleatorio | [Escenario 03](escenarios/03-ejecucion-resultados-persistencia.md): EXE-01 a EXE-05, RNG-01/02 | Implementado con evidencia/hash y limitaciones documentadas | Pendiente de ejecución |
+| CAR-10 | Persistencia e integridad transaccional | `schema.prisma`, transacciones Prisma en ejecución, lotes y billing | [Escenarios 02](escenarios/02-sorteos-participantes-premios.md), [03](escenarios/03-ejecucion-resultados-persistencia.md) y [04](escenarios/04-planes-pagos-administracion.md): PAR-03, EXE-04, PAY-02/03 | Implementado parcialmente; no se recibieron migraciones versionadas | Pendiente de ejecución |
+| CAR-11 | API REST y contratos | routers, controladores, validadores Zod, middleware de error | [Escenario 05](escenarios/05-api-frontend-e2e.md): API-01 a API-03 | Implementado; divergencias con documentación anterior se resuelven por código | Pendiente de ejecución |
+| CAR-12 | Comunicación en tiempo real | Carpeta/README `infrastructure/websocket`, modelo `RealtimeEvent`, `realtime.service.ts`, llamadas en `execution.service.ts`; red frontend por `client.js` | [Escenario 03](escenarios/03-ejecucion-resultados-persistencia.md): RT-01/02; [arquitectura](../tecnico/arquitectura.md) | **Infraestructura preparada y persistencia backend parcial:** `emit` inserta eventos y registra log. **Backend Socket.IO/WebSocket:** no identificado. **Frontend WebSocket:** no identificado. **Integración E2E:** ausente/bloqueada | RT-01 pendiente de ejecución; RT-02 E2E bloqueado |
+| CAR-13 | Planes y restricciones Free/Premium | `entitlements.service.ts`, billing/account | [Escenario 04](escenarios/04-planes-pagos-administracion.md): ENT-01/02 | Implementado según límites y features del código | Pendiente de ejecución |
+| CAR-14 | Integración PayPal Sandbox | `paypal.gateway.ts`, `billing.service.ts`, rutas/páginas billing | [Escenarios 04](escenarios/04-planes-pagos-administracion.md) y [05](escenarios/05-api-frontend-e2e.md): PAY-01 a PAY-04, E2E-02 | Implementado para Sandbox o mock técnico configurable; no se afirma integración productiva | Pendiente de ejecución |
+| CAR-15 | OTP y correo transaccional | `auth.service.ts`, utilidades OTP, `mail.service.ts`, Resend | [Escenarios 01](escenarios/01-autenticacion-y-acceso.md) y [06](escenarios/06-no-funcionales-y-regresion.md): AUTH-03/04, SEC-01 | Implementado; requiere configuración y datos de prueba autorizados | Pendiente de ejecución |
+| CAR-16 | Panel administrativo y auditoría | `/ops-console` con dashboard/games/users; API `/ops/kpis`, `/ops/audit-logs` y `/users*`; guards/middlewares | [Escenario 04](escenarios/04-planes-pagos-administracion.md): ADM-01 a ADM-04 | Parcial: consola protegida y APIs implementadas; no se identificó pantalla dedicada de audit logs/pagos | Pendiente de ejecución |
+| CAR-17 | Flujo E2E crítico de sorteo | páginas/servicios frontend + API + Prisma | [Escenario 05](escenarios/05-api-frontend-e2e.md): E2E-01 | Componentes del flujo implementados | Pendiente de ejecución |
+| CAR-18 | Funcionalidad e interfaz web | `AppRouter.jsx`, páginas, formularios, `useGameRaffle`, hooks y componentes Random/Roulette/Slots | [Escenario 05](escenarios/05-api-frontend-e2e.md): FE-01 a FE-05; **[07-modos-de-juego.md](escenarios/07-modos-de-juego.md): GAME-01 a GAME-06** | Implementado; tres modos visuales integran la ejecución REST; botones de importación de los modos carecen de handler | Pendiente de ejecución |
+| CAR-19 | Rendimiento y capacidad controlada | Código ejecutable disponible; herramienta, carga y umbrales no definidos | [Escenario 06](escenarios/06-no-funcionales-y-regresion.md): PERF-01/02 | Funcionalidad susceptible de medición; diseño de prueba pendiente de confirmación | Pendiente de ejecución |
+| CAR-20 | Seguridad de aplicación | middlewares auth/rate-limit/CORS/Helmet, validadores, servicios | [Escenario 06](escenarios/06-no-funcionales-y-regresion.md): SEC-01 a SEC-03 | Controles implementados; evaluación OWASP no ejecutada | Pendiente de ejecución |
+| CAR-21 | Usabilidad y accesibilidad | pantallas/componentes React | [Escenario 06](escenarios/06-no-funcionales-y-regresion.md): UX-01, A11Y-01, UX-02 | Interfaz implementada; muestra, resoluciones y herramientas pendientes | Pendiente de ejecución |
+| CAR-22 | Regresión y CI/CD | workflow frontend, `App.test.js`; backend sin suite/CI recibidos | [Escenario 06](escenarios/06-no-funcionales-y-regresion.md): REG-01, CI-01/02 | Parcial: CI frontend limitado; meta backend/80 % no implementada en la línea base | Pendiente de ejecución; CI-02 previsto N/A |
+
+## Trazabilidad de requisitos funcionales clave
+
+| Función | Entrada | Estado/salida | Evidencia de prueba |
+| --- | --- | --- | --- |
+| Login OTP | email, password, challenge, otp | tokens + usuario | AUTH-03/04 |
+| Publicar sorteo | raffleId con participante/premio | `ACTIVE`, público, token | RAF-03/04 |
+| Importar lote | filename, source, participants | job `COMPLETED` o rechazo total | PAR-03 |
+| Ejecutar | raffleId | execution `SUCCESS`, result, raffle `FINISHED` | EXE-01/RNG-01 |
+| Verificar | verificationHash | metadata de integridad | RNG-02 |
+| Capturar pago | orderId | pago `SUCCESS`, Premium activo | PAY-02 |
+| Admin KPIs | JWT Admin + MFA reciente | conteos globales | ADM-01 |
+| Ruleta | sorteo `ACTIVE` tipo `ROULETTE` | animación, ganador backend, overlay e historial | GAME-03 |
+| Selección aleatoria | sorteo `ACTIVE` tipo `RANDOM_PICKER` | alternancia visual, ganador backend e historial | GAME-02 |
+| Slots | sorteo `ACTIVE` tipo `SLOT` | tres carretes, ganador backend e historial | GAME-04 |

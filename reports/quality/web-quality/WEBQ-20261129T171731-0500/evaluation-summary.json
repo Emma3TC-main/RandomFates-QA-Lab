@@ -1,0 +1,36 @@
+{
+  "runId": "WEBQ-20261129T171731-0500",
+  "status": "CALIDAD WEB COMPLETADA",
+  "lighthouse_runs": 18,
+  "lighthouse_native_json": 18,
+  "lighthouse_native_html": 18,
+  "lighthouse_audit_failures": 0,
+  "axe_original_json": 10,
+  "axe_final_states": 6,
+  "axe_final_counts": {
+    "violations": 22,
+    "passes": 179,
+    "incomplete": 6,
+    "inapplicable": 365
+  },
+  "axe_unique_rules": [
+    "button-name",
+    "color-contrast",
+    "heading-order",
+    "landmark-one-main",
+    "nested-interactive",
+    "region"
+  ],
+  "axe_element_instances": 315,
+  "manual_checks": 11,
+  "heuristics_reviewed": 10,
+  "heuristic_findings": 2,
+  "tasks": 4,
+  "public_png": 17,
+  "reports": 4,
+  "field_data": false,
+  "screen_reader_used": false,
+  "human_participants": 0,
+  "new_product_changes": false,
+  "prior_suites_repeated": false
+}

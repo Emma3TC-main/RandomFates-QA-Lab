@@ -1,0 +1,127 @@
+{
+  "id": "E2E-011",
+  "network": [
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.581Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.696Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/billing/account",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.742Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.770Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.779Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]/participants",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.787Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]/prizes",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.788Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.818Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/billing/account",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.832Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.852Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]/prizes",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.853Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]/participants",
+      "status": 200,
+      "time": "2026-11-29T20:42:09.854Z"
+    }
+  ],
+  "console": [
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+    },
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+    }
+  ],
+  "pageErrors": [],
+  "failedResources": [],
+  "blockedWrites": [],
+  "figures": [
+    {
+      "case": "E2E-011",
+      "action": "games-catalog",
+      "expected": "Navegación USER sin ejecutar juegos",
+      "observed": "Catálogo de salas visible",
+      "file": "E2E-011-games-catalog.png"
+    }
+  ],
+  "checks": [
+    {
+      "assertion": "Contexto aislado reutiliza sesión obtenida por login y OTP reales",
+      "result": "PASS"
+    },
+    {
+      "assertion": "Sorteos accesible para USER",
+      "result": "PASS"
+    },
+    {
+      "assertion": "Catálogo de juegos accesible sin jugar",
+      "result": "PASS"
+    }
+  ],
+  "status": "passed",
+  "durationMs": 1186
+}

@@ -1,0 +1,155 @@
+{
+  "id": "E2E-012",
+  "network": [
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles",
+      "status": 200,
+      "time": "2026-11-29T20:42:10.861Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles",
+      "status": 200,
+      "time": "2026-11-29T20:42:11.325Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/billing/account",
+      "status": 200,
+      "time": "2026-11-29T20:42:11.336Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]",
+      "status": 200,
+      "time": "2026-11-29T20:42:11.360Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]/participants",
+      "status": 200,
+      "time": "2026-11-29T20:42:11.360Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]/prizes",
+      "status": 200,
+      "time": "2026-11-29T20:42:11.361Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles",
+      "status": 200,
+      "time": "2026-11-29T20:42:11.962Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/billing/account",
+      "status": 200,
+      "time": "2026-11-29T20:42:11.967Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]/prizes",
+      "status": 403,
+      "time": "2026-11-29T20:42:11.990Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]",
+      "status": 403,
+      "time": "2026-11-29T20:42:12.000Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles/[ID]/participants",
+      "status": 403,
+      "time": "2026-11-29T20:42:12.002Z"
+    }
+  ],
+  "console": [
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+    },
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+    },
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+    },
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+    },
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+    },
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    }
+  ],
+  "pageErrors": [],
+  "failedResources": [],
+  "blockedWrites": [],
+  "figures": [
+    {
+      "case": "E2E-012",
+      "action": "own-raffles",
+      "expected": "Lista USER A sin recurso privado B",
+      "observed": "Lista API y representación de fixture propio comprobadas",
+      "file": "E2E-012-own-raffles.png"
+    },
+    {
+      "case": "E2E-012",
+      "action": "foreign-denied",
+      "expected": "La UI no presenta el detalle ajeno",
+      "observed": "API deniega detalle privado con HTTP 403",
+      "file": "E2E-012-foreign-denied.png"
+    }
+  ],
+  "checks": [
+    {
+      "assertion": "Contexto aislado reutiliza sesión obtenida por login y OTP reales",
+      "result": "PASS"
+    },
+    {
+      "assertion": "La lista propia incluye fixture A y excluye fixture B",
+      "result": "PASS"
+    },
+    {
+      "assertion": "Acceso directo al recurso ajeno devuelve 403",
+      "result": "PASS"
+    }
+  ],
+  "status": "passed",
+  "durationMs": 1968
+}

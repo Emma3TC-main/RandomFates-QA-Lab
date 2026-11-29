@@ -1,0 +1,3 @@
+{"caseId":"I3-CON-PAR-001-DELETE","phase":"participant-guard-passed","monotonicNs":"4090278469705","wallClock":"2026-11-29T18:53:36.440Z","details":{"active":false}}
+{"caseId":"I3-CON-PAR-001-DELETE","phase":"execution-snapshot-taken","monotonicNs":"4090296522713","wallClock":"2026-11-29T18:53:36.458Z","details":{}}
+{"caseId":"I3-CON-PAR-001-DELETE","phase":"mutation-persisted","monotonicNs":"4090304789960","wallClock":"2026-11-29T18:53:36.466Z","details":{"status":200}}

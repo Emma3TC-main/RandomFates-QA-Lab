@@ -1,0 +1,56 @@
+{
+  "text": "",
+  "ariaLabel": null,
+  "title": null,
+  "expanded": null,
+  "controls": null,
+  "isOpen": true,
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "overflow": false,
+  "space_closes": true,
+  "tab_sequence": [
+    {
+      "tag": "A",
+      "text": "",
+      "name": "",
+      "href": "/",
+      "ariaLabel": null,
+      "focusVisible": true,
+      "outline": "rgb(16, 16, 16) auto 1px",
+      "boxShadow": "none",
+      "bounds": {
+        "x": 24,
+        "y": 16,
+        "width": 56,
+        "height": 56,
+        "top": 16,
+        "right": 80,
+        "bottom": 72,
+        "left": 24
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "name": "",
+      "href": null,
+      "ariaLabel": null,
+      "focusVisible": true,
+      "outline": "rgb(16, 16, 16) auto 1px",
+      "boxShadow": "none",
+      "bounds": {
+        "x": 330,
+        "y": 26,
+        "width": 36,
+        "height": 36,
+        "top": 26,
+        "right": 366,
+        "bottom": 62,
+        "left": 330
+      }
+    }
+  ]
+}

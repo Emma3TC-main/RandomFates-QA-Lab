@@ -1,0 +1,61 @@
+{
+  "case_id": "BB-API-006",
+  "state": "PASS",
+  "http_expected": 400,
+  "http_observed": 400,
+  "reason": "",
+  "attempted": true,
+  "started_at": "2026-11-28T23:35:51.053289-05:00",
+  "admin_mfa_age_seconds": 0.489,
+  "cli_exit_code": 0,
+  "response_time_ms": 25,
+  "assertions": [
+    {
+      "uid": "sMyckpSVbxMbOiSMC38Ii",
+      "lhsExpr": "res.status",
+      "rhsExpr": "eq 400",
+      "rhsOperand": "400",
+      "operator": "eq",
+      "status": "pass"
+    },
+    {
+      "uid": "-n7J3iT7KMEOUpLKY89kP",
+      "lhsExpr": "res.body.success",
+      "rhsExpr": "isFalsy",
+      "rhsOperand": "",
+      "operator": "isFalsy",
+      "status": "pass"
+    },
+    {
+      "uid": "Vw5rZgZiaSZ92998jo1Fz",
+      "lhsExpr": "res.body.message",
+      "rhsExpr": "isString",
+      "rhsOperand": "",
+      "operator": "isString",
+      "status": "pass"
+    }
+  ],
+  "tests": [
+    {
+      "description": "BB-API-006 | HTTP 400",
+      "status": "pass",
+      "uid": "UFytzAMK_335ei1BekQcT"
+    },
+    {
+      "description": "BB-API-006 | JSON y sobre de respuesta",
+      "status": "pass",
+      "uid": "VatWmVkrqeQcBWKrpOZ7a"
+    },
+    {
+      "description": "BB-API-006 | Error funcional estructurado",
+      "status": "pass",
+      "uid": "7WcSsXWuYFj9NEDSJyDAf"
+    }
+  ],
+  "reports": {
+    "json": "BB-API-006/results.json",
+    "junit": "BB-API-006/results.xml",
+    "html": "BB-API-006/results.html"
+  },
+  "finished_at": "2026-11-28T23:35:53.901150-05:00"
+}

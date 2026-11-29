@@ -1,0 +1,21 @@
+                 List of relations
+ Schema |        Name         | Type  |    Owner    
+--------+---------------------+-------+-------------
+ public | audit_logs          | table | randomfates
+ public | auth_otp_challenges | table | randomfates
+ public | executions          | table | randomfates
+ public | import_jobs         | table | randomfates
+ public | participants        | table | randomfates
+ public | payments            | table | randomfates
+ public | plans               | table | randomfates
+ public | prizes              | table | randomfates
+ public | raffles             | table | randomfates
+ public | realtime_events     | table | randomfates
+ public | result_winners      | table | randomfates
+ public | results             | table | randomfates
+ public | sessions            | table | randomfates
+ public | subscriptions       | table | randomfates
+ public | usage_metrics       | table | randomfates
+ public | users               | table | randomfates
+(16 rows)
+

@@ -1,0 +1,65 @@
+{
+  "case_id": "BB-API-004",
+  "state": "PASS",
+  "http_expected": 200,
+  "http_observed": 200,
+  "reason": "",
+  "attempted": true,
+  "started_at": "2026-11-28T23:35:44.149997-05:00",
+  "cli_exit_code": 0,
+  "response_time_ms": 18,
+  "assertions": [
+    {
+      "uid": "EOX8s8W5FHk_MgvBEYjOp",
+      "lhsExpr": "res.status",
+      "rhsExpr": "eq 200",
+      "rhsOperand": "200",
+      "operator": "eq",
+      "status": "pass"
+    },
+    {
+      "uid": "4QpAt4IeblHVYYWxM5Sa8",
+      "lhsExpr": "res.body.success",
+      "rhsExpr": "isTruthy",
+      "rhsOperand": "",
+      "operator": "isTruthy",
+      "status": "pass"
+    },
+    {
+      "uid": "rnSom3xvlK0tJ4n4lpx3q",
+      "lhsExpr": "res.body.message",
+      "rhsExpr": "isString",
+      "rhsOperand": "",
+      "operator": "isString",
+      "status": "pass"
+    }
+  ],
+  "tests": [
+    {
+      "description": "BB-API-004 | HTTP 200",
+      "status": "pass",
+      "uid": "tOoeufCThFUBFXYWKxxfT"
+    },
+    {
+      "description": "BB-API-004 | JSON y sobre de respuesta",
+      "status": "pass",
+      "uid": "lwf8bUOnL08cELzEh3Nz7"
+    },
+    {
+      "description": "BB-API-004 | Campo data presente",
+      "status": "pass",
+      "uid": "uIOFOHcuFgkWIKXHIlW8H"
+    },
+    {
+      "description": "Identidad corresponde al usuario y no expone contraseña",
+      "status": "pass",
+      "uid": "O9a_hXArOUNZ7h9FaQdMC"
+    }
+  ],
+  "reports": {
+    "json": "BB-API-004/results.json",
+    "junit": "BB-API-004/results.xml",
+    "html": "BB-API-004/results.html"
+  },
+  "finished_at": "2026-11-28T23:35:46.964827-05:00"
+}

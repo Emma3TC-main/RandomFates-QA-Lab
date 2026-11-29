@@ -1,0 +1,151 @@
+<testsuites id="" name="" tests="18" failures="2" skipped="0" errors="0" time="59.775952">
+<testsuite name="randomfates.spec.cjs" timestamp="2026-11-29T20:41:35.742Z" hostname="" tests="18" failures="2" skipped="0" time="55.089" errors="0">
+<testcase name="E2E-001 | Inicio y conexión real a Blackbox" classname="randomfates.spec.cjs" time="1.942">
+</testcase>
+<testcase name="E2E-002 | Navegación pública Acerca y Contacto" classname="randomfates.spec.cjs" time="1.696">
+</testcase>
+<testcase name="E2E-003 | Control principal Empezar ahora" classname="randomfates.spec.cjs" time="12.918">
+<failure message="randomfates.spec.cjs:16:1 E2E-003 | Control principal Empezar ahora" type="FAILURE">
+<![CDATA[  randomfates.spec.cjs:16:1 › E2E-003 | Control principal Empezar ahora › El visitante llega al formulario de inicio de sesión 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/login$/
+    Received string:  "http://127.0.0.1:5173/register"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        14 × unexpected value "http://127.0.0.1:5173/register"
+
+
+      16 | test('E2E-003 | Control principal Empezar ahora',async({page,audit})=>{
+      17 |  await page.goto('/');await page.getByRole('button',{name:'Empezar ahora',exact:true}).click();
+    > 18 |  await check(audit,'El visitante llega al formulario de inicio de sesión',async()=>{await expect(page).toHaveURL(/\/login$/);await expect(page.getByRole('heading',{name:'Iniciar sesión',exact:true})).toBeVisible();});
+         |                                                                                                        ^
+      19 |  await shot(page,audit,'login-form','Empezar conduce a login','Formulario de acceso visible');
+      20 | });
+      21 | test('E2E-004 | Ruta inexistente y retorno seguro',async({page,audit})=>{
+        at C:\Users\PC\AppData\Local\RandomFates-QA\playwright-e2e\tests\randomfates.spec.cjs:18:104
+        at check (C:\Users\PC\AppData\Local\RandomFates-QA\playwright-e2e\tests\helpers.cjs:60:49)
+        at C:\Users\PC\AppData\Local\RandomFates-QA\playwright-e2e\tests\randomfates.spec.cjs:18:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\runs\E2E-PW-20261129T153317-0500\private\attempt1\test-results\randomfates-E2E-003-Control-principal-Empezar-ahora\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\runs\E2E-PW-20261129T153317-0500\private\attempt1\test-results\randomfates-E2E-003-Control-principal-Empezar-ahora\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\runs\E2E-PW-20261129T153317-0500\private\attempt1\test-results\randomfates-E2E-003-Control-principal-Empezar-ahora\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\runs\E2E-PW-20261129T153317-0500\private\attempt1\test-results\randomfates-E2E-003-Control-principal-Empezar-ahora\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\runs\E2E-PW-20261129T153317-0500\private\attempt1\test-results\randomfates-E2E-003-Control-principal-Empezar-ahora\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\randomfates-E2E-003-Control-principal-Empezar-ahora\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\randomfates-E2E-003-Control-principal-Empezar-ahora\video.webm]]
+
+[[ATTACHMENT|test-results\randomfates-E2E-003-Control-principal-Empezar-ahora\error-context.md]]
+
+[[ATTACHMENT|test-results\randomfates-E2E-003-Control-principal-Empezar-ahora\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E2E-004 | Ruta inexistente y retorno seguro" classname="randomfates.spec.cjs" time="1.693">
+</testcase>
+<testcase name="E2E-005 | Protección de dashboard sin sesión" classname="randomfates.spec.cjs" time="1.057">
+</testcase>
+<testcase name="E2E-006 | Inicio de autenticación sin token final" classname="randomfates.spec.cjs" time="1.753">
+</testcase>
+<testcase name="E2E-007 | Verificación OTP y sesión USER" classname="randomfates.spec.cjs" time="2.835">
+</testcase>
+<testcase name="E2E-008 | Dashboard autenticado con datos reales" classname="randomfates.spec.cjs" time="1.667">
+</testcase>
+<testcase name="E2E-009 | Logout elimina sesión y protege rutas" classname="randomfates.spec.cjs" time="3.141">
+</testcase>
+<testcase name="E2E-010 | Cuenta sintética consultada por la UI" classname="randomfates.spec.cjs" time="1.642">
+</testcase>
+<testcase name="E2E-011 | Navegación USER por sorteos y catálogo de juegos" classname="randomfates.spec.cjs" time="1.339">
+</testcase>
+<testcase name="E2E-012 | USER A no ve el sorteo privado de USER B" classname="randomfates.spec.cjs" time="2.084">
+</testcase>
+<testcase name="E2E-013 | Validación negativa de credenciales vacías" classname="randomfates.spec.cjs" time="1.134">
+</testcase>
+<testcase name="E2E-014 | USER no accede a consola administrativa" classname="randomfates.spec.cjs" time="1.464">
+</testcase>
+<testcase name="E2E-015 | ADMIN con OTP accede a dashboard" classname="randomfates.spec.cjs" time="3.215">
+</testcase>
+<testcase name="E2E-016 | Consulta administrativa de usuarios" classname="randomfates.spec.cjs" time="1.443">
+</testcase>
+<testcase name="E2E-017 | KPI del dashboard representa respuesta API" classname="randomfates.spec.cjs" time="11.821">
+<failure message="randomfates.spec.cjs:100:1 E2E-017 | KPI del dashboard representa respuesta API" type="FAILURE">
+<![CDATA[  randomfates.spec.cjs:100:1 › E2E-017 | KPI del dashboard representa respuesta API › KPI Sorteos totales coincide con longitud de la respuesta real 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })
+    Expected: visible
+    Received: <element(s) not found>
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 10000ms
+      - waiting for getByText('SORTEOS TOTALES', { exact: true }).locator('..').getByRole('heading', { name: '1', exact: true })
+
+
+      103 |    expect(r.status()).toBe(200);expect(Array.isArray(b.data)).toBe(true);
+      104 |    const label=page.getByText('SORTEOS TOTALES',{exact:true});const card=label.locator('..');
+    > 105 |    await expect(card.getByRole('heading',{name:String(b.data.length),exact:true})).toBeVisible();
+          |                                                                                    ^
+      106 |  });
+      107 |  await shot(page,audit,'api-kpi','KPI coincide con el conjunto real de datos','Total de sorteos comparado con API Blackbox');
+      108 | });
+        at C:\Users\PC\AppData\Local\RandomFates-QA\playwright-e2e\tests\randomfates.spec.cjs:105:84
+        at check (C:\Users\PC\AppData\Local\RandomFates-QA\playwright-e2e\tests\helpers.cjs:60:49)
+        at C:\Users\PC\AppData\Local\RandomFates-QA\playwright-e2e\tests\randomfates.spec.cjs:102:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\runs\E2E-PW-20261129T153317-0500\private\attempt1\test-results\randomfates-E2E-017-KPI-de-c44ca-rd-representa-respuesta-API\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\runs\E2E-PW-20261129T153317-0500\private\attempt1\test-results\randomfates-E2E-017-KPI-de-c44ca-rd-representa-respuesta-API\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\runs\E2E-PW-20261129T153317-0500\private\attempt1\test-results\randomfates-E2E-017-KPI-de-c44ca-rd-representa-respuesta-API\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\runs\E2E-PW-20261129T153317-0500\private\attempt1\test-results\randomfates-E2E-017-KPI-de-c44ca-rd-representa-respuesta-API\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\runs\E2E-PW-20261129T153317-0500\private\attempt1\test-results\randomfates-E2E-017-KPI-de-c44ca-rd-representa-respuesta-API\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\randomfates-E2E-017-KPI-de-c44ca-rd-representa-respuesta-API\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\randomfates-E2E-017-KPI-de-c44ca-rd-representa-respuesta-API\video.webm]]
+
+[[ATTACHMENT|test-results\randomfates-E2E-017-KPI-de-c44ca-rd-representa-respuesta-API\error-context.md]]
+
+[[ATTACHMENT|test-results\randomfates-E2E-017-KPI-de-c44ca-rd-representa-respuesta-API\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="E2E-018 | Consola, red y recursos en flujo representativo" classname="randomfates.spec.cjs" time="2.245">
+</testcase>
+</testsuite>
+</testsuites>

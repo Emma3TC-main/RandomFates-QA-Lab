@@ -1,0 +1,17 @@
+{
+  "before": {
+    "width": 1920,
+    "dpr": 1,
+    "scale": 1,
+    "screenWidth": 1920
+  },
+  "after": {
+    "width": 960,
+    "dpr": 2,
+    "scale": 1,
+    "scrollWidth": 952,
+    "overflow": false
+  },
+  "observed_device_pixel_ratio_multiplier": 2.0,
+  "keyboard": "Ctrl+0 then 5 Ctrl+plus presses"
+}

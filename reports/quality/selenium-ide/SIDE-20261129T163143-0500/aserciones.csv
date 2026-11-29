@@ -1,0 +1,42 @@
+﻿ID,Intento,Comando,Target,Esperado,Estado_nativo,Fecha_UTC,Command_ID
+SIDE-001,attempt1,assertText,"xpath=//div[text()=""Completa correo, contraseña y confirmación.""]","Completa correo, contraseña y confirmación.",passed,2026-11-29T21:46:37.047Z,8b8137a3-28ac-58f5-9e78-7ba5776b5c48
+SIDE-001,attempt1,assert,observedPath,/register,passed,2026-11-29T21:46:37.103Z,e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c
+SIDE-002,attempt1,assert,typeMismatch,true,passed,2026-11-29T21:46:51.551Z,fdc29180-1de3-54a2-afdb-a5b7506e69c3
+SIDE-002,attempt1,assert,nativeMessage,true,passed,2026-11-29T21:46:51.600Z,269cc21f-f8a5-54e4-a937-feacfb56421c
+SIDE-002,attempt1,assert,observedPath,/register,passed,2026-11-29T21:46:51.655Z,cedd7300-5d07-5bd5-befe-847e49bec491
+SIDE-003,attempt1,assert,emailValid,true,passed,2026-11-29T21:46:53.060Z,87b5dc5a-4ed4-54c0-91fc-17fa47ec8d88
+SIDE-003,attempt1,assertText,"xpath=//div[text()=""Completa correo, contraseña y confirmación.""]","Completa correo, contraseña y confirmación.",passed,2026-11-29T21:46:53.225Z,d90bd18a-cec2-558a-b2fb-d10e0ab70782
+SIDE-003,attempt1,assertValue,"css=input[name=""email""]",side.consultoria@example.invalid,passed,2026-11-29T21:46:53.248Z,5c1ed52a-d4e8-5e82-b154-8d04448c9eab
+SIDE-004,attempt1,assertText,"xpath=//div[text()=""Las contraseñas no coinciden.""]",Las contraseñas no coinciden.,passed,2026-11-29T21:46:54.550Z,c2067a64-8da3-5ad0-b4db-26c63f53b15d
+SIDE-004,attempt1,assertValue,"css=input[name=""email""]",side.consultoria@example.invalid,passed,2026-11-29T21:46:54.580Z,8ee401d7-f9e6-590f-a436-b0e8a8aee457
+SIDE-004,attempt1,assertValue,"css=input[name=""password""]",Negativa8A,passed,2026-11-29T21:46:54.628Z,8f2c099c-d24a-5d1b-822e-8946a777f02a
+SIDE-004,attempt1,assertValue,"css=input[name=""confirmPassword""]",Negativa8B,passed,2026-11-29T21:46:54.657Z,d84133ef-85cf-5dba-bbd9-2fe6240181bc
+SIDE-005,attempt1,assert,observedPath,/about,passed,2026-11-29T21:46:56.309Z,15c41b38-442c-5033-ad9f-e60f6cdb7029
+SIDE-005,attempt1,assert,observedPath,/contact,passed,2026-11-29T21:46:56.527Z,f77dd610-491c-551a-b854-6c954c148330
+SIDE-006,attempt1,assert,navigationType,reload,passed,2026-11-29T21:46:58.059Z,6d57e63f-86ff-52d8-96ce-6fa0fe1852b6
+SIDE-006,attempt1,assert,observedPath,/about,passed,2026-11-29T21:46:58.164Z,adf46b7f-f23f-5f87-b2be-7676efd742a8
+SIDE-007,attempt1,assertValue,"css=input[name=""email""]",,passed,2026-11-29T21:47:00.160Z,44de7585-0d17-5acf-93cb-0b409954b388
+SIDE-007,attempt1,assertValue,"css=input[name=""password""]",,passed,2026-11-29T21:47:00.262Z,439e5098-9d31-5e57-824b-c30868cef56c
+SIDE-007,attempt1,assertValue,"css=input[name=""confirmPassword""]",,passed,2026-11-29T21:47:00.305Z,20f744c4-8482-5203-8f24-8f4d470b62c8
+SIDE-007,attempt1,assert,observedPath,/register,passed,2026-11-29T21:47:00.429Z,cf0b65d5-60be-5092-8fe7-cc98bb88f3e6
+SIDE-008,attempt1,assertElementPresent,"css=input[placeholder=""Tu nombre""]",,passed,2026-11-29T21:47:01.832Z,4e090c8d-d91e-53cb-bd83-ec80ded88e11
+SIDE-008,attempt1,assert,observedPath,/contact,passed,2026-11-29T21:47:01.936Z,2e648c99-6cab-5382-bab2-a58f959999ac
+SIDE-009,attempt1,assertText,"xpath=//div[text()=""La contraseña debe tener al menos 8 caracteres por seguridad.""]",La contraseña debe tener al menos 8 caracteres por seguridad.,passed,2026-11-29T21:47:03.454Z,3be3fa65-767f-5a5b-b042-fc00d2e2fabe
+SIDE-009,attempt1,assertEditable,"css=input[name=""email""]",,passed,2026-11-29T21:47:03.569Z,c1fabb8d-ceb7-526e-8741-32d5b93379ca
+SIDE-009,attempt1,assertEditable,"css=input[name=""password""]",,passed,2026-11-29T21:47:03.626Z,b7612606-02a4-53b6-aa6c-c6bac82b99df
+SIDE-009,attempt1,assert,submitDisabled,false,passed,2026-11-29T21:47:03.778Z,a53a9cda-13c4-5516-8e6a-286d1122873e
+SIDE-010,attempt1,assertText,"xpath=//div[text()=""Las contraseñas no coinciden.""]",Las contraseñas no coinciden.,passed,2026-11-29T21:47:05.758Z,34c7f82c-8c48-5734-811b-ce2dd1c28b62
+SIDE-010,attempt1,assertText,"xpath=//div[text()=""La contraseña debe tener al menos 8 caracteres por seguridad.""]",La contraseña debe tener al menos 8 caracteres por seguridad.,passed,2026-11-29T21:47:06.226Z,10c7e761-da66-536b-8b78-11729033f1ec
+SIDE-010,attempt1,assertElementNotPresent,"xpath=//div[text()=""Las contraseñas no coinciden.""]",,passed,2026-11-29T21:47:06.324Z,53db3a24-d179-5c1a-870d-92910824d5f9
+SIDE-010,attempt2,assertText,"xpath=//div[text()=""Las contraseñas no coinciden.""]",Las contraseñas no coinciden.,passed,2026-11-29T21:52:15.479Z,34c7f82c-8c48-5734-811b-ce2dd1c28b62
+SIDE-010,attempt2,assertText,"xpath=//div[text()=""La contraseña debe tener al menos 8 caracteres por seguridad.""]",La contraseña debe tener al menos 8 caracteres por seguridad.,passed,2026-11-29T21:52:17.146Z,10c7e761-da66-536b-8b78-11729033f1ec
+SIDE-010,attempt2,assertElementNotPresent,"xpath=//div[text()=""Las contraseñas no coinciden.""]",,passed,2026-11-29T21:52:17.348Z,53db3a24-d179-5c1a-870d-92910824d5f9
+SIDE-010,attempt2,assertText,"xpath=//div[text()=""Completa correo, contraseña y confirmación.""]","Completa correo, contraseña y confirmación.",passed,2026-11-29T21:52:18.832Z,035266fd-94c3-5860-a3f6-b4135d222072
+SIDE-010,attempt2,assertElementNotPresent,"xpath=//div[text()=""La contraseña debe tener al menos 8 caracteres por seguridad.""]",,passed,2026-11-29T21:52:19.114Z,4c8214cb-4a8e-5347-8808-c201c9542d7b
+SIDE-011,attempt1,assert,compactViewport,true,passed,2026-11-29T21:54:10.000Z,a59a631f-677e-53fe-a740-8fcc483492b0
+SIDE-011,attempt1,assertElementPresent,"css=header > div a[href=""/contact""]",,passed,2026-11-29T21:54:10.782Z,da0ae61e-49f1-5ce6-9397-564fbbfbc1c9
+SIDE-011,attempt1,assertElementNotPresent,"css=header > div a[href=""/contact""]",,passed,2026-11-29T21:54:11.712Z,29a07fee-00fd-51d3-8e8e-b4b0c7ec2974
+SIDE-011,attempt1,assert,observedPath,/contact,passed,2026-11-29T21:54:12.250Z,6d630214-df6b-51d6-b96f-a11d5ba64184
+SIDE-012,attempt1,assert,missingChallenge,true,passed,2026-11-29T21:54:17.434Z,62656ba3-8024-5e5c-bb7b-87c7d78ed7f0
+SIDE-012,attempt1,assert,observedPath,/login,passed,2026-11-29T21:54:17.985Z,193df48f-5f77-5462-ad42-45dd0f69ed59
+SIDE-012,attempt1,assertElementNotPresent,"css=input[inputmode=""numeric""]",,passed,2026-11-29T21:54:18.313Z,81d4b9a7-ce2e-5dc8-b8af-03f1a5fe408a

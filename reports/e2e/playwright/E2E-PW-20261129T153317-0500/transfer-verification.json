@@ -1,0 +1,21 @@
+{
+  "runId": "E2E-PW-20261129T153317-0500",
+  "remote_path": "/home/emma3tc/lab/randomfates/reports/e2e/playwright/E2E-PW-20261129T153317-0500",
+  "archive_sha256": "a0aac74ca6c763b113f5cc5ae2fa7cb5b412791d20ae814f3916300fca28afd3",
+  "scp_archive_files": 83,
+  "initial_manifest_hashes_verified": 82,
+  "png_verified": 24,
+  "hash_mismatches": 0,
+  "private_traces_transferred": 0,
+  "private_videos_transferred": 0,
+  "existing_baselines_preserved": true,
+  "newline_collision": "Original Linux isolation metadata preserved byte-for-byte under remote-baseline; equivalent Windows JSON delivered at root",
+  "final_delivery_verification": {
+    "manifest_files_verified": 84,
+    "hash_mismatches": 0,
+    "png_count": 24,
+    "private_trace_count": 0,
+    "private_video_count": 0,
+    "verified_utc": "2026-11-29T20:55:50.492563+00:00"
+  }
+}

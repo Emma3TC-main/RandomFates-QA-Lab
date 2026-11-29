@@ -1,0 +1,13 @@
+negative=missing-path-parameter: PASS; exit=1; diagnostic=path parameter set mismatch
+negative=missing-request-body: PASS; exit=1; diagnostic=validated request body missing
+negative=wrong-success-status: PASS; exit=1; diagnostic=actual success status 201 missing
+negative=wrong-security: PASS; exit=1; diagnostic=bearer security mismatch
+negative=broken-schema-ref: PASS; exit=1; diagnostic=unresolved ref #/components/schemas/Missing
+negative=missing-prefix-metadata: PASS; exit=1; diagnostic=API_PREFIX default/source metadata missing
+negative=missing-required-property: PASS; exit=1; diagnostic=Zod required property set mismatch
+negative=wrong-unknown-key-semantics: PASS; exit=1; diagnostic=additionalProperties:false falsely describes rejection
+negative=wrong-query-constraint: PASS; exit=1; diagnostic=query limit.maximum mismatch
+negative=wrong-public-dto: PASS; exit=1; diagnostic=public DTO mismatch
+negative=missing-auth-error: PASS; exit=1; diagnostic=401 response missing
+negative=wrong-rate-quota: PASS; exit=1; diagnostic=rate policy authRateLimit: quota mismatch
+negative=wrong-rate-window: PASS; exit=1; diagnostic=rate policy otpRateLimit: windowMs mismatch

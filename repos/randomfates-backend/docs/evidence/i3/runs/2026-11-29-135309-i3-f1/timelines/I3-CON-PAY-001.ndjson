@@ -1,0 +1,3 @@
+{"caseId":"I3-CON-PAY-001","phase":"gateway-completed","monotonicNs":"4090729965018","wallClock":"2026-11-29T18:53:36.892Z","details":{"orderIdDigest":"db11689961dc9f2b6b03aa567bf92320aca6eed1c3265577ac33e0c14c2ccc19"}}
+{"caseId":"I3-CON-PAY-001","phase":"gateway-completed","monotonicNs":"4090730935559","wallClock":"2026-11-29T18:53:36.893Z","details":{"orderIdDigest":"db11689961dc9f2b6b03aa567bf92320aca6eed1c3265577ac33e0c14c2ccc19"}}
+{"caseId":"I3-CON-PAY-001","phase":"barrier-release","monotonicNs":"4090731113836","wallClock":"2026-11-29T18:53:36.893Z","details":{}}

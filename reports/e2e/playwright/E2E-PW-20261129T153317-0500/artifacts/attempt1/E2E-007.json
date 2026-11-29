@@ -1,0 +1,64 @@
+{
+  "id": "E2E-007",
+  "network": [
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/auth/login",
+      "status": 200,
+      "time": "2026-11-29T20:42:00.804Z"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/auth/otp/verify",
+      "status": 200,
+      "time": "2026-11-29T20:42:01.618Z"
+    },
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/raffles",
+      "status": 200,
+      "time": "2026-11-29T20:42:01.985Z"
+    }
+  ],
+  "console": [
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+    },
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+    }
+  ],
+  "pageErrors": [],
+  "failedResources": [],
+  "blockedWrites": [],
+  "figures": [
+    {
+      "case": "E2E-007",
+      "action": "otp-session",
+      "expected": "OTP válido permite sesión USER",
+      "observed": "Sesión USER y dashboard visibles",
+      "file": "E2E-007-otp-session.png"
+    }
+  ],
+  "checks": [
+    {
+      "assertion": "POST /auth/login devuelve 200 y desafío OTP, sin sesión final",
+      "result": "PASS"
+    },
+    {
+      "assertion": "OTP real devuelve 200 y sesión del rol requerido",
+      "result": "PASS"
+    },
+    {
+      "assertion": "El USER llega a Resumen General tras OTP",
+      "result": "PASS"
+    }
+  ],
+  "status": "passed",
+  "durationMs": 2677
+}

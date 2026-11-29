@@ -1,0 +1,18 @@
+# Dependencias instaladas y caches reconstruibles
+**/node_modules/
+**/.cache/
+
+# Metadatos Git anidados
+**/.git/
+
+# Credenciales: revisar antes de incorporar
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Archivos transitorios de procesos
+**/*.pid
+
+# Historial Git empaquetado
+**/*.bundle

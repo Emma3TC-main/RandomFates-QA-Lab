@@ -1,0 +1,134 @@
+[
+  {
+    "state": "home-desktop",
+    "description": "Completed original scan preserved before continuation",
+    "url": "http://127.0.0.1:5173/",
+    "version": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "counts": {
+      "violations": 3,
+      "passes": 31,
+      "incomplete": 2,
+      "inapplicable": 60
+    },
+    "nodes_violations": 147,
+    "file": "accessibility/axe-home-desktop.json"
+  },
+  {
+    "state": "register-desktop",
+    "description": "Completed original scan preserved before continuation",
+    "url": "http://127.0.0.1:5173/register",
+    "version": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "counts": {
+      "violations": 3,
+      "passes": 28,
+      "incomplete": 1,
+      "inapplicable": 62
+    },
+    "nodes_violations": 27,
+    "file": "accessibility/axe-register-desktop.json"
+  },
+  {
+    "state": "contact-desktop",
+    "description": "Completed original scan preserved before continuation",
+    "url": "http://127.0.0.1:5173/contact",
+    "version": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "counts": {
+      "violations": 4,
+      "passes": 33,
+      "incomplete": 1,
+      "inapplicable": 58
+    },
+    "nodes_violations": 53,
+    "file": "accessibility/axe-contact-desktop.json"
+  },
+  {
+    "state": "register-error",
+    "description": "Completed original scan preserved before continuation",
+    "url": "http://127.0.0.1:5173/register",
+    "version": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "counts": {
+      "violations": 3,
+      "passes": 28,
+      "incomplete": 1,
+      "inapplicable": 62
+    },
+    "nodes_violations": 28,
+    "file": "accessibility/axe-register-error.json"
+  },
+  {
+    "state": "home-mobile-menu",
+    "description": "Inicio móvil con menú abierto mediante teclado",
+    "url": "http://127.0.0.1:5173/",
+    "version": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "counts": {
+      "violations": 4,
+      "passes": 31,
+      "incomplete": 1,
+      "inapplicable": 60
+    },
+    "nodes_violations": 107,
+    "file": "accessibility/axe-home-mobile-menu.json"
+  },
+  {
+    "state": "contact-320",
+    "description": "Contacto a 320 CSS px",
+    "url": "http://127.0.0.1:5173/contact",
+    "version": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "counts": {
+      "violations": 5,
+      "passes": 28,
+      "incomplete": 1,
+      "inapplicable": 63
+    },
+    "nodes_violations": 32,
+    "file": "accessibility/axe-contact-320.json"
+  }
+]

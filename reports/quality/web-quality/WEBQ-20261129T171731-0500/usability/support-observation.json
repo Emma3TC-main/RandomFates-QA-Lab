@@ -1,0 +1,9 @@
+{
+  "before_url": "http://127.0.0.1:5173/",
+  "after_url": "http://127.0.0.1:5173/",
+  "visible_text_changed": false,
+  "dialogs_before": 0,
+  "dialogs_after": 0,
+  "observation_duration_ms": 9,
+  "limitation": "Bounded immediate observation; no assumption about a delayed external service"
+}

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="RandomFates I3 concurrency and integrity" tests="16" failures="12" errors="0" time="11.318">
+  <testsuite name="I3 dynamic concurrency, atomicity and integrity" errors="0" failures="12" skipped="0" timestamp="2026-11-29T18:53:27" time="10.989" tests="16">
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-EXE-001 rejects duplicate concurrent execution" name="I3 dynamic concurrency, atomicity and integrity I3-CON-EXE-001 rejects duplicate concurrent execution" time="0.85" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:109:18)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-RAF-001A keeps duplicate publish responses coherent" name="I3 dynamic concurrency, atomicity and integrity I3-CON-RAF-001A keeps duplicate publish responses coherent" time="0.2" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:136:22)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-RAF-001C serializes publish against cancel" name="I3 dynamic concurrency, atomicity and integrity I3-CON-RAF-001C serializes publish against cancel" time="0.197" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:162:24)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-EXE-002 prevents SUCCESS result followed by cancellation" name="I3 dynamic concurrency, atomicity and integrity I3-CON-EXE-002 prevents SUCCESS result followed by cancellation" time="0.243" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: false
+Received: true
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:188:26)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-PAR-001-ADD blocks participant addition after execution snapshot" name="I3 dynamic concurrency, atomicity and integrity I3-CON-PAR-001-ADD blocks participant addition after execution snapshot" time="0.254" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:231:134)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-PAR-001-DELETE blocks participant deletion after execution snapshot" name="I3 dynamic concurrency, atomicity and integrity I3-CON-PAR-001-DELETE blocks participant deletion after execution snapshot" time="0.238" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:232:140)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-PRI-001 characterizes prize deletion during execution" name="I3 dynamic concurrency, atomicity and integrity I3-CON-PRI-001 characterizes prize deletion during execution" time="0.245" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:259:18)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-PAY-001 preserves concurrent capture idempotency" name="I3 dynamic concurrency, atomicity and integrity I3-CON-PAY-001 preserves concurrent capture idempotency" time="0.18" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:291:18)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-LIM-001 enforces Free raffle maximum concurrently" name="I3 dynamic concurrency, atomicity and integrity I3-CON-LIM-001 enforces Free raffle maximum concurrently" time="0.113" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:313:18)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-LIM-002 enforces Free participant maximum concurrently" name="I3 dynamic concurrency, atomicity and integrity I3-CON-LIM-002 enforces Free participant maximum concurrently" time="0.463" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:335:18)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-CON-LIM-003 enforces monthly execution maximum concurrently" name="I3 dynamic concurrency, atomicity and integrity I3-CON-LIM-003 enforces monthly execution maximum concurrently" time="0.263" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:362:18)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-ATO-EXE-001 rolls back the principal execution transaction" name="I3 dynamic concurrency, atomicity and integrity I3-ATO-EXE-001 rolls back the principal execution transaction" time="0.186" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-ATO-EXE-002 remains consistent after a post-commit failure" name="I3 dynamic concurrency, atomicity and integrity I3-ATO-EXE-002 remains consistent after a post-commit failure" time="0.175" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: false
+Received: true
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts:403:26)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-ATO-PAR-001 keeps the losing concurrent import atomic" name="I3 dynamic concurrency, atomicity and integrity I3-ATO-PAR-001 keeps the losing concurrent import atomic" time="0.113" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-ATO-PAY-001 characterizes gateway failure after subscription creation" name="I3 dynamic concurrency, atomicity and integrity I3-ATO-PAY-001 characterizes gateway failure after subscription creation" time="0.087" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+    </testcase>
+    <testcase classname="I3 dynamic concurrency, atomicity and integrity I3-INT-RES-001 validates a healthy persisted execution graph" name="I3 dynamic concurrency, atomicity and integrity I3-INT-RES-001 validates a healthy persisted execution graph" time="0.214" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i3/integration/concurrency-integrity.integration.spec.ts">
+    </testcase>
+  </testsuite>
+</testsuites>

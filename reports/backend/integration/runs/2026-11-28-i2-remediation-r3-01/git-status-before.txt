@@ -1,0 +1,13 @@
+## qa/lab-server
+ M MANIFEST.md
+ M docs/api/endpoints.md
+ M docs/api/openapi.json
+ M docs/architecture/backend-structure.md
+ M docs/examples/full-flow.http
+ M package-lock.json
+ M package.json
+?? jest.i2.r2.config.cjs
+?? jest.integration.i2.config.cjs
+?? prisma/migrations/
+?? scripts/
+?? tests/i2/

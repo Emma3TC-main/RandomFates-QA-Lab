@@ -1,0 +1,153 @@
+info:
+  name: BB-API-012 - Participantes búsqueda sin coincidencias
+  type: http
+  seq: 12
+  tags:
+  - BB-API
+  - Participants
+  - READ_ONLY
+http:
+  method: GET
+  url: '{{baseUrl}}/raffles/:raffleId/participants'
+  auth:
+    type: bearer
+    token: '{{bbTokenUser}}'
+  params:
+  - name: raffleId
+    value: '{{bbOwnRaffleId}}'
+    type: path
+  - name: page
+    value: '1'
+    type: query
+  - name: limit
+    value: '1'
+    type: query
+  - name: search
+    value: BB_API_NO_MATCH_20261128
+    type: query
+runtime:
+  scripts:
+  - type: before-request
+    code: |-
+      function block(message) {
+        bru.runner.skipRequest();
+        throw new Error(message);
+      }
+      const caseId = "BB-API-012";
+      if (bru.getEnvVar("bbRunCase") !== caseId) {
+        block(caseId + ": NOT_EXECUTED; habilitar este ID expresamente en bbRunCase.");
+      }
+      const target = bru.interpolate("{{baseUrl}}").replace(/\/$/, "");
+      if (!/^https?:\/\/[^\s]+\/v1$/.test(target) || target.indexOf("{{") !== -1) {
+        block(caseId + ": configurar baseUrl HTTP(S) terminada en /v1.");
+      }
+      const required = ["bbOwnRaffleId", "bbTokenUser"];
+      required.forEach(function (name) {
+        const value = bru.getEnvVar(name);
+        if (typeof value !== "string" || !value.trim() || value.indexOf("{{") !== -1) {
+          block(caseId + ": falta variable " + name + "; NOT_EXECUTED.");
+        }
+      });
+  - type: tests
+    code: |-
+      test("BB-API-012 | HTTP 200", function () {
+        expect(res.getStatus()).to.equal(200);
+      });
+      const body = res.getBody();
+      test("BB-API-012 | JSON y sobre de respuesta", function () {
+        expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+        expect(body).to.be.an("object");
+        expect(body.success).to.equal(true);
+        expect(body.message).to.be.a("string");
+      });
+      test("BB-API-012 | Campo data presente", function () {
+        expect(body).to.have.property("data");
+      });
+      test("Paginación mínima y tamaño coherente", function () {
+        expect(body.data).to.be.an("array");
+        expect(body.data.length).to.be.at.most(1);
+        expect(body.meta).to.be.an("object");
+        expect(body.meta.pagination).to.be.an("object");
+        const pg = body.meta.pagination;
+        expect(pg.page).to.equal(1);
+        expect(pg.limit).to.equal(1);
+        ["total", "pages"].forEach(function (key) {
+          expect(pg[key]).to.be.a("number").and.at.least(0);
+          expect(Number.isInteger(pg[key])).to.equal(true);
+        });
+        expect(pg.total).to.be.at.least(body.data.length);
+      });
+      test("Búsqueda devuelve conjunto vacío", function () {
+        expect(body.data).to.have.lengthOf(0);
+        expect(body.meta.pagination.total).to.equal(0);
+      });
+  assertions:
+  - expression: res.status
+    operator: eq
+    value: '200'
+    description: BB-API-012 HTTP esperado
+  - expression: res.body.success
+    operator: isTruthy
+    description: BB-API-012 éxito/error; Tests exige booleano exacto
+  - expression: res.body.message
+    operator: isString
+    description: BB-API-012 mensaje estructurado
+settings:
+  encodeUrl: true
+  timeout: 15000
+  followRedirects: false
+  maxRedirects: 0
+  forwardAuthorizationHeader: false
+docs: |
+  # BB-API-012 — Participantes búsqueda sin coincidencias
+
+  Estado: NOT_EXECUTED. Fecha de diseño: 2026-11-28.
+
+  - Módulo: Participants
+  - Método y endpoint: GET /raffles/:raffleId/participants
+  - Objetivo funcional: Devolver lista vacía al buscar un texto ausente.
+  - Técnica: Partición válida: conjunto vacío
+  - Datos de entrada: {"auth": "user", "params": [{"name": "raffleId", "value": "{{bbOwnRaffleId}}", "type": "path"}, {"name": "page", "value": "1", "type": "query"}, {"name": "limit", "value": "1", "type": "query"}, {"name": "search", "value": "BB_API_NO_MATCH_20261128", "type": "query"}], "body": null}
+  - Resultado esperado: HTTP 200; JSON; success=true; data presente. Comprobaciones funcionales adicionales en Tests.
+  - Precondiciones: bbOwnRaffleId propio existente; ningún nombre, identificador ni correo contiene BB_API_NO_MATCH_20261128; bbTokenUser vigente.
+  - Habilitación: bbRunCase=BB-API-012. Entorno de lectura autorizado.
+  - Requisito asociado: REQ-BB-PARTICIPANTS-01 (identificador de consultoría derivado/propuesto; no es un ID oficial del proyecto).
+  - Oráculo: Contrato importado: documentación funcional y códigos de ejemplo; pendiente de ratificación del responsable.
+  - Evidencia por recoger: BB-API-012_<fecha-hora>_<PASS-FAIL>_01.png; método, URL sin secretos, status, JSON anonimizado, Assertions y Tests; reporte saneado si se autoriza.
+  - Archivo: BB-API/01-Lectura/BB-API-012.yml
+
+  Aserciones declarativas: res.status eq 200; res.body.success isTruthy; message isString. Tests exige success booleano exacto, tipo JSON, sobre de respuesta, error cuando corresponde y reglas funcionales del caso. No hay aceptación de 500 ni de defectos conocidos.
+
+  ```javascript
+  test("BB-API-012 | HTTP 200", function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+  const body = res.getBody();
+  test("BB-API-012 | JSON y sobre de respuesta", function () {
+    expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+    expect(body).to.be.an("object");
+    expect(body.success).to.equal(true);
+    expect(body.message).to.be.a("string");
+  });
+  test("BB-API-012 | Campo data presente", function () {
+    expect(body).to.have.property("data");
+  });
+  test("Paginación mínima y tamaño coherente", function () {
+    expect(body.data).to.be.an("array");
+    expect(body.data.length).to.be.at.most(1);
+    expect(body.meta).to.be.an("object");
+    expect(body.meta.pagination).to.be.an("object");
+    const pg = body.meta.pagination;
+    expect(pg.page).to.equal(1);
+    expect(pg.limit).to.equal(1);
+    ["total", "pages"].forEach(function (key) {
+      expect(pg[key]).to.be.a("number").and.at.least(0);
+      expect(Number.isInteger(pg[key])).to.equal(true);
+    });
+    expect(pg.total).to.be.at.least(body.data.length);
+  });
+  test("Búsqueda devuelve conjunto vacío", function () {
+    expect(body.data).to.have.lengthOf(0);
+    expect(body.meta.pagination.total).to.equal(0);
+  });
+  ```

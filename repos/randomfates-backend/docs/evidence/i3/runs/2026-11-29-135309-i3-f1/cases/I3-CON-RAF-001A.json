@@ -1,0 +1,136 @@
+{
+  "caseId": "I3-CON-RAF-001A",
+  "type": "CAR",
+  "initial": {
+    "raffle": {
+      "id": "b0fb1fcd-3bbd-4042-b032-d95663b3971c",
+      "state": "DRAFT",
+      "metrics": {
+        "executions": 0,
+        "participants": 0
+      },
+      "publicTokenDigest": null
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": []
+  },
+  "requests": [
+    {
+      "status": 200,
+      "body": {
+        "success": true,
+        "message": "Sorteo publicado y listo para ejecución",
+        "data": {
+          "id": "b0fb1fcd-3bbd-4042-b032-d95663b3971c",
+          "userId": "8c463cfc-8b9f-4584-ac2d-47e8603719d4",
+          "title": "I3 duplicate-publish",
+          "description": null,
+          "type": "RANDOM_PICKER",
+          "state": "ACTIVE",
+          "configuration": {},
+          "metrics": {
+            "prizes": 2,
+            "participants": 3
+          },
+          "publicToken": "<redacted:sha256:93497b543ec6f00f2660dfde87ace399093bdb4222058197495d808cfa7317ec>",
+          "isPublic": true,
+          "createdAt": "2026-11-29T18:53:35.438Z",
+          "updatedAt": "2026-11-29T18:53:35.552Z",
+          "deletedAt": null,
+          "prizes": [
+            {
+              "id": "034f0245-65e2-455f-b826-059dea6a6d55",
+              "raffleId": "b0fb1fcd-3bbd-4042-b032-d95663b3971c",
+              "name": "duplicate-publish-prize-1",
+              "description": null,
+              "quantity": 1,
+              "createdAt": "2026-11-29T18:53:35.509Z"
+            },
+            {
+              "id": "09e9a1fe-3be1-4fc3-94ab-ea64f7e87ab3",
+              "raffleId": "b0fb1fcd-3bbd-4042-b032-d95663b3971c",
+              "name": "duplicate-publish-prize-2",
+              "description": null,
+              "quantity": 1,
+              "createdAt": "2026-11-29T18:53:35.521Z"
+            }
+          ],
+          "_count": {
+            "participants": 3,
+            "executions": 0
+          }
+        }
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "success": true,
+        "message": "Sorteo publicado y listo para ejecución",
+        "data": {
+          "id": "b0fb1fcd-3bbd-4042-b032-d95663b3971c",
+          "userId": "8c463cfc-8b9f-4584-ac2d-47e8603719d4",
+          "title": "I3 duplicate-publish",
+          "description": null,
+          "type": "RANDOM_PICKER",
+          "state": "ACTIVE",
+          "configuration": {},
+          "metrics": {
+            "prizes": 2,
+            "participants": 3
+          },
+          "publicToken": "<redacted:sha256:9ede20f5f6145741f638d6ffcabe7a08df07d6ecca1d423aab188aefc971fff5>",
+          "isPublic": true,
+          "createdAt": "2026-11-29T18:53:35.438Z",
+          "updatedAt": "2026-11-29T18:53:35.553Z",
+          "deletedAt": null,
+          "prizes": [
+            {
+              "id": "034f0245-65e2-455f-b826-059dea6a6d55",
+              "raffleId": "b0fb1fcd-3bbd-4042-b032-d95663b3971c",
+              "name": "duplicate-publish-prize-1",
+              "description": null,
+              "quantity": 1,
+              "createdAt": "2026-11-29T18:53:35.509Z"
+            },
+            {
+              "id": "09e9a1fe-3be1-4fc3-94ab-ea64f7e87ab3",
+              "raffleId": "b0fb1fcd-3bbd-4042-b032-d95663b3971c",
+              "name": "duplicate-publish-prize-2",
+              "description": null,
+              "quantity": 1,
+              "createdAt": "2026-11-29T18:53:35.521Z"
+            }
+          ],
+          "_count": {
+            "participants": 3,
+            "executions": 0
+          }
+        }
+      }
+    }
+  ],
+  "returnedTokenDigests": [
+    "c06a0e3d9f951e2c6247cf168f497a3e4103874660454688f3c3838ef4f9ab71",
+    "3d711ae28b16280cb155c59fd1a8ccd238ad63880864327376edb36b4f0efc5c"
+  ],
+  "final": {
+    "raffle": {
+      "id": "b0fb1fcd-3bbd-4042-b032-d95663b3971c",
+      "state": "ACTIVE",
+      "metrics": {
+        "prizes": 2,
+        "participants": 3
+      },
+      "publicTokenDigest": "<redacted:sha256:ae34476e1996368b2779daee98696b563fab22767f1f0797c6171205779466fa>"
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": []
+  },
+  "invariants": {
+    "everySuccessfulResponseMatchesPersistedToken": false
+  },
+  "verdict": "FAIL"
+}

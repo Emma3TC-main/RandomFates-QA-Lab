@@ -1,0 +1,8 @@
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type

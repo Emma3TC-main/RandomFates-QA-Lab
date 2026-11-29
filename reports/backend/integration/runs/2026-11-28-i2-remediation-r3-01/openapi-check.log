@@ -1,0 +1,7 @@
+implemented=46
+documented=46
+semantic_errors=0
+manual_review_items=3
+manual: GET /ops/audit-logs: VERIFIED manual review of local query schema at src/modules/audit/controllers/audit.controller.ts:5-9; page/limit/entityType match the documented parameters
+manual: VERIFIED manual conditional projection review: billingService.listPayments/capturePaypalOrder reconciles Payment.subscription, optional alreadyCaptured and branch-only subscription.user; PersistenceUser records the observed passwordHash exposure without claiming redaction
+manual: VERIFIED manual projection review: executionService.execute/getById/listByRaffle and resultService.getById were reconciled to Execution, ExecutionListItem and Result without recursive Execution↔Result refs

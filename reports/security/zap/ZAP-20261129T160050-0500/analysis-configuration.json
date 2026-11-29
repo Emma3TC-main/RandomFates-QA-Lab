@@ -1,0 +1,555 @@
+{
+  "runId": "ZAP-20261129T160050-0500",
+  "version": {
+    "version": "2.16.0"
+  },
+  "mode": {
+    "mode": "safe"
+  },
+  "context": {
+    "context": {
+      "excludeRegexs": "[\"^(?!http://127\\\\.0\\\\.0\\\\.1:(?:5173|13001)(?:/|$)).*$\"]",
+      "loggedInPattern": "",
+      "urlParameterParserClass": "org.zaproxy.zap.model.StandardParameterParser",
+      "description": "",
+      "includeRegexs": "[\"^http://127\\\\.0\\\\.0\\\\.1:5173(?:/.*)?$\",\"^http://127\\\\.0\\\\.0\\\\.1:13001(?:/.*)?$\"]",
+      "checkingStrategy": "EACH_RESP",
+      "inScope": "true",
+      "authenticationDetectionMethodId": "0",
+      "loggedOutPattern": "",
+      "postParameterParserConfig": "{\"kvps\":\"&\",\"kvs\":\"=\",\"struct\":[]}",
+      "excludedTechnologies": [],
+      "name": "Blackbox complementaria ZAP-20261129T160050-0500",
+      "includedTechnologies": [
+        "Db",
+        "Db.CouchDB",
+        "Db.Firebird",
+        "Db.HypersonicSQL",
+        "Db.IBM DB2",
+        "Db.MariaDB",
+        "Db.Microsoft Access",
+        "Db.Microsoft SQL Server",
+        "Db.MongoDB",
+        "Db.MySQL",
+        "Db.Oracle",
+        "Db.PostgreSQL",
+        "Db.SAP MaxDB",
+        "Db.SQLite",
+        "Db.Sybase",
+        "Language",
+        "Language.ASP",
+        "Language.C",
+        "Language.JSP/Servlet",
+        "Language.Java",
+        "Language.Java.Spring",
+        "Language.JavaScript",
+        "Language.PHP",
+        "Language.Python",
+        "Language.Ruby",
+        "Language.XML",
+        "OS",
+        "OS.Linux",
+        "OS.MacOS",
+        "OS.Windows",
+        "SCM",
+        "SCM.Git",
+        "SCM.SVN",
+        "WS",
+        "WS.Apache",
+        "WS.IIS",
+        "WS.Tomcat"
+      ],
+      "urlParameterParserConfig": "{\"kvps\":\"&\",\"kvs\":\"=\",\"struct\":[]}",
+      "id": "3",
+      "authType": "Autenticación Manual",
+      "postParameterParserClass": "org.zaproxy.zap.model.StandardParameterParser"
+    }
+  },
+  "proxy": "127.0.0.1:18080",
+  "authentication": "anonymous; no account or OTP used",
+  "api_key_required": true,
+  "api_key_transport": "X-ZAP-API-Key in private memory only",
+  "global_windows_proxy_modified": false,
+  "browser_loopback_override": "--proxy-bypass-list=<-loopback>",
+  "passive_only_in_scope": {
+    "scanOnlyInScope": "true"
+  },
+  "passive_scanners": {
+    "scanners": [
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Petición de Autenticación Identificada",
+        "id": "10111",
+        "enabled": "true",
+        "quality": "beta",
+        "status": "beta"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Respuesta de Gestión de Sesión Identificada",
+        "id": "10112",
+        "enabled": "true",
+        "quality": "beta",
+        "status": "beta"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Petición de Verificación Identificada",
+        "id": "10113",
+        "enabled": "true",
+        "quality": "beta",
+        "status": "beta"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Cabecera Anti-Clickjacking",
+        "id": "10020",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Divulgación de error de aplicación",
+        "id": "90022",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Gran redirección detectada (posible fuga de información confidencial)",
+        "id": "10044",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Reexaminar las Directivas de Control de Caché",
+        "id": "10015",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Incompatibilidad de CharSet",
+        "id": "90011",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Cabecera Content Security Policy (CSP) no configurada",
+        "id": "10038",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "CSP",
+        "id": "10055",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Cabecera Content-Type Perdida",
+        "id": "10019",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Cookie Sin Flag HttpOnly",
+        "id": "10010",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Loosely Scoped Cookie",
+        "id": "90033",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Cookie sin el atributo SameSite",
+        "id": "10054",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Cookie Sin Flag de Seguridad",
+        "id": "10011",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Configuración Incorrecta Cross-Domain",
+        "id": "10098",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Inclusión de archivos fuente JavaScript entre dominios",
+        "id": "10017",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Ausencia de Tokens Anti-CSRF",
+        "id": "10202",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Exploración de Directorios",
+        "id": "10033",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Divulgación de hash",
+        "id": "10097",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Vulnerabilidad de OpenSSL de Heartbleed (indicativo)",
+        "id": "10034",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Revelación de IP privada",
+        "id": "2",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "ID de sesión en la Reescritura de URL",
+        "id": "3",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Divulgación de Información - Mensajes de Error de Depuración",
+        "id": "10023",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Divulgación de Información - Información sensible en URL",
+        "id": "10024",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Divulgación de Información - Información sensible en el Encabezado de Referencia HTTP",
+        "id": "10025",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Divulgación de información - Comentarios sospechosos",
+        "id": "10027",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Método de autenticación débil",
+        "id": "10105",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Transición Insegura de HTTP a HTTPS en la Publicación del Formulario",
+        "id": "10041",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Transición Insegura de HTTPS a HTTP en Post de Formulario",
+        "id": "10042",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "JSF ViewState inseguro",
+        "id": "90001",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Tabnabbing inverso",
+        "id": "10108",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Las Páginas Seguras Incluyen Contenido Mixto",
+        "id": "10040",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Aplicación Web Moderna",
+        "id": "10109",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Revelación PII",
+        "id": "10062",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Script Servido Desde Dominio Malicioso (polyfill)",
+        "id": "10115",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Recuperado de la Caché",
+        "id": "10050",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Cabecera de Respuesta del Servidor HTTP",
+        "id": "10036",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Strict-Transport-Security Header",
+        "id": "10035",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Divulgación de Marcas de Tiempo",
+        "id": "10096",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Juego de caracteres controlado por el usuario",
+        "id": "10030",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Envenenamiento de Cookie",
+        "id": "10029",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Atributo de elemento HTML controlable por el usuario (XSS potencial)",
+        "id": "10031",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Evento JavaScript Controlable por el Usuario (XSS)",
+        "id": "10043",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Redirección abierta",
+        "id": "10028",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Nombre de Usuario Hash Encontrado",
+        "id": "10057",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Viewstate",
+        "id": "10032",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Encabezado de respuesta X-AspNet-Version",
+        "id": "10061",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Fuga de información del encabezado X-Backend-Server",
+        "id": "10039",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Fuga de información del encabezado X-ChromeLogger-Data (XCOLD)",
+        "id": "10052",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Falta encabezado X-Content-Type-Options",
+        "id": "10021",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Fuga de información X-Debug-Token",
+        "id": "10056",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "El servidor divulga información mediante un campo(s) de encabezado de respuesta HTTP ''''X-Powered-By''''",
+        "id": "10037",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Librería JS Vulnerable (Gracias a Retire.js)",
+        "id": "10003",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Reglas de Escaneo Pasivo de Scripts",
+        "id": "50001",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Detección de Archivo WSDL",
+        "id": "90030",
+        "enabled": "true",
+        "quality": "beta",
+        "status": "beta"
+      },
+      {
+        "alertThreshold": "DEFAULT",
+        "name": "Stats Passive Scan Rule",
+        "id": "50003",
+        "enabled": "true",
+        "quality": "release",
+        "status": "release"
+      }
+    ]
+  },
+  "active_scans": {
+    "scans": []
+  },
+  "spider_scans": {
+    "scans": []
+  },
+  "ajax_spider": {
+    "status": "stopped"
+  },
+  "startup": [
+    "-silent",
+    "-notel"
+  ],
+  "new_session": true,
+  "original_zap_pid": 15096,
+  "original_zap_hwnd": 788136,
+  "reason_new_instance": "Original proxy port 8080 owned by another process; preserve existing GUI and session",
+  "createdUTC": "2026-11-29T21:06:57.597818+00:00"
+}

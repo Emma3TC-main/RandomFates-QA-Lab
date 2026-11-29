@@ -1,0 +1,43 @@
+{
+  "recognized_files": 1,
+  "results": [
+    {
+      "target": "frontend/Dockerfile",
+      "type": "dockerfile",
+      "summary": {
+        "Successes": 25,
+        "Failures": 2
+      },
+      "failures": [
+        {
+          "ID": "DS-0002",
+          "Title": "Image user should not be 'root'",
+          "Severity": "HIGH",
+          "Status": "FAIL",
+          "Description": "Running containers with 'root' user can lead to a container escape situation. It is a best practice to run containers as non-root users, which can be done by adding a 'USER' statement to the Dockerfile.",
+          "Resolution": "Add 'USER <non root user name>' line to the Dockerfile",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/ds-0002"
+        },
+        {
+          "ID": "DS-0026",
+          "Title": "No HEALTHCHECK defined",
+          "Severity": "LOW",
+          "Status": "FAIL",
+          "Description": "You should add HEALTHCHECK instruction in your docker container images to perform the health check on running containers.",
+          "Resolution": "Add HEALTHCHECK instruction in Dockerfile",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/ds-0026"
+        }
+      ]
+    }
+  ],
+  "compose_blackbox": {
+    "status": "NOT_EVALUATED_UNSUPPORTED_TYPE",
+    "findings_reported": 0,
+    "reason": "Copia suministrada a Trivy, pero la detección reportó un único archivo: Dockerfile. La versión no incluyó un analizador Compose. Cero resultados no demuestra configuración segura."
+  },
+  "excluded_historical": [
+    "infra/i2/docker-compose.i2.yml",
+    "infra/i3/docker-compose.i3.yml"
+  ],
+  "secrets_scanner_enabled": false
+}

@@ -1,0 +1,844 @@
+{
+	"@programName": "ZAP",
+	"@version": "2.16.0",
+	"@generated": "dom, 29 nov 2026 16:13:29",
+	"site":[ 
+		{
+			"@name": "http://127.0.0.1:5173",
+			"@host": "127.0.0.1",
+			"@port": "5173",
+			"@ssl": "false",
+			"alerts": [ 
+				{
+					"pluginid": "10038",
+					"alertRef": "10038-1",
+					"alert": "Cabecera Content Security Policy (CSP) no configurada",
+					"name": "Cabecera Content Security Policy (CSP) no configurada",
+					"riskcode": "2",
+					"confidence": "3",
+					"riskdesc": "Medio (Alta)",
+					"desc": "<p>La Pol\u00EDtica de seguridad de contenido (CSP) es una capa adicional de seguridad que ayuda a detectar y mitigar ciertos tipos de ataques, incluidos Cross Site Scripting (XSS) y ataques de inyecci\u00F3n de datos. Estos ataques se utilizan para todo, desde el robo de datos hasta la desfiguraci\u00F3n del sitio o la distribuci\u00F3n de malware. CSP proporciona un conjunto de encabezados HTTP est\u00E1ndar que permiten a los propietarios de sitios web declarar fuentes de contenido aprobadas que los navegadores deber\u00EDan poder cargar en esa p\u00E1gina; los tipos cubiertos son JavaScript, CSS, marcos HTML, fuentes, im\u00E1genes y objetos incrustados como applets de Java, ActiveX, archivos de audio y video.</p>",
+					"instances":[ 
+						{
+							"id": "1",
+							"uri": "http://127.0.0.1:5173/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "17",
+							"uri": "http://127.0.0.1:5173/about",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "86",
+							"uri": "http://127.0.0.1:5173/account",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "50",
+							"uri": "http://127.0.0.1:5173/contact",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "64",
+							"uri": "http://127.0.0.1:5173/login",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "76",
+							"uri": "http://127.0.0.1:5173/qa-zap-ruta-inexistente",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "6",
+					"solution": "<p>Aseg\u00FArese de que su servidor web, servidor de aplicaciones, balanceador de carga, etc. est\u00E9 configurado para establecer la cabecera Content-Security-Policy.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/Security/CSP/Introducing_Content_Security_Policy</p><p>https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</p><p>https://www.w3.org/TR/CSP/</p><p>https://w3c.github.io/webappsec-csp/</p><p>https://web.dev/articles/csp</p><p>https://caniuse.com/#feat=contentsecuritypolicy</p><p>https://content-security-policy.com/</p>",
+					"cweid": "693",
+					"wascid": "15",
+					"sourceid": "5"
+				},
+				{
+					"pluginid": "10098",
+					"alertRef": "10098",
+					"alert": "Configuraci\u00F3n Incorrecta Cross-Domain",
+					"name": "Configuraci\u00F3n Incorrecta Cross-Domain",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medio (Media)",
+					"desc": "<p>La carga de datos del navegador web puede ser posible, debido a una mala configuraci\u00F3n de Cross Origin Resource Sharing (CORS) en el servidor web.</p>",
+					"instances":[ 
+						{
+							"id": "2",
+							"uri": "http://127.0.0.1:5173/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "La configuraci\u00F3n incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuraci\u00F3n err\u00F3nea podr\u00EDa ser utilizada por un atacante para acceder a datos que est\u00E1n disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP."
+						},
+						{
+							"id": "18",
+							"uri": "http://127.0.0.1:5173/about",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "La configuraci\u00F3n incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuraci\u00F3n err\u00F3nea podr\u00EDa ser utilizada por un atacante para acceder a datos que est\u00E1n disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP."
+						},
+						{
+							"id": "24",
+							"uri": "http://127.0.0.1:5173/about.json",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "La configuraci\u00F3n incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuraci\u00F3n err\u00F3nea podr\u00EDa ser utilizada por un atacante para acceder a datos que est\u00E1n disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP."
+						},
+						{
+							"id": "87",
+							"uri": "http://127.0.0.1:5173/account",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "La configuraci\u00F3n incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuraci\u00F3n err\u00F3nea podr\u00EDa ser utilizada por un atacante para acceder a datos que est\u00E1n disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP."
+						},
+						{
+							"id": "51",
+							"uri": "http://127.0.0.1:5173/contact",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "La configuraci\u00F3n incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuraci\u00F3n err\u00F3nea podr\u00EDa ser utilizada por un atacante para acceder a datos que est\u00E1n disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP."
+						},
+						{
+							"id": "65",
+							"uri": "http://127.0.0.1:5173/login",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "La configuraci\u00F3n incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuraci\u00F3n err\u00F3nea podr\u00EDa ser utilizada por un atacante para acceder a datos que est\u00E1n disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP."
+						},
+						{
+							"id": "8",
+							"uri": "http://127.0.0.1:5173/manifest.json",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "La configuraci\u00F3n incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuraci\u00F3n err\u00F3nea podr\u00EDa ser utilizada por un atacante para acceder a datos que est\u00E1n disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP."
+						},
+						{
+							"id": "77",
+							"uri": "http://127.0.0.1:5173/qa-zap-ruta-inexistente",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "La configuraci\u00F3n incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuraci\u00F3n err\u00F3nea podr\u00EDa ser utilizada por un atacante para acceder a datos que est\u00E1n disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP."
+						},
+						{
+							"id": "11",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "La configuraci\u00F3n incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuraci\u00F3n err\u00F3nea podr\u00EDa ser utilizada por un atacante para acceder a datos que est\u00E1n disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP."
+						}
+					],
+					"count": "9",
+					"solution": "<p>Aseg\u00FArese de que los datos confidenciales no est\u00E9n disponibles de forma no autenticada (por ejemplo, mediante listas blancas de direcciones IP).</p><p>Configure el encabezado HTTP \"Access-Control-Allow-Origin\" a un conjunto m\u00E1s restrictivo de dominios, o elimine todos los encabezados CORS por completo, para permitir que el navegador web aplique la Pol\u00EDtica del Mismo Origen (SOP) de una manera m\u00E1s restrictiva.</p>",
+					"otherinfo": "<p>La configuraci\u00F3n incorrecta de CORS en el servidor web permite solicitudes de lectura entre dominios de terceros arbitrarios, utilizando API no autenticadas en este dominio. Sin embargo, las implementaciones de los navegadores web no permiten que terceros arbitrarios lean la respuesta de las API autenticadas. Esto reduce un poco el riesgo. Esta configuraci\u00F3n err\u00F3nea podr\u00EDa ser utilizada por un atacante para acceder a datos que est\u00E1n disponibles de forma no autenticada, pero que utilizan alguna otra forma de seguridad, como la lista blanca de direcciones IP.</p>",
+					"reference": "<p>https://vulncat.fortify.com/en/detail?id=desc.config.dotnet.html5_overly_permissive_cors_policy</p>",
+					"cweid": "264",
+					"wascid": "14",
+					"sourceid": "5"
+				},
+				{
+					"pluginid": "10020",
+					"alertRef": "10020-1",
+					"alert": "Falta de cabecera Anti-Clickjacking",
+					"name": "Falta de cabecera Anti-Clickjacking",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medio (Media)",
+					"desc": "<p>La respuesta no protege contra ataques de \"ClickJacking\". Debes incluir Content-Security-Policy con la directiva \"frame-ancestors\" o X-Frame-Options.</p>",
+					"instances":[ 
+						{
+							"id": "0",
+							"uri": "http://127.0.0.1:5173/",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "12",
+							"uri": "http://127.0.0.1:5173/about",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "85",
+							"uri": "http://127.0.0.1:5173/account",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "47",
+							"uri": "http://127.0.0.1:5173/contact",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "61",
+							"uri": "http://127.0.0.1:5173/login",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "73",
+							"uri": "http://127.0.0.1:5173/qa-zap-ruta-inexistente",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "6",
+					"solution": "<p>Los navegadores web modernos admiten las cabeceras HTTP Content-Security-Policy y X-Frame-Options. Aseg\u00FArese de que una de ellas est\u00E1 configurada en todas las p\u00E1ginas web devueltas por su sitio/aplicaci\u00F3n.</p><p>Si espera que la p\u00E1gina est\u00E9 enmarcada solo por p\u00E1ginas en su servidor (por ejemplo, si forma parte de un FRAMESET), utilice SAMEORIGIN; de lo contrario, si no espera que la p\u00E1gina est\u00E9 enmarcada, utilice DENY. Alternativamente, considere implementar la directiva \"frame-ancestors\" de la Pol\u00EDtica de Seguridad de Contenidos.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options</p>",
+					"cweid": "1021",
+					"wascid": "15",
+					"sourceid": "5"
+				},
+				{
+					"pluginid": "10096",
+					"alertRef": "10096",
+					"alert": "Divulgaci\u00F3n de Marcas de Tiempo - Unix",
+					"name": "Divulgaci\u00F3n de Marcas de Tiempo - Unix",
+					"riskcode": "1",
+					"confidence": "1",
+					"riskdesc": "Bajo (Baja)",
+					"desc": "<p>Una marca de tiempo fue revelada por la aplicaci\u00F3n/servidor web. - Unix</p>",
+					"instances":[ 
+						{
+							"id": "42",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "1836589329",
+							"otherinfo": "1836589329, que se eval\u00FAa como: 2028-03-13 14:42:09."
+						},
+						{
+							"id": "43",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "2080374784",
+							"otherinfo": "2080374784, que se eval\u00FAa como: 2035-12-04 04:53:04."
+						}
+					],
+					"count": "2",
+					"solution": "<p>Confirmar que los datos encontrados de informaci\u00F3n sobre la marca de tiempo no son sensibles, ni se pueden usar en patrones explotables de divulgaci\u00F3n.</p>",
+					"otherinfo": "<p>1836589329, que se eval\u00FAa como: 2028-03-13 14:42:09.</p>",
+					"reference": "<p>https://cwe.mitre.org/data/definitions/200.html</p>",
+					"cweid": "200",
+					"wascid": "13",
+					"sourceid": "8"
+				},
+				{
+					"pluginid": "10037",
+					"alertRef": "10037",
+					"alert": "El servidor divulga informaci\u00F3n mediante un campo(s) de encabezado de respuesta HTTP ''''X-Powered-By''''",
+					"name": "El servidor divulga informaci\u00F3n mediante un campo(s) de encabezado de respuesta HTTP ''''X-Powered-By''''",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Bajo (Media)",
+					"desc": "<p>El servidor de la web/aplicaci\u00F3n est\u00E1 divulgando informaci\u00F3n mediante uno o m\u00E1s encabezados de respuesta HTTP ''''X-Powered-By''''. El acceso a tal informaci\u00F3n podr\u00EDa facilitarle a los atacantes la identificaci\u00F3n de otros marcos/componentes de los que su aplicaci\u00F3n web depende y las vulnerabilidades a las que pueden estar sujetos tales componentes.</p>",
+					"instances":[ 
+						{
+							"id": "7",
+							"uri": "http://127.0.0.1:5173/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "23",
+							"uri": "http://127.0.0.1:5173/about",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "26",
+							"uri": "http://127.0.0.1:5173/about.json",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "92",
+							"uri": "http://127.0.0.1:5173/account",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "58",
+							"uri": "http://127.0.0.1:5173/contact",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "72",
+							"uri": "http://127.0.0.1:5173/login",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "10",
+							"uri": "http://127.0.0.1:5173/manifest.json",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "84",
+							"uri": "http://127.0.0.1:5173/qa-zap-ruta-inexistente",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "16",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						}
+					],
+					"count": "9",
+					"solution": "<p>Aseg\u00FArese de que su servidor web, servidor de aplicaciones, balanceador de carga, etc. est\u00E1 configurado para suprimir las cabeceras \"X-Powered-By\".</p>",
+					"otherinfo": "",
+					"reference": "<p>https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework</p><p>https://www.troyhunt.com/2012/02/shhh-dont-let-your-response-headers.html</p>",
+					"cweid": "200",
+					"wascid": "13",
+					"sourceid": "5"
+				},
+				{
+					"pluginid": "10021",
+					"alertRef": "10021",
+					"alert": "Falta encabezado X-Content-Type-Options",
+					"name": "Falta encabezado X-Content-Type-Options",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Bajo (Media)",
+					"desc": "<p>La cabecera Anti-MIME-Sniffing X-Content-Type-Options no se ha establecido en 'nosniff'. Esto permite que las versiones anteriores de Internet Explorer y Chrome realicen MIME-sniffing en el cuerpo de la respuesta, lo que puede provocar que el cuerpo d\u00E9 la respuesta se interprete y se muestre como un tipo de contenido distinto del tipo de contenido declarado. Las versiones actuales (principios de 2014) y heredadas de Firefox utilizar\u00E1n el tipo de contenido declarado (si se establece uno), en lugar de realizar MIME-sniffing.</p>",
+					"instances":[ 
+						{
+							"id": "6",
+							"uri": "http://127.0.0.1:5173/",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "Este problema a\u00FAn se aplica a las p\u00E1ginas de tipo error (401, 403, 500, etc.), ya que esas p\u00E1ginas a menudo se ven afectadas por problemas de inyecci\u00F3n, en cuyo caso a\u00FAn existe la preocupaci\u00F3n de que los navegadores husmeen las p\u00E1ginas lejos de su tipo de contenido real.\nEn el umbral \u00ABAlto\u00BB esta regla de an\u00E1lisis no alertar\u00E1 sobre respuestas de error del cliente o servidor."
+						},
+						{
+							"id": "22",
+							"uri": "http://127.0.0.1:5173/about",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "Este problema a\u00FAn se aplica a las p\u00E1ginas de tipo error (401, 403, 500, etc.), ya que esas p\u00E1ginas a menudo se ven afectadas por problemas de inyecci\u00F3n, en cuyo caso a\u00FAn existe la preocupaci\u00F3n de que los navegadores husmeen las p\u00E1ginas lejos de su tipo de contenido real.\nEn el umbral \u00ABAlto\u00BB esta regla de an\u00E1lisis no alertar\u00E1 sobre respuestas de error del cliente o servidor."
+						},
+						{
+							"id": "25",
+							"uri": "http://127.0.0.1:5173/about.json",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "Este problema a\u00FAn se aplica a las p\u00E1ginas de tipo error (401, 403, 500, etc.), ya que esas p\u00E1ginas a menudo se ven afectadas por problemas de inyecci\u00F3n, en cuyo caso a\u00FAn existe la preocupaci\u00F3n de que los navegadores husmeen las p\u00E1ginas lejos de su tipo de contenido real.\nEn el umbral \u00ABAlto\u00BB esta regla de an\u00E1lisis no alertar\u00E1 sobre respuestas de error del cliente o servidor."
+						},
+						{
+							"id": "91",
+							"uri": "http://127.0.0.1:5173/account",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "Este problema a\u00FAn se aplica a las p\u00E1ginas de tipo error (401, 403, 500, etc.), ya que esas p\u00E1ginas a menudo se ven afectadas por problemas de inyecci\u00F3n, en cuyo caso a\u00FAn existe la preocupaci\u00F3n de que los navegadores husmeen las p\u00E1ginas lejos de su tipo de contenido real.\nEn el umbral \u00ABAlto\u00BB esta regla de an\u00E1lisis no alertar\u00E1 sobre respuestas de error del cliente o servidor."
+						},
+						{
+							"id": "57",
+							"uri": "http://127.0.0.1:5173/contact",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "Este problema a\u00FAn se aplica a las p\u00E1ginas de tipo error (401, 403, 500, etc.), ya que esas p\u00E1ginas a menudo se ven afectadas por problemas de inyecci\u00F3n, en cuyo caso a\u00FAn existe la preocupaci\u00F3n de que los navegadores husmeen las p\u00E1ginas lejos de su tipo de contenido real.\nEn el umbral \u00ABAlto\u00BB esta regla de an\u00E1lisis no alertar\u00E1 sobre respuestas de error del cliente o servidor."
+						},
+						{
+							"id": "71",
+							"uri": "http://127.0.0.1:5173/login",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "Este problema a\u00FAn se aplica a las p\u00E1ginas de tipo error (401, 403, 500, etc.), ya que esas p\u00E1ginas a menudo se ven afectadas por problemas de inyecci\u00F3n, en cuyo caso a\u00FAn existe la preocupaci\u00F3n de que los navegadores husmeen las p\u00E1ginas lejos de su tipo de contenido real.\nEn el umbral \u00ABAlto\u00BB esta regla de an\u00E1lisis no alertar\u00E1 sobre respuestas de error del cliente o servidor."
+						},
+						{
+							"id": "9",
+							"uri": "http://127.0.0.1:5173/manifest.json",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "Este problema a\u00FAn se aplica a las p\u00E1ginas de tipo error (401, 403, 500, etc.), ya que esas p\u00E1ginas a menudo se ven afectadas por problemas de inyecci\u00F3n, en cuyo caso a\u00FAn existe la preocupaci\u00F3n de que los navegadores husmeen las p\u00E1ginas lejos de su tipo de contenido real.\nEn el umbral \u00ABAlto\u00BB esta regla de an\u00E1lisis no alertar\u00E1 sobre respuestas de error del cliente o servidor."
+						},
+						{
+							"id": "83",
+							"uri": "http://127.0.0.1:5173/qa-zap-ruta-inexistente",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "Este problema a\u00FAn se aplica a las p\u00E1ginas de tipo error (401, 403, 500, etc.), ya que esas p\u00E1ginas a menudo se ven afectadas por problemas de inyecci\u00F3n, en cuyo caso a\u00FAn existe la preocupaci\u00F3n de que los navegadores husmeen las p\u00E1ginas lejos de su tipo de contenido real.\nEn el umbral \u00ABAlto\u00BB esta regla de an\u00E1lisis no alertar\u00E1 sobre respuestas de error del cliente o servidor."
+						},
+						{
+							"id": "59",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "Este problema a\u00FAn se aplica a las p\u00E1ginas de tipo error (401, 403, 500, etc.), ya que esas p\u00E1ginas a menudo se ven afectadas por problemas de inyecci\u00F3n, en cuyo caso a\u00FAn existe la preocupaci\u00F3n de que los navegadores husmeen las p\u00E1ginas lejos de su tipo de contenido real.\nEn el umbral \u00ABAlto\u00BB esta regla de an\u00E1lisis no alertar\u00E1 sobre respuestas de error del cliente o servidor."
+						}
+					],
+					"count": "9",
+					"solution": "<p>Aseg\u00FArese de que la aplicaci\u00F3n/servidor web establece el encabezado Content-Type adecuadamente, y que establece el encabezado X-Content-Type-Options a 'nosniff' para todas las p\u00E1ginas web.</p><p>Si es posible, aseg\u00FArese de que el usuario final utiliza un navegador web moderno y compatible con los est\u00E1ndares que no realiza MIME-sniffing en absoluto, o que puede ser dirigido por la aplicaci\u00F3n web/servidor web para que no realice MIME-sniffing.</p>",
+					"otherinfo": "<p>Este problema a\u00FAn se aplica a las p\u00E1ginas de tipo error (401, 403, 500, etc.), ya que esas p\u00E1ginas a menudo se ven afectadas por problemas de inyecci\u00F3n, en cuyo caso a\u00FAn existe la preocupaci\u00F3n de que los navegadores husmeen las p\u00E1ginas lejos de su tipo de contenido real.</p><p>En el umbral \u00ABAlto\u00BB esta regla de an\u00E1lisis no alertar\u00E1 sobre respuestas de error del cliente o servidor.</p>",
+					"reference": "<p>https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</p><p>https://owasp.org/www-community/Security_Headers</p>",
+					"cweid": "693",
+					"wascid": "15",
+					"sourceid": "5"
+				},
+				{
+					"pluginid": "10109",
+					"alertRef": "10109",
+					"alert": "Aplicaci\u00F3n Web Moderna",
+					"name": "Aplicaci\u00F3n Web Moderna",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informativo (Media)",
+					"desc": "<p>La aplicaci\u00F3n parece ser una aplicaci\u00F3n web moderna. Si necesita explorarla autom\u00E1ticamente, el Ajax Spider puede ser m\u00E1s eficaz que el est\u00E1ndar.</p>",
+					"instances":[ 
+						{
+							"id": "5",
+							"uri": "http://127.0.0.1:5173/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"/static/js/bundle.js\"></script>",
+							"otherinfo": "No se han encontrado enlaces aunque s\u00ED scripts, lo que indica que se trata de una aplicaci\u00F3n web moderna."
+						},
+						{
+							"id": "21",
+							"uri": "http://127.0.0.1:5173/about",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"/static/js/bundle.js\"></script>",
+							"otherinfo": "No se han encontrado enlaces aunque s\u00ED scripts, lo que indica que se trata de una aplicaci\u00F3n web moderna."
+						},
+						{
+							"id": "90",
+							"uri": "http://127.0.0.1:5173/account",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"/static/js/bundle.js\"></script>",
+							"otherinfo": "No se han encontrado enlaces aunque s\u00ED scripts, lo que indica que se trata de una aplicaci\u00F3n web moderna."
+						},
+						{
+							"id": "56",
+							"uri": "http://127.0.0.1:5173/contact",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"/static/js/bundle.js\"></script>",
+							"otherinfo": "No se han encontrado enlaces aunque s\u00ED scripts, lo que indica que se trata de una aplicaci\u00F3n web moderna."
+						},
+						{
+							"id": "70",
+							"uri": "http://127.0.0.1:5173/login",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"/static/js/bundle.js\"></script>",
+							"otherinfo": "No se han encontrado enlaces aunque s\u00ED scripts, lo que indica que se trata de una aplicaci\u00F3n web moderna."
+						},
+						{
+							"id": "81",
+							"uri": "http://127.0.0.1:5173/qa-zap-ruta-inexistente",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"/static/js/bundle.js\"></script>",
+							"otherinfo": "No se han encontrado enlaces aunque s\u00ED scripts, lo que indica que se trata de una aplicaci\u00F3n web moderna."
+						}
+					],
+					"count": "6",
+					"solution": "<p>Se trata de una alerta informativa, por lo que no es necesario realizar ning\u00FAn cambio.</p>",
+					"otherinfo": "<p>No se han encontrado enlaces aunque s\u00ED scripts, lo que indica que se trata de una aplicaci\u00F3n web moderna.</p>",
+					"reference": "",
+					"cweid": "-1",
+					"wascid": "-1",
+					"sourceid": "5"
+				},
+				{
+					"pluginid": "10027",
+					"alertRef": "10027",
+					"alert": "Divulgaci\u00F3n de informaci\u00F3n - Comentarios sospechosos",
+					"name": "Divulgaci\u00F3n de informaci\u00F3n - Comentarios sospechosos",
+					"riskcode": "0",
+					"confidence": "1",
+					"riskdesc": "Informativo (Baja)",
+					"desc": "<p>La respuesta parece contener comentarios sospechosos que pueden ayudar a un atacante. Nota: Las coincidencias realizadas dentro de los scripts o archivos se refieren a todo el contenido, no solo a los comentarios.</p>",
+					"instances":[ 
+						{
+							"id": "29",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "admin",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bADMIN\\b y se detect\u00F3 82 veces, la primera en el elemento que empieza por: \"/***/ \"./src/admin/components/AdminNavbar.jsx\"\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "37",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Administrator",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bADMINISTRATOR\\b y se detect\u00F3 en el elemento que comienza por: \"            children: [(user === null || user === void 0 ? void 0 : user.email) || \"Administrator\", /*#__PURE__*/(0,react_jsx_de\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "35",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "bug",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bBUG\\b y se detect\u00F3 92 veces, la primera en el elemento que empieza por: \"          if (!didFindChild) throw Error(\"Child was not found in either parent set. This indicates a bug in React related to the\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "36",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "bugs",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bBUGS\\b y se detect\u00F3 11 veces, la primera en el elemento que empieza por: \"  // case we should log a warning as it will result in bugs.\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "30",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "db",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bDB\\b y se detect\u00F3 en el elemento que comienza por: \"    db: \"/health/db\"\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "31",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "debug",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bDEBUG\\b y se detect\u00F3 32 veces, la primera en el elemento que empieza por: \"    throw Error(\"Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for o\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "27",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "FIXME",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bFIXME\\b y se detect\u00F3 en el elemento que comienza por: \"      // FIXME: This feels gross.  How can we cleanup the lines between\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "40",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "from",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bFROM\\b y se detect\u00F3 412 veces, la primera en el elemento que empieza por: \"            className: \"bg-gradient-to-r from-cyan-300 to-sky-400 bg-clip-text text-2xl font-bold text-transparent\",\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "28",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "later",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bLATER\\b y se detect\u00F3 3 veces, la primera en el elemento que empieza por: \"    // instead of using params[\"*\"] later because it will be decoded then\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "32",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "query",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bQUERY\\b y se detect\u00F3 12 veces, la primera en el elemento que empieza por: \"  const query = new URLSearchParams(cleanParams(params, limits)).toString();\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "33",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "select",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bSELECT\\b y se detect\u00F3 31 veces, la primera en el elemento que empieza por: \"        }, this), /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_1__.jsxDEV)(\"select\", {\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "34",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Todo",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bTODO\\b y se detect\u00F3 20 veces, la primera en el elemento que empieza por: \"            children: \"Este sistema monitorea los intentos de inicio de sesi\\xF3n de forma proactiva. Todo acceso no autorizado \", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "39",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "user",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bUSER\\b y se detect\u00F3 113 veces, la primera en el elemento que empieza por: \"  const user = (0,_services_authService__WEBPACK_IMPORTED_MODULE_5__.getAuthUser)();\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "38",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "username",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bUSERNAME\\b y se detect\u00F3 5 veces, la primera en el elemento que empieza por: \"  if (parsedURL.username) {\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "41",
+							"uri": "http://127.0.0.1:5173/static/js/bundle.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "where",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bWHERE\\b y se detect\u00F3 22 veces, la primera en el elemento que empieza por: \" * for situations where you don't want to send the location to the server for\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "4",
+							"uri": "http://127.0.0.1:5173/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "from",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bFROM\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "3",
+							"uri": "http://127.0.0.1:5173/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "user",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bUSER\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See h\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "20",
+							"uri": "http://127.0.0.1:5173/about",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "from",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bFROM\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "19",
+							"uri": "http://127.0.0.1:5173/about",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "user",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bUSER\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See h\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "89",
+							"uri": "http://127.0.0.1:5173/account",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "from",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bFROM\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "88",
+							"uri": "http://127.0.0.1:5173/account",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "user",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bUSER\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See h\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "55",
+							"uri": "http://127.0.0.1:5173/contact",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "from",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bFROM\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "54",
+							"uri": "http://127.0.0.1:5173/contact",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "user",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bUSER\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See h\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "68",
+							"uri": "http://127.0.0.1:5173/login",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "from",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bFROM\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "66",
+							"uri": "http://127.0.0.1:5173/login",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "user",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bUSER\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See h\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "80",
+							"uri": "http://127.0.0.1:5173/qa-zap-ruta-inexistente",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "from",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bFROM\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      Notice the use of  in the tags above.\n      It will be replaced with the URL of the `public` folder during the build.\", ver campo de evidencia para el comentario/snippet sospechoso."
+						},
+						{
+							"id": "78",
+							"uri": "http://127.0.0.1:5173/qa-zap-ruta-inexistente",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "user",
+							"otherinfo": "Se utiliz\u00F3 el siguiente patr\u00F3n: \\bUSER\\b y se detect\u00F3 en el elemento que comienza por: \"<!--\n      manifest.json provides metadata used when your web app is installed on a\n      user's mobile device or desktop. See h\", ver campo de evidencia para el comentario/snippet sospechoso."
+						}
+					],
+					"count": "27",
+					"solution": "<p>Eliminar todos los comentarios que muestren informaci\u00F3n que pueda ayudar a un atacante y solucionar el problema al que se refieren.</p>",
+					"otherinfo": "<p>Se utiliz\u00F3 el siguiente patr\u00F3n: \\bADMIN\\b y se detect\u00F3 82 veces, la primera en el elemento que empieza por: \"/***/ \"./src/admin/components/AdminNavbar.jsx\"\", v\u00E9ase el campo de pruebas para el comentario/snippet sospechoso.</p>",
+					"reference": "",
+					"cweid": "200",
+					"wascid": "13",
+					"sourceid": "8"
+				}
+			]
+		},
+		{
+			"@name": "http://127.0.0.1:13001",
+			"@host": "127.0.0.1",
+			"@port": "13001",
+			"@ssl": "false",
+			"alerts": [ 
+			]
+		}
+	],
+	"sequences":[
+	]
+
+}

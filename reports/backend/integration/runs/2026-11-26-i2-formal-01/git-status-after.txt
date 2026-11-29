@@ -1,0 +1,7 @@
+## qa/lab-server
+ M package-lock.json
+ M package.json
+?? jest.integration.i2.config.cjs
+?? prisma/migrations/
+?? scripts/
+?? tests/i2/

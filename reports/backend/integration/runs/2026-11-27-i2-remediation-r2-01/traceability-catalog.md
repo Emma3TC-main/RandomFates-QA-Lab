@@ -1,0 +1,34 @@
+# Catálogo de casos I2-R2
+
+| Caso | Especificación |
+|---|---|
+| `I2-AUTH-006` | `tests/i2/integration/auth-profile-cleanup.integration.spec.ts` |
+| `I2-AUTH-007` | `tests/i2/integration/auth-profile-cleanup.integration.spec.ts` |
+| `I2-OTP-CLEANUP-001` | `tests/i2/integration/auth-profile-cleanup.integration.spec.ts` |
+| `I2-USER-001` | `tests/i2/integration/auth-profile-cleanup.integration.spec.ts` |
+| `I2-ADM-001` | `tests/i2/integration/billing-admin.integration.spec.ts` |
+| `I2-ADM-002` | `tests/i2/integration/billing-admin.integration.spec.ts` |
+| `I2-BILL-001` | `tests/i2/integration/billing-admin.integration.spec.ts` |
+| `I2-BILL-002` | `tests/i2/integration/billing-admin.integration.spec.ts` |
+| `I2-PC-BILL-005` | `tests/i2/integration/billing-admin.integration.spec.ts` |
+| `I2-PC-SEC-005` | `tests/i2/integration/billing-admin.integration.spec.ts` |
+| `I2-ADM-003` | `tests/i2/integration/billing-audit-remediation.integration.spec.ts` |
+| `I2-BILL-003` | `tests/i2/integration/billing-audit-remediation.integration.spec.ts` |
+| `I2-BILL-004` | `tests/i2/integration/billing-audit-remediation.integration.spec.ts` |
+| `I2-API-001` | `tests/i2/integration/health-auth.integration.spec.ts` |
+| `I2-AUTH-001` | `tests/i2/integration/health-auth.integration.spec.ts` |
+| `I2-AUTH-002` | `tests/i2/integration/health-auth.integration.spec.ts` |
+| `I2-AUTH-003` | `tests/i2/integration/health-auth.integration.spec.ts` |
+| `I2-AUTH-004` | `tests/i2/integration/health-auth.integration.spec.ts` |
+| `I2-AUTH-005` | `tests/i2/integration/health-auth.integration.spec.ts` |
+| `I2-HEALTH-001` | `tests/i2/integration/health-auth.integration.spec.ts` |
+| `I2-EXE-001` | `tests/i2/integration/raffle-execution.integration.spec.ts` |
+| `I2-PAR-001` | `tests/i2/integration/raffle-execution.integration.spec.ts` |
+| `I2-PC-API-002` | `tests/i2/integration/raffle-execution.integration.spec.ts` |
+| `I2-PC-RAF-005` | `tests/i2/integration/raffle-execution.integration.spec.ts` |
+| `I2-RAF-001` | `tests/i2/integration/raffle-execution.integration.spec.ts` |
+| `I2-EXE-002` | `tests/i2/integration/resource-lifecycle.integration.spec.ts` |
+| `I2-PAR-002` | `tests/i2/integration/resource-lifecycle.integration.spec.ts` |
+| `I2-PRI-001` | `tests/i2/integration/resource-lifecycle.integration.spec.ts` |
+| `I2-RAF-002` | `tests/i2/integration/resource-lifecycle.integration.spec.ts` |
+| `I2-RES-001` | `tests/i2/integration/resource-lifecycle.integration.spec.ts` |

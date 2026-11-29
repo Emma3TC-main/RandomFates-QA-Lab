@@ -1,0 +1,3 @@
+I2 target configuration: PASS
+I2 Docker ownership: PASS; container_id=c9a3da8e4b58; image_id=sha256:81bd698b4594e751a3269e4dcd3e03a4a0ec0daf7b72e7aa1abd43cce9887542
+I2 PostgreSQL identity: PASS; database=randomfates_i2_test; user=randomfates_i2; port=5432; version=16.15

@@ -1,0 +1,8 @@
+info:
+  name: BB-API - Caja negra (NO ejecutar raíz)
+  type: folder
+  seq: 99
+request:
+  auth:
+    type: none
+docs: 25 casos nuevos. Habilitar únicamente un ID por vez; consultar QA-BB/README.md. Originales conservados.

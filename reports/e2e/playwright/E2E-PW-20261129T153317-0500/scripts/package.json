@@ -1,0 +1,1 @@
+{"name":"randomfates-playwright-qa","version":"1.0.0","private":true,"description":"Independent authorized blackbox E2E workspace","devDependencies":{"@playwright/test":"1.55.1"}}

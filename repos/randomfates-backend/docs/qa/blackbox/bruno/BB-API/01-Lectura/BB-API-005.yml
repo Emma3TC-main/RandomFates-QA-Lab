@@ -1,0 +1,117 @@
+info:
+  name: BB-API-005 - Usuarios rol USER
+  type: http
+  seq: 5
+  tags:
+  - BB-API
+  - Users
+  - READ_ONLY
+http:
+  method: GET
+  url: '{{baseUrl}}/users'
+  auth:
+    type: bearer
+    token: '{{bbTokenUser}}'
+  params:
+  - name: page
+    value: '1'
+    type: query
+  - name: limit
+    value: '1'
+    type: query
+runtime:
+  scripts:
+  - type: before-request
+    code: |-
+      function block(message) {
+        bru.runner.skipRequest();
+        throw new Error(message);
+      }
+      const caseId = "BB-API-005";
+      if (bru.getEnvVar("bbRunCase") !== caseId) {
+        block(caseId + ": NOT_EXECUTED; habilitar este ID expresamente en bbRunCase.");
+      }
+      const target = bru.interpolate("{{baseUrl}}").replace(/\/$/, "");
+      if (!/^https?:\/\/[^\s]+\/v1$/.test(target) || target.indexOf("{{") !== -1) {
+        block(caseId + ": configurar baseUrl HTTP(S) terminada en /v1.");
+      }
+      const required = ["bbTokenUser"];
+      required.forEach(function (name) {
+        const value = bru.getEnvVar(name);
+        if (typeof value !== "string" || !value.trim() || value.indexOf("{{") !== -1) {
+          block(caseId + ": falta variable " + name + "; NOT_EXECUTED.");
+        }
+      });
+  - type: tests
+    code: |-
+      test("BB-API-005 | HTTP 403", function () {
+        expect(res.getStatus()).to.equal(403);
+      });
+      const body = res.getBody();
+      test("BB-API-005 | JSON y sobre de respuesta", function () {
+        expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+        expect(body).to.be.an("object");
+        expect(body.success).to.equal(false);
+        expect(body.message).to.be.a("string");
+      });
+      test("BB-API-005 | Error funcional estructurado", function () {
+        expect(body.error).to.be.an("object");
+        expect(body.error.code).to.be.a("string").and.not.empty;
+        expect(body).not.to.have.property("stack");
+        expect(body.error).not.to.have.property("stack");
+      });
+  assertions:
+  - expression: res.status
+    operator: eq
+    value: '403'
+    description: BB-API-005 HTTP esperado
+  - expression: res.body.success
+    operator: isFalsy
+    description: BB-API-005 éxito/error; Tests exige booleano exacto
+  - expression: res.body.message
+    operator: isString
+    description: BB-API-005 mensaje estructurado
+settings:
+  encodeUrl: true
+  timeout: 15000
+  followRedirects: false
+  maxRedirects: 0
+  forwardAuthorizationHeader: false
+docs: |
+  # BB-API-005 — Usuarios rol USER
+
+  Estado: NOT_EXECUTED. Fecha de diseño: 2026-11-28.
+
+  - Módulo: Users
+  - Método y endpoint: GET /users
+  - Objetivo funcional: Impedir listado administrativo a USER autenticado.
+  - Técnica: Tabla de decisión: autenticado y rol insuficiente
+  - Datos de entrada: {"auth": "user", "params": [{"name": "page", "value": "1", "type": "query"}, {"name": "limit", "value": "1", "type": "query"}], "body": null}
+  - Resultado esperado: HTTP 403; JSON; success=false; error.code no vacío.
+  - Precondiciones: bbTokenUser de USER activo, sin privilegios ADMIN.
+  - Habilitación: bbRunCase=BB-API-005. Entorno de lectura autorizado.
+  - Requisito asociado: REQ-BB-USERS-01 (identificador de consultoría derivado/propuesto; no es un ID oficial del proyecto).
+  - Oráculo: Contrato importado: documentación funcional y códigos de ejemplo; pendiente de ratificación del responsable.
+  - Evidencia por recoger: BB-API-005_<fecha-hora>_<PASS-FAIL>_01.png; método, URL sin secretos, status, JSON anonimizado, Assertions y Tests; reporte saneado si se autoriza.
+  - Archivo: BB-API/01-Lectura/BB-API-005.yml
+
+  Aserciones declarativas: res.status eq 403; res.body.success isFalsy; message isString. Tests exige success booleano exacto, tipo JSON, sobre de respuesta, error cuando corresponde y reglas funcionales del caso. No hay aceptación de 500 ni de defectos conocidos.
+
+  ```javascript
+  test("BB-API-005 | HTTP 403", function () {
+    expect(res.getStatus()).to.equal(403);
+  });
+  const body = res.getBody();
+  test("BB-API-005 | JSON y sobre de respuesta", function () {
+    expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+    expect(body).to.be.an("object");
+    expect(body.success).to.equal(false);
+    expect(body.message).to.be.a("string");
+  });
+  test("BB-API-005 | Error funcional estructurado", function () {
+    expect(body.error).to.be.an("object");
+    expect(body.error.code).to.be.a("string").and.not.empty;
+    expect(body).not.to.have.property("stack");
+    expect(body.error).not.to.have.property("stack");
+  });
+  ```

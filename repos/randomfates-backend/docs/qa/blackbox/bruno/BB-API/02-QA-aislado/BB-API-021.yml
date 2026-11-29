@@ -1,0 +1,133 @@
+info:
+  name: BB-API-021 - Premio cantidad cero
+  type: http
+  seq: 21
+  tags:
+  - BB-API
+  - Prizes
+  - QA_ISOLATED
+http:
+  method: POST
+  url: '{{baseUrl}}/raffles/:raffleId/prizes'
+  auth:
+    type: bearer
+    token: '{{bbTokenUser}}'
+  params:
+  - name: raffleId
+    value: '{{bbPrizeRaffleId}}'
+    type: path
+  headers:
+  - name: Content-Type
+    value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "name": "BB-API-Premio-limite",
+        "description": "Dato sintético QA",
+        "quantity": 0
+      }
+runtime:
+  scripts:
+  - type: before-request
+    code: |-
+      function block(message) {
+        bru.runner.skipRequest();
+        throw new Error(message);
+      }
+      const caseId = "BB-API-021";
+      if (bru.getEnvVar("bbRunCase") !== caseId) {
+        block(caseId + ": NOT_EXECUTED; habilitar este ID expresamente en bbRunCase.");
+      }
+      const target = bru.interpolate("{{baseUrl}}").replace(/\/$/, "");
+      if (!/^https?:\/\/[^\s]+\/v1$/.test(target) || target.indexOf("{{") !== -1) {
+        block(caseId + ": configurar baseUrl HTTP(S) terminada en /v1.");
+      }
+      const approvedQaUrl = String(bru.getEnvVar("bbQaBaseUrl") || "").replace(/\/$/, "");
+      if (bru.getEnvVar("bbTargetClass") !== "QA_ISOLATED" ||
+          bru.getEnvVar("bbAllowWrites") !== "AUTHORIZED_QA_ONLY" ||
+          !approvedQaUrl || approvedQaUrl !== target ||
+          /^https?:\/\/(127\.0\.0\.1|localhost|\[::1\]):13000(?:\/|$)/i.test(target)) {
+        block(caseId + ": bloqueado; requiere QA aislado autorizado fuera del túnel actual.");
+      }
+      const required = ["bbPrizeRaffleId", "bbTokenUser"];
+      required.forEach(function (name) {
+        const value = bru.getEnvVar(name);
+        if (typeof value !== "string" || !value.trim() || value.indexOf("{{") !== -1) {
+          block(caseId + ": falta variable " + name + "; NOT_EXECUTED.");
+        }
+      });
+      if (bru.getEnvVar("bbQuantityRuleConfirmed") !== "INTEGER_MIN_1") { block(caseId + ": ratificar el mínimo de quantity antes de ejecutar."); }
+  - type: tests
+    code: |-
+      test("BB-API-021 | HTTP 400", function () {
+        expect(res.getStatus()).to.equal(400);
+      });
+      const body = res.getBody();
+      test("BB-API-021 | JSON y sobre de respuesta", function () {
+        expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+        expect(body).to.be.an("object");
+        expect(body.success).to.equal(false);
+        expect(body.message).to.be.a("string");
+      });
+      test("BB-API-021 | Error funcional estructurado", function () {
+        expect(body.error).to.be.an("object");
+        expect(body.error.code).to.be.a("string").and.not.empty;
+        expect(body).not.to.have.property("stack");
+        expect(body.error).not.to.have.property("stack");
+      });
+  assertions:
+  - expression: res.status
+    operator: eq
+    value: '400'
+    description: BB-API-021 HTTP esperado
+  - expression: res.body.success
+    operator: isFalsy
+    description: BB-API-021 éxito/error; Tests exige booleano exacto
+  - expression: res.body.message
+    operator: isString
+    description: BB-API-021 mensaje estructurado
+settings:
+  encodeUrl: true
+  timeout: 15000
+  followRedirects: false
+  maxRedirects: 0
+  forwardAuthorizationHeader: false
+docs: |
+  # BB-API-021 — Premio cantidad cero
+
+  Estado: NOT_EXECUTED. Fecha de diseño: 2026-11-28.
+
+  - Módulo: Prizes
+  - Método y endpoint: POST /raffles/:raffleId/prizes
+  - Objetivo funcional: Rechazar cantidad cero sin crear premio.
+  - Técnica: Valores límite: 0 inmediatamente inferior a 1
+  - Datos de entrada: {"auth": "user", "params": [{"name": "raffleId", "value": "{{bbPrizeRaffleId}}", "type": "path"}], "body": {"name": "BB-API-Premio-limite", "description": "Dato sintético QA", "quantity": 0}}
+  - Resultado esperado: HTTP 400; JSON; success=false; error.code no vacío.
+  - Precondiciones: QA aislado; bbPrizeRaffleId propio DRAFT editable, cupo disponible; mismos datos que BB-API-022 salvo quantity.
+  - Habilitación: bbRunCase=BB-API-021. Además QA_ISOLATED, bbQaBaseUrl coincidente y bbAllowWrites=AUTHORIZED_QA_ONLY.
+  - Requisito asociado: REQ-BB-PRIZES-02 (identificador de consultoría derivado/propuesto; no es un ID oficial del proyecto).
+  - Oráculo: Oráculo de diseño propuesto: quantity debe ser entero >=1. El importado solo aporta ejemplo quantity:0 y códigos 201/400, no define mínimo; ratificar antes de ejecutar BB-API-021/022.
+  - Evidencia por recoger: BB-API-021_<fecha-hora>_<PASS-FAIL>_01.png; método, URL sin secretos, status, JSON anonimizado, Assertions y Tests; reporte saneado si se autoriza.
+  - Archivo: BB-API/02-QA-aislado/BB-API-021.yml
+
+  Aserciones declarativas: res.status eq 400; res.body.success isFalsy; message isString. Tests exige success booleano exacto, tipo JSON, sobre de respuesta, error cuando corresponde y reglas funcionales del caso. No hay aceptación de 500 ni de defectos conocidos.
+
+  ```javascript
+  test("BB-API-021 | HTTP 400", function () {
+    expect(res.getStatus()).to.equal(400);
+  });
+  const body = res.getBody();
+  test("BB-API-021 | JSON y sobre de respuesta", function () {
+    expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+    expect(body).to.be.an("object");
+    expect(body.success).to.equal(false);
+    expect(body.message).to.be.a("string");
+  });
+  test("BB-API-021 | Error funcional estructurado", function () {
+    expect(body.error).to.be.an("object");
+    expect(body.error.code).to.be.a("string").and.not.empty;
+    expect(body).not.to.have.property("stack");
+    expect(body.error).not.to.have.property("stack");
+  });
+  ```

@@ -1,0 +1,118 @@
+{
+  "backend": {
+    "production_roots": [
+      "@prisma/adapter-pg",
+      "@prisma/client",
+      "bcrypt",
+      "cors",
+      "dotenv",
+      "express",
+      "express-rate-limit",
+      "helmet",
+      "jsonwebtoken",
+      "pg",
+      "prisma",
+      "resend",
+      "zod"
+    ],
+    "development_roots": [
+      "@jest/globals",
+      "@types/bcrypt",
+      "@types/cors",
+      "@types/express",
+      "@types/jsonwebtoken",
+      "@types/node",
+      "@types/supertest",
+      "jest",
+      "jest-junit",
+      "supertest",
+      "ts-jest",
+      "ts-node-dev",
+      "typescript"
+    ],
+    "root_manifest_matches_lock": true,
+    "lock_packages_flagged_dev": 426,
+    "dev_roots_also_reached_from_production": {
+      "@jest/globals": [],
+      "@types/bcrypt": [],
+      "@types/cors": [],
+      "@types/express": [],
+      "@types/jsonwebtoken": [],
+      "@types/node": [
+        [
+          "@prisma/adapter-pg@7.8.0",
+          "@types/pg@8.20.0",
+          "@types/node@25.9.4"
+        ]
+      ],
+      "@types/supertest": [],
+      "jest": [],
+      "jest-junit": [],
+      "supertest": [],
+      "ts-jest": [],
+      "ts-node-dev": [],
+      "typescript": [
+        [
+          "@prisma/client@7.8.0",
+          "typescript@6.0.3"
+        ]
+      ]
+    }
+  },
+  "frontend": {
+    "production_roots": [
+      "@testing-library/dom",
+      "@testing-library/jest-dom",
+      "@testing-library/react",
+      "@testing-library/user-event",
+      "animate.css",
+      "framer-motion",
+      "lucide-react",
+      "react",
+      "react-dom",
+      "react-router-dom",
+      "react-scripts",
+      "web-vitals"
+    ],
+    "development_roots": [
+      "autoprefixer",
+      "eslint",
+      "postcss",
+      "tailwindcss"
+    ],
+    "root_manifest_matches_lock": true,
+    "lock_packages_flagged_dev": 0,
+    "dev_roots_also_reached_from_production": {
+      "autoprefixer": [
+        [
+          "react-scripts@5.0.1",
+          "postcss-preset-env@7.8.3",
+          "autoprefixer@10.5.0"
+        ]
+      ],
+      "eslint": [
+        [
+          "react-scripts@5.0.1",
+          "eslint@8.57.1"
+        ]
+      ],
+      "postcss": [
+        [
+          "react-scripts@5.0.1",
+          "postcss@8.5.13"
+        ],
+        [
+          "react-scripts@5.0.1",
+          "resolve-url-loader@4.0.0",
+          "postcss@7.0.39"
+        ]
+      ],
+      "tailwindcss": [
+        [
+          "react-scripts@5.0.1",
+          "tailwindcss@3.4.19"
+        ]
+      ]
+    }
+  }
+}

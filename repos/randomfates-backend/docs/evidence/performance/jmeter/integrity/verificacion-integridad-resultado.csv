@@ -1,0 +1,4 @@
+corrida,ventana_inicio_utc,ventana_fin_utc,execute_ok_jtl,execute_fail_jtl,success_bd,otras_bd,success_sin_resultado,resultados_sin_hash,hashes_duplicados,huerfanos,sorteos_con_mas_de_1_success,max_success_por_usuario,coincide
+perf02-10h,2026-11-27T04:41:53.332Z,2026-11-27T04:42:26.517Z,30,0,30,0,0,0,0,,0,3,
+perf02-25h,2026-11-27T04:43:02.224Z,2026-11-27T04:43:42.408Z,75,0,75,0,0,0,0,,0,3,
+perf02-50h,2026-11-27T04:43:45.402Z,2026-11-27T04:44:47.016Z,150,0,150,0,0,0,0,,0,3,

@@ -1,0 +1,27 @@
+{
+  "side-model": {
+    "version": "4.1.0-beta.3",
+    "engines": null
+  },
+  "side-api": {
+    "version": "4.1.0-beta.3",
+    "engines": {
+      "node": "^22.23.4 || ^24.22.1 || >=26.12.1"
+    }
+  },
+  "side-runtime": {
+    "version": "4.1.0-beta.3",
+    "engines": {
+      "node": "^22.23.4 || ^24.22.1 || >=26.12.1"
+    }
+  },
+  "selenium-webdriver": "4.52.0",
+  "standalone_runner": {
+    "version": "4.0.13",
+    "engines": {
+      "node": ">=16"
+    },
+    "test_execution": "not used; GUI was authoritative; avoid duplicate battery",
+    "help_output": "JSON output flag available; no --output-format JUnit option in installed help"
+  }
+}

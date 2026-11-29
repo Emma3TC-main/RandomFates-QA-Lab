@@ -1,0 +1,10 @@
+{
+    "private": true,
+    "description": "Independent authorized Lighthouse and axe-core QA workspace",
+    "name": "randomfates-web-quality-qa",
+    "version": "1.0.0",
+    "devDependencies": {
+        "axe-core": "4.14.1",
+        "lighthouse": "13.6.0"
+    }
+}

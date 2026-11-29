@@ -1,0 +1,119 @@
+{
+  "page": "contact",
+  "url": "http://127.0.0.1:5173/contact",
+  "headings": [
+    {
+      "level": "H1",
+      "text": "RandomFates"
+    },
+    {
+      "level": "H1",
+      "text": "Ponte en contacto con RandomFates"
+    },
+    {
+      "level": "H3",
+      "text": "Soporte confiable"
+    },
+    {
+      "level": "H2",
+      "text": "Canales de contacto"
+    },
+    {
+      "level": "H3",
+      "text": "Correo electrónico"
+    },
+    {
+      "level": "H3",
+      "text": "Comunidad"
+    },
+    {
+      "level": "H3",
+      "text": "Tiempo de respuesta"
+    },
+    {
+      "level": "H2",
+      "text": "Envíanos un mensaje"
+    },
+    {
+      "level": "H2",
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "level": "H3",
+      "text": "¿RandomFates es gratuito?"
+    },
+    {
+      "level": "H3",
+      "text": "¿Puedo importar participantes?"
+    },
+    {
+      "level": "H3",
+      "text": "¿Los resultados son verificables?"
+    },
+    {
+      "level": "H3",
+      "text": "¿Puedo usarlo en transmisiones en vivo?"
+    },
+    {
+      "level": "H3",
+      "text": "¿Necesitas ayuda personalizada?"
+    },
+    {
+      "level": "H2",
+      "text": "Construyamos mejores experiencias digitales"
+    },
+    {
+      "level": "H2",
+      "text": "RandomFates"
+    },
+    {
+      "level": "H3",
+      "text": "Plataforma"
+    }
+  ],
+  "forms": [
+    {
+      "name": "",
+      "type": "text",
+      "placeholder": "Tu nombre",
+      "labels": [],
+      "required": false,
+      "ariaRequired": null,
+      "ariaInvalid": null,
+      "describedBy": null,
+      "id": ""
+    },
+    {
+      "name": "",
+      "type": "email",
+      "placeholder": "correo@ejemplo.com",
+      "labels": [],
+      "required": false,
+      "ariaRequired": null,
+      "ariaInvalid": null,
+      "describedBy": null,
+      "id": ""
+    },
+    {
+      "name": "",
+      "type": "textarea",
+      "placeholder": "Escribe tu mensaje...",
+      "labels": [],
+      "required": false,
+      "ariaRequired": null,
+      "ariaInvalid": null,
+      "describedBy": null,
+      "id": ""
+    }
+  ],
+  "images": [
+    {
+      "alt": "RandomFates logo",
+      "src": "/static/media/Logo.ba6e5ee5808f1ffaf219.png"
+    },
+    {
+      "alt": "RandomFates logo",
+      "src": "/static/media/Logo.ba6e5ee5808f1ffaf219.png"
+    }
+  ]
+}

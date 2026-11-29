@@ -1,0 +1,67 @@
+[
+  {
+    "history_id": "12",
+    "url": "http://127.0.0.1:13001/v1/health",
+    "status": 200,
+    "response_body": {
+      "success": true,
+      "message": "RandomFates API operativa",
+      "data": {
+        "service": "randomfates-backend",
+        "status": "ok",
+        "timestamp": "2026-11-29T21:08:14.756Z"
+      }
+    }
+  },
+  {
+    "history_id": "43",
+    "url": "http://127.0.0.1:13001/v1/health",
+    "status": 200,
+    "response_body": {
+      "success": true,
+      "message": "RandomFates API operativa",
+      "data": {
+        "service": "randomfates-backend",
+        "status": "ok",
+        "timestamp": "2026-11-29T21:08:17.670Z"
+      }
+    }
+  },
+  {
+    "history_id": "46",
+    "url": "http://127.0.0.1:13001/v1/health/db",
+    "status": 200,
+    "response_body": {
+      "success": true,
+      "message": "Conexión a base de datos verificada",
+      "data": {
+        "database": "ok",
+        "timestamp": "2026-11-29T21:08:17.691Z"
+      }
+    }
+  },
+  {
+    "history_id": "49",
+    "url": "http://127.0.0.1:13001/v1/auth/me",
+    "status": 401,
+    "response_body": {
+      "success": false,
+      "message": "Token JWT no enviado",
+      "error": {
+        "code": "UNAUTHORIZED"
+      }
+    }
+  },
+  {
+    "history_id": "51",
+    "url": "http://127.0.0.1:13001/v1/qa-zap-missing-route",
+    "status": 404,
+    "response_body": {
+      "success": false,
+      "message": "Ruta no encontrada: GET /v1/qa-zap-missing-route",
+      "error": {
+        "code": "ROUTE_NOT_FOUND"
+      }
+    }
+  }
+]

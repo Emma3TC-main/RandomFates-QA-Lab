@@ -1,0 +1,17 @@
+﻿plugin_id,alert_ref,alert,risk,confidence,instances,sites,example_url,example_history_id,example_evidence,reference,assessment
+10020,10020-1,Falta de cabecera Anti-Clickjacking,Medium,Medium,6,127.0.0.1:5173,http://127.0.0.1:5173/,5,,https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options,Passive observation; exploitability not demonstrated
+10021,10021,Falta encabezado X-Content-Type-Options,Low,Medium,9,127.0.0.1:5173,http://127.0.0.1:5173/,5,,"https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)
+https://owasp.org/www-community/Security_Headers",Passive observation; exploitability not demonstrated
+10027,10027,Divulgación de información - Comentarios sospechosos,Informational,"Low,Medium",27,127.0.0.1:5173,http://127.0.0.1:5173/,5,user,,Passive observation; exploitability not demonstrated
+10037,10037,El servidor divulga información mediante un campo(s) de encabezado de respuesta HTTP ''''X-Powered-By'''',Low,Medium,9,127.0.0.1:5173,http://127.0.0.1:5173/,5,X-Powered-By: Express,"https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework
+https://www.troyhunt.com/2012/02/shhh-dont-let-your-response-headers.html",Passive observation; exploitability not demonstrated
+10038,10038-1,Cabecera Content Security Policy (CSP) no configurada,Medium,High,6,127.0.0.1:5173,http://127.0.0.1:5173/,5,,"https://developer.mozilla.org/en-US/docs/Web/Security/CSP/Introducing_Content_Security_Policy
+https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html
+https://www.w3.org/TR/CSP/
+https://w3c.github.io/webappsec-csp/
+https://web.dev/articles/csp
+https://caniuse.com/#feat=contentsecuritypolicy
+https://content-security-policy.com/",Passive observation; exploitability not demonstrated
+10096,10096,Divulgación de Marcas de Tiempo - Unix,Low,Low,2,127.0.0.1:5173,http://127.0.0.1:5173/static/js/bundle.js,8,1836589329,https://cwe.mitre.org/data/definitions/200.html,Passive observation; exploitability not demonstrated
+10098,10098,Configuración Incorrecta Cross-Domain,Medium,Medium,9,127.0.0.1:5173,http://127.0.0.1:5173/,5,Access-Control-Allow-Origin: *,https://vulncat.fortify.com/en/detail?id=desc.config.dotnet.html5_overly_permissive_cors_policy,Passive observation; exploitability not demonstrated
+10109,10109,Aplicación Web Moderna,Informational,Medium,6,127.0.0.1:5173,http://127.0.0.1:5173/,5,"<script defer src=""/static/js/bundle.js""></script>",,Passive observation; exploitability not demonstrated

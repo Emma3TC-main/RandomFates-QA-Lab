@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "provenance": {
+    "basis": "Inventario controlado derivado de los JUnit sellados R2-03 y reconciliado con los specs fuente autorizados; no se deriva del JUnit bajo evaluación.",
+    "integration": "reports/backend/integration/runs/2026-11-27-i2-remediation-r2-03/junit-integration.xml",
+    "consolidated": "reports/backend/integration/runs/2026-11-27-i2-remediation-r2-03/junit.xml",
+    "sourceScope": "jest.integration.i2.config.cjs y jest.i2.r2.config.cjs"
+  },
+  "executions": {
+    "integration": {
+      "suiteCount": 7,
+      "caseCount": 38,
+      "suites": [
+        { "name": "I2-R2 functional branch remediation", "tests": 8, "caseNamesSha256": "45b51455131a0afc4b96700348054fac527b2839b597fe3d350701cbdeb4fae3" },
+        { "name": "I2 remediation: resource lifecycle, history and result access", "tests": 5, "caseNamesSha256": "b553c360595fd805382618e60402a4f5d94fdb4fe8c99c7b1a7ee0b52f4171af" },
+        { "name": "I2 integration: raffle ownership, persistence and result integrity", "tests": 5, "caseNamesSha256": "006cdfe76def0dd2cf7cfe4749b7b22c445031cb597eca78893ae0d861b9f93f" },
+        { "name": "I2 integration: billing mock, entitlements and administrative RBAC", "tests": 6, "caseNamesSha256": "b7be8c4e754d2342ca47e2024bb891f6b32ffc992faa2baeb463c7c74da70069" },
+        { "name": "I2 remediation: subscriptions, payments, plans and audit filters", "tests": 3, "caseNamesSha256": "3ef47fe654827e673d96b2a7ec72d227323d7ec935c3ecf3404a669a20851416" },
+        { "name": "I2 remediation: sessions, OTP lifecycle, profile and cleanup", "tests": 4, "caseNamesSha256": "e218062362b9787c749dff5a5a752ebabf443d9f56962dba11020c3556f98770" },
+        { "name": "I2 integration: health, errors and authentication", "tests": 7, "caseNamesSha256": "9c409f433b095716a8a5a0cd603ea54b223681d05bbfc6737aac96efb057ea73" }
+      ]
+    },
+    "consolidated": {
+      "suiteCount": 25,
+      "caseCount": 122,
+      "suites": [
+        { "name": "I2-R2 functional branch remediation", "tests": 8, "caseNamesSha256": "45b51455131a0afc4b96700348054fac527b2839b597fe3d350701cbdeb4fae3" },
+        { "name": "I2 remediation: resource lifecycle, history and result access", "tests": 5, "caseNamesSha256": "b553c360595fd805382618e60402a4f5d94fdb4fe8c99c7b1a7ee0b52f4171af" },
+        { "name": "I2 integration: raffle ownership, persistence and result integrity", "tests": 5, "caseNamesSha256": "006cdfe76def0dd2cf7cfe4749b7b22c445031cb597eca78893ae0d861b9f93f" },
+        { "name": "I2 integration: billing mock, entitlements and administrative RBAC", "tests": 6, "caseNamesSha256": "b7be8c4e754d2342ca47e2024bb891f6b32ffc992faa2baeb463c7c74da70069" },
+        { "name": "I2 remediation: subscriptions, payments, plans and audit filters", "tests": 3, "caseNamesSha256": "3ef47fe654827e673d96b2a7ec72d227323d7ec935c3ecf3404a669a20851416" },
+        { "name": "I2 remediation: sessions, OTP lifecycle, profile and cleanup", "tests": 4, "caseNamesSha256": "e218062362b9787c749dff5a5a752ebabf443d9f56962dba11020c3556f98770" },
+        { "name": "I2 integration: health, errors and authentication", "tests": 7, "caseNamesSha256": "9c409f433b095716a8a5a0cd603ea54b223681d05bbfc6737aac96efb057ea73" },
+        { "name": "validadores Participants", "tests": 4, "caseNamesSha256": "4c81f3da0fd414a9b528fba853e4a19cf25930a29fd158863a73a9cf91a13772" },
+        { "name": "Random Engine — I1-RNG", "tests": 21, "caseNamesSha256": "21379892a6f297cd3b7719f3e272b0c85e5e6b7a2f0784fa95ba61f6f49e95e3" },
+        { "name": "authenticate", "tests": 11, "caseNamesSha256": "8709922f9672939442cf342b830f484f823c6279c27a9216c9b2f0823873c428" },
+        { "name": "I2-R2 configuration normalization", "tests": 9, "caseNamesSha256": "f661f153a137c7b90d8050f3e9e9275bcd243abaaa0255dd4a15eaa9cad0f31f" },
+        { "name": "validadores Raffles", "tests": 4, "caseNamesSha256": "c9e5bda5db7641b780e04216d59f04b3842c78aa019e1cae222628a665e43a6c" },
+        { "name": "validadores Users", "tests": 3, "caseNamesSha256": "57b81134cab1181a626d81814901a0e40f922ce731b6a995ea9816d7df4b8709" },
+        { "name": "validadores Billing", "tests": 4, "caseNamesSha256": "964d21fd04186d1f881e2d15d85da7f86cb6eb16a0b39a84e0343628d6c5ef10" },
+        { "name": "validadores Auth", "tests": 3, "caseNamesSha256": "cfb7945b4649ab83b5f5df94d34960d83cf29ec19959a8d10adaebbc424b0e41" },
+        { "name": "validadores Prizes", "tests": 3, "caseNamesSha256": "64b9b356f75b510df6ba193b1bdf5d2eb85ba5031d02f9f3f4a4ced5b2f77de0" },
+        { "name": "validadores Executions", "tests": 2, "caseNamesSha256": "0cb884d5f426de697925d7aebd25299a42cf72171c85de8e0aa4960978b1969e" },
+        { "name": "requireRecentMfa", "tests": 7, "caseNamesSha256": "2a1e47b93783cbb5262ec9851095f6bdc7add2c62a30752ce90919c90c6e16a4" },
+        { "name": "validador común", "tests": 1, "caseNamesSha256": "68b773c26a97b11b49a87473166581c16470959ab61969f273aa8b42bd496ade" },
+        { "name": "utilidades OTP con configuración sintética", "tests": 4, "caseNamesSha256": "8d92d036483a1d9a78ad0c561248a15dc0638fa28ff13f023e74b3823568cbaf" },
+        { "name": "asyncHandler", "tests": 1, "caseNamesSha256": "49169c9e9cb3eb75280469724d04a1234bd9ef87714bd4412ff769cef0230fc4" },
+        { "name": "utilidades criptográficas", "tests": 2, "caseNamesSha256": "71d52b442e2267564b21bf6ef192c6f4a158aed690e2966222679263700a877d" },
+        { "name": "protecciones I1-A", "tests": 2, "caseNamesSha256": "b8dbe04f9b8b5b676c266b92ebedc483e09596665e3b6447d10ccf1ce7832aa8" },
+        { "name": "excepciones HTTP", "tests": 1, "caseNamesSha256": "78222e09f22a671259e13b65ebfc11614fd7a1291a16ba17e704f5ffb4fc7a81" },
+        { "name": "DTO de respuesta API", "tests": 2, "caseNamesSha256": "9d01999e4ba0e19c74b65aaec6ef5019078c801d963c227adbb956c754e3a6ae" }
+      ]
+    }
+  }
+}

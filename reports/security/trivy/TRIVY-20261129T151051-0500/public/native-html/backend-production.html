@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <style>
+      * {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      h1 {
+        text-align: center;
+      }
+      .group-header th {
+        font-size: 200%;
+      }
+      .sub-header th {
+        font-size: 150%;
+      }
+      table, th, td {
+        border: 1px solid black;
+        border-collapse: collapse;
+        white-space: nowrap;
+        padding: .3em;
+      }
+      table {
+        margin: 0 auto;
+      }
+      .severity {
+        text-align: center;
+        font-weight: bold;
+        color: #fafafa;
+      }
+      .severity-LOW .severity { background-color: #5fbb31; }
+      .severity-MEDIUM .severity { background-color: #e9c600; }
+      .severity-HIGH .severity { background-color: #ff8800; }
+      .severity-CRITICAL .severity { background-color: #e40000; }
+      .severity-UNKNOWN .severity { background-color: #747474; }
+      .severity-LOW { background-color: #5fbb3160; }
+      .severity-MEDIUM { background-color: #e9c60060; }
+      .severity-HIGH { background-color: #ff880060; }
+      .severity-CRITICAL { background-color: #e4000060; }
+      .severity-UNKNOWN { background-color: #74747460; }
+      table tr td:first-of-type {
+        font-weight: bold;
+      }
+      .links a,
+      .links[data-more-links=on] a {
+        display: block;
+      }
+      .links[data-more-links=off] a:nth-of-type(1n+5) {
+        display: none;
+      }
+      a.toggle-more-links { cursor: pointer; }
+    </style>
+    <title>package-lock.json - Trivy Report - 2026-11-29 15:16:10.413830464 -0500 -05 m=+0.078698379 </title>
+    <script>
+      window.onload = function() {
+        document.querySelectorAll('td.links').forEach(function(linkCell) {
+          var links = [].concat.apply([], linkCell.querySelectorAll('a'));
+          [].sort.apply(links, function(a, b) {
+            return a.href > b.href ? 1 : -1;
+          });
+          links.forEach(function(link, idx) {
+            if (links.length > 3 && 3 === idx) {
+              var toggleLink = document.createElement('a');
+              toggleLink.innerText = "Toggle more links";
+              toggleLink.href = "#toggleMore";
+              toggleLink.setAttribute("class", "toggle-more-links");
+              linkCell.appendChild(toggleLink);
+            }
+            linkCell.appendChild(link);
+          });
+        });
+        document.querySelectorAll('a.toggle-more-links').forEach(function(toggleLink) {
+          toggleLink.onclick = function() {
+            var expanded = toggleLink.parentElement.getAttribute("data-more-links");
+            toggleLink.parentElement.setAttribute("data-more-links", "on" === expanded ? "off" : "on");
+            return false;
+          };
+        });
+      };
+    </script>
+  </head>
+  <body>
+    <h1>package-lock.json - Trivy Report - 2026-11-29 15:16:10.413864083 -0500 -05 m=+0.078731987</h1>
+    <table>
+      <tr class="group-header"><th colspan="6">npm</th></tr>
+      <tr class="sub-header">
+        <th>Package</th>
+        <th>Vulnerability ID</th>
+        <th>Severity</th>
+        <th>Installed Version</th>
+        <th>Fixed Version</th>
+        <th>Links</th>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">@hono/node-server</td>
+        <td>CVE-2026-118663</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">1.19.11</td>
+        <td>2.1.3</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-118663">https://access.redhat.com/security/cve/CVE-2026-118663</a>
+          <a href="https://github.com/honojs/node-server">https://github.com/honojs/node-server</a>
+          <a href="https://github.com/honojs/node-server/commit/982179278529d5673812116b042829f27794966f">https://github.com/honojs/node-server/commit/982179278529d5673812116b042829f27794966f</a>
+          <a href="https://github.com/honojs/node-server/releases/tag/v2.1.3">https://github.com/honojs/node-server/releases/tag/v2.1.3</a>
+          <a href="https://github.com/honojs/node-server/security/advisories/GHSA-rmxm-3fg6-px4f">https://github.com/honojs/node-server/security/advisories/GHSA-rmxm-3fg6-px4f</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118663">https://nvd.nist.gov/vuln/detail/CVE-2026-118663</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-118663">https://www.cve.org/CVERecord?id=CVE-2026-118663</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">@hono/node-server</td>
+        <td>CVE-2026-126210</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">1.19.11</td>
+        <td>2.1.6, 1.19.18</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/node-server">https://github.com/honojs/node-server</a>
+          <a href="https://github.com/honojs/node-server/commit/3868998a805ae79216535ad3986c1e7228dee313">https://github.com/honojs/node-server/commit/3868998a805ae79216535ad3986c1e7228dee313</a>
+          <a href="https://github.com/honojs/node-server/commit/fb97395ec36af66567c76976e741110b02804d1c">https://github.com/honojs/node-server/commit/fb97395ec36af66567c76976e741110b02804d1c</a>
+          <a href="https://github.com/honojs/node-server/releases/tag/v1.19.18">https://github.com/honojs/node-server/releases/tag/v1.19.18</a>
+          <a href="https://github.com/honojs/node-server/releases/tag/v2.1.6">https://github.com/honojs/node-server/releases/tag/v2.1.6</a>
+          <a href="https://github.com/honojs/node-server/security/advisories/GHSA-jpvv-r467-5p4w">https://github.com/honojs/node-server/security/advisories/GHSA-jpvv-r467-5p4w</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">@hono/node-server</td>
+        <td>CVE-2026-39406</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">1.19.11</td>
+        <td>1.19.13</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/node-server">https://github.com/honojs/node-server</a>
+          <a href="https://github.com/honojs/node-server/commit/025c30f55d589ddbe6048b151d77e904f67a8cc2">https://github.com/honojs/node-server/commit/025c30f55d589ddbe6048b151d77e904f67a8cc2</a>
+          <a href="https://github.com/honojs/node-server/releases/tag/v1.19.13">https://github.com/honojs/node-server/releases/tag/v1.19.13</a>
+          <a href="https://github.com/honojs/node-server/security/advisories/GHSA-92pp-h63x-v22m">https://github.com/honojs/node-server/security/advisories/GHSA-92pp-h63x-v22m</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-39406">https://nvd.nist.gov/vuln/detail/CVE-2026-39406</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">@hono/node-server</td>
+        <td>GHSA-frvp-7c67-39w9</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">1.19.11</td>
+        <td>2.0.5, 1.19.15</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/node-server">https://github.com/honojs/node-server</a>
+          <a href="https://github.com/honojs/node-server/commit/cd076e117cfe4cb8d31f9eb11d2e8f38a6cb8faf">https://github.com/honojs/node-server/commit/cd076e117cfe4cb8d31f9eb11d2e8f38a6cb8faf</a>
+          <a href="https://github.com/honojs/node-server/releases/tag/v2.0.5">https://github.com/honojs/node-server/releases/tag/v2.0.5</a>
+          <a href="https://github.com/honojs/node-server/security/advisories/GHSA-frvp-7c67-39w9">https://github.com/honojs/node-server/security/advisories/GHSA-frvp-7c67-39w9</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">body-parser</td>
+        <td>CVE-2026-111181</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">2.2.2</td>
+        <td>2.4.0, 1.20.9</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-111181">https://access.redhat.com/security/cve/CVE-2026-111181</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://github.com/expressjs/body-parser">https://github.com/expressjs/body-parser</a>
+          <a href="https://github.com/expressjs/body-parser/commit/1260c3845f54502a05a87594f09a334786bb34d7">https://github.com/expressjs/body-parser/commit/1260c3845f54502a05a87594f09a334786bb34d7</a>
+          <a href="https://github.com/expressjs/body-parser/commit/f7075eae3a84c3473ab4bf0a777da28db208e916">https://github.com/expressjs/body-parser/commit/f7075eae3a84c3473ab4bf0a777da28db208e916</a>
+          <a href="https://github.com/expressjs/body-parser/releases/tag/1.20.9">https://github.com/expressjs/body-parser/releases/tag/1.20.9</a>
+          <a href="https://github.com/expressjs/body-parser/releases/tag/v2.4.0">https://github.com/expressjs/body-parser/releases/tag/v2.4.0</a>
+          <a href="https://github.com/expressjs/body-parser/security/advisories/GHSA-27r3-jxmh-p828">https://github.com/expressjs/body-parser/security/advisories/GHSA-27r3-jxmh-p828</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-111181">https://nvd.nist.gov/vuln/detail/CVE-2026-111181</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-111181">https://www.cve.org/CVERecord?id=CVE-2026-111181</a>
+        </td>
+      </tr>
+      <tr class="severity-LOW">
+        <td class="pkg-name">body-parser</td>
+        <td>CVE-2026-12590</td>
+        <td class="severity">LOW</td>
+        <td class="pkg-version">2.2.2</td>
+        <td>1.20.6, 2.3.0</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-12590">https://access.redhat.com/security/cve/CVE-2026-12590</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://github.com/expressjs/body-parser">https://github.com/expressjs/body-parser</a>
+          <a href="https://github.com/expressjs/body-parser/commit/2322e111cc321413ec2b7b76d01be533d3de9d7d">https://github.com/expressjs/body-parser/commit/2322e111cc321413ec2b7b76d01be533d3de9d7d</a>
+          <a href="https://github.com/expressjs/body-parser/commit/3492672eee593d5c158f239b6e9115498a5dbeac">https://github.com/expressjs/body-parser/commit/3492672eee593d5c158f239b6e9115498a5dbeac</a>
+          <a href="https://github.com/expressjs/body-parser/pull/698">https://github.com/expressjs/body-parser/pull/698</a>
+          <a href="https://github.com/expressjs/body-parser/pull/741">https://github.com/expressjs/body-parser/pull/741</a>
+          <a href="https://github.com/expressjs/body-parser/releases/tag/1.20.6">https://github.com/expressjs/body-parser/releases/tag/1.20.6</a>
+          <a href="https://github.com/expressjs/body-parser/releases/tag/v2.3.0">https://github.com/expressjs/body-parser/releases/tag/v2.3.0</a>
+          <a href="https://github.com/expressjs/body-parser/security/advisories/GHSA-v422-hmwv-36x6">https://github.com/expressjs/body-parser/security/advisories/GHSA-v422-hmwv-36x6</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12590">https://nvd.nist.gov/vuln/detail/CVE-2026-12590</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-12590">https://www.cve.org/CVERecord?id=CVE-2026-12590</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">deepmerge-ts</td>
+        <td>CVE-2026-40345</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">7.1.5</td>
+        <td>8.0.0</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/RebeccaStevens/deepmerge-ts">https://github.com/RebeccaStevens/deepmerge-ts</a>
+          <a href="https://github.com/RebeccaStevens/deepmerge-ts/commit/398492757b3f22a0d7d89b09ce1ae9cd32806c9a">https://github.com/RebeccaStevens/deepmerge-ts/commit/398492757b3f22a0d7d89b09ce1ae9cd32806c9a</a>
+          <a href="https://github.com/RebeccaStevens/deepmerge-ts/pull/707">https://github.com/RebeccaStevens/deepmerge-ts/pull/707</a>
+          <a href="https://github.com/RebeccaStevens/deepmerge-ts/releases/tag/v8.0.0">https://github.com/RebeccaStevens/deepmerge-ts/releases/tag/v8.0.0</a>
+          <a href="https://github.com/RebeccaStevens/deepmerge-ts/security/advisories/GHSA-ggr8-5vv4-36mx">https://github.com/RebeccaStevens/deepmerge-ts/security/advisories/GHSA-ggr8-5vv4-36mx</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">effect</td>
+        <td>CVE-2026-121707</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">3.20.0</td>
+        <td>3.22.1</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/Effect-TS/effect">https://github.com/Effect-TS/effect</a>
+          <a href="https://github.com/Effect-TS/effect/commit/3cc3c6e1a64cbdc360e9d28e44f3ec3ce0ece6e3">https://github.com/Effect-TS/effect/commit/3cc3c6e1a64cbdc360e9d28e44f3ec3ce0ece6e3</a>
+          <a href="https://github.com/Effect-TS/effect/pull/6761">https://github.com/Effect-TS/effect/pull/6761</a>
+          <a href="https://github.com/Effect-TS/effect/releases/tag/effect@3.22.1">https://github.com/Effect-TS/effect/releases/tag/effect@3.22.1</a>
+          <a href="https://github.com/Effect-TS/effect/security/advisories/GHSA-7589-6fvf-x4pw">https://github.com/Effect-TS/effect/security/advisories/GHSA-7589-6fvf-x4pw</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121707">https://nvd.nist.gov/vuln/detail/CVE-2026-121707</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-13676</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>4.0.1, 3.1.3, 2.4.2</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/errata/RHSA-2026:37186">https://access.redhat.com/errata/RHSA-2026:37186</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:37585">https://access.redhat.com/errata/RHSA-2026:37585</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:37628">https://access.redhat.com/errata/RHSA-2026:37628</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:40118">https://access.redhat.com/errata/RHSA-2026:40118</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:40262">https://access.redhat.com/errata/RHSA-2026:40262</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:40765">https://access.redhat.com/errata/RHSA-2026:40765</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:40945">https://access.redhat.com/errata/RHSA-2026:40945</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:41066">https://access.redhat.com/errata/RHSA-2026:41066</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:41928">https://access.redhat.com/errata/RHSA-2026:41928</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:41929">https://access.redhat.com/errata/RHSA-2026:41929</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:42815">https://access.redhat.com/errata/RHSA-2026:42815</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:43038">https://access.redhat.com/errata/RHSA-2026:43038</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:44239">https://access.redhat.com/errata/RHSA-2026:44239</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:44268">https://access.redhat.com/errata/RHSA-2026:44268</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:47728">https://access.redhat.com/errata/RHSA-2026:47728</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:48124">https://access.redhat.com/errata/RHSA-2026:48124</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:48126">https://access.redhat.com/errata/RHSA-2026:48126</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:49642">https://access.redhat.com/errata/RHSA-2026:49642</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:50340">https://access.redhat.com/errata/RHSA-2026:50340</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:50479">https://access.redhat.com/errata/RHSA-2026:50479</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:50758">https://access.redhat.com/errata/RHSA-2026:50758</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:51196">https://access.redhat.com/errata/RHSA-2026:51196</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:51197">https://access.redhat.com/errata/RHSA-2026:51197</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:51342">https://access.redhat.com/errata/RHSA-2026:51342</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:51348">https://access.redhat.com/errata/RHSA-2026:51348</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:51349">https://access.redhat.com/errata/RHSA-2026:51349</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:54760">https://access.redhat.com/errata/RHSA-2026:54760</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:56366">https://access.redhat.com/errata/RHSA-2026:56366</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:56431">https://access.redhat.com/errata/RHSA-2026:56431</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:57013">https://access.redhat.com/errata/RHSA-2026:57013</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:57191">https://access.redhat.com/errata/RHSA-2026:57191</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:57194">https://access.redhat.com/errata/RHSA-2026:57194</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:57590">https://access.redhat.com/errata/RHSA-2026:57590</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:59593">https://access.redhat.com/errata/RHSA-2026:59593</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:60386">https://access.redhat.com/errata/RHSA-2026:60386</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:60520">https://access.redhat.com/errata/RHSA-2026:60520</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:61314">https://access.redhat.com/errata/RHSA-2026:61314</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:63371">https://access.redhat.com/errata/RHSA-2026:63371</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:66488">https://access.redhat.com/errata/RHSA-2026:66488</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:66545">https://access.redhat.com/errata/RHSA-2026:66545</a>
+          <a href="https://access.redhat.com/security/cve/CVE-2026-13676">https://access.redhat.com/security/cve/CVE-2026-13676</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-13676">https://advisory.echohq.com/cve/CVE-2026-13676</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2494197">https://bugzilla.redhat.com/show_bug.cgi?id=2494197</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://github.com/advisories/GHSA-4c8g-83qw-93j6">https://github.com/advisories/GHSA-4c8g-83qw-93j6</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/01db48010f594b98f7b323be18b393791c66ed1d">https://github.com/fastify/fast-uri/commit/01db48010f594b98f7b323be18b393791c66ed1d</a>
+          <a href="https://github.com/fastify/fast-uri/commit/21ea1f9d70495c931f55dff893a8fa38f4f2e6bd">https://github.com/fastify/fast-uri/commit/21ea1f9d70495c931f55dff893a8fa38f4f2e6bd</a>
+          <a href="https://github.com/fastify/fast-uri/commit/2a6d357a18a68e6d812824379fd3388a1ae50d05">https://github.com/fastify/fast-uri/commit/2a6d357a18a68e6d812824379fd3388a1ae50d05</a>
+          <a href="https://github.com/fastify/fast-uri/pull/188">https://github.com/fastify/fast-uri/pull/188</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v2.4.2">https://github.com/fastify/fast-uri/releases/tag/v2.4.2</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v3.1.3">https://github.com/fastify/fast-uri/releases/tag/v3.1.3</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.0.1">https://github.com/fastify/fast-uri/releases/tag/v4.0.1</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-4c8g-83qw-93j6">https://github.com/fastify/fast-uri/security/advisories/GHSA-4c8g-83qw-93j6</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13676">https://nvd.nist.gov/vuln/detail/CVE-2026-13676</a>
+          <a href="https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-13676.json">https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-13676.json</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-13676">https://www.cve.org/CVERecord?id=CVE-2026-13676</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-16221</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>2.4.3, 3.1.4, 4.1.1</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-16221">https://access.redhat.com/security/cve/CVE-2026-16221</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-16221">https://advisory.echohq.com/cve/CVE-2026-16221</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/0542a216860fd70c062a4730e620576f62ded057">https://github.com/fastify/fast-uri/commit/0542a216860fd70c062a4730e620576f62ded057</a>
+          <a href="https://github.com/fastify/fast-uri/commit/2d50fbabc80e4d0884fe0f6a98fe118ce6faa353">https://github.com/fastify/fast-uri/commit/2d50fbabc80e4d0884fe0f6a98fe118ce6faa353</a>
+          <a href="https://github.com/fastify/fast-uri/commit/9438266d6a7ded688c8bc7c4ba506da17f44a17b">https://github.com/fastify/fast-uri/commit/9438266d6a7ded688c8bc7c4ba506da17f44a17b</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v2.4.3">https://github.com/fastify/fast-uri/releases/tag/v2.4.3</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v3.1.4">https://github.com/fastify/fast-uri/releases/tag/v3.1.4</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.1.1">https://github.com/fastify/fast-uri/releases/tag/v4.1.1</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-v2hh-gcrm-f6hx">https://github.com/fastify/fast-uri/security/advisories/GHSA-v2hh-gcrm-f6hx</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-16221">https://nvd.nist.gov/vuln/detail/CVE-2026-16221</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-16221">https://www.cve.org/CVERecord?id=CVE-2026-16221</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-18446</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>2.4.4, 3.1.5, 4.1.2</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-18446">https://access.redhat.com/security/cve/CVE-2026-18446</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-18446">https://advisory.echohq.com/cve/CVE-2026-18446</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/f3c6c905f47831007490f466c5945012e905cc52">https://github.com/fastify/fast-uri/commit/f3c6c905f47831007490f466c5945012e905cc52</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.1.2">https://github.com/fastify/fast-uri/releases/tag/v4.1.2</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-7p8r-x3mc-p8w7">https://github.com/fastify/fast-uri/security/advisories/GHSA-7p8r-x3mc-p8w7</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-18446">https://nvd.nist.gov/vuln/detail/CVE-2026-18446</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-18446">https://www.cve.org/CVERecord?id=CVE-2026-18446</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-75899</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>2.4.5, 3.1.6, 4.1.3</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/errata/RHSA-2026:71543">https://access.redhat.com/errata/RHSA-2026:71543</a>
+          <a href="https://access.redhat.com/security/cve/CVE-2026-75899">https://access.redhat.com/security/cve/CVE-2026-75899</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-75899">https://advisory.echohq.com/cve/CVE-2026-75899</a>
+          <a href="https://bugzilla.redhat.com/2521778">https://bugzilla.redhat.com/2521778</a>
+          <a href="https://bugzilla.redhat.com/2521779">https://bugzilla.redhat.com/2521779</a>
+          <a href="https://bugzilla.redhat.com/2521798">https://bugzilla.redhat.com/2521798</a>
+          <a href="https://bugzilla.redhat.com/2527747">https://bugzilla.redhat.com/2527747</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521778">https://bugzilla.redhat.com/show_bug.cgi?id=2521778</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521779">https://bugzilla.redhat.com/show_bug.cgi?id=2521779</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521798">https://bugzilla.redhat.com/show_bug.cgi?id=2521798</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2527747">https://bugzilla.redhat.com/show_bug.cgi?id=2527747</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75899">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75899</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75975">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75975</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76172">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76172</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84292">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84292</a>
+          <a href="https://errata.almalinux.org/10/ALSA-2026-71543.html">https://errata.almalinux.org/10/ALSA-2026-71543.html</a>
+          <a href="https://errata.rockylinux.org/RLSA-2026:71543">https://errata.rockylinux.org/RLSA-2026:71543</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/2642290672e7211c990aaed3749c2ce667d0af4f">https://github.com/fastify/fast-uri/commit/2642290672e7211c990aaed3749c2ce667d0af4f</a>
+          <a href="https://github.com/fastify/fast-uri/commit/8c15dbe94ec50bb8e595791ebb42c35cef0fd304">https://github.com/fastify/fast-uri/commit/8c15dbe94ec50bb8e595791ebb42c35cef0fd304</a>
+          <a href="https://github.com/fastify/fast-uri/commit/ae92a4c5d8c4b6c9e447f048d5fcbde7eebd5514">https://github.com/fastify/fast-uri/commit/ae92a4c5d8c4b6c9e447f048d5fcbde7eebd5514</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v2.4.5">https://github.com/fastify/fast-uri/releases/tag/v2.4.5</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v3.1.6">https://github.com/fastify/fast-uri/releases/tag/v3.1.6</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.1.3">https://github.com/fastify/fast-uri/releases/tag/v4.1.3</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-fph4-wmhf-6fwf">https://github.com/fastify/fast-uri/security/advisories/GHSA-fph4-wmhf-6fwf</a>
+          <a href="https://linux.oracle.com/cve/CVE-2026-75899.html">https://linux.oracle.com/cve/CVE-2026-75899.html</a>
+          <a href="https://linux.oracle.com/errata/ELSA-2026-71543.html">https://linux.oracle.com/errata/ELSA-2026-71543.html</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-75899">https://nvd.nist.gov/vuln/detail/CVE-2026-75899</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-75899">https://www.cve.org/CVERecord?id=CVE-2026-75899</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-75975</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>2.4.5, 3.1.6, 4.1.3</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/errata/RHSA-2026:71543">https://access.redhat.com/errata/RHSA-2026:71543</a>
+          <a href="https://access.redhat.com/security/cve/CVE-2026-75975">https://access.redhat.com/security/cve/CVE-2026-75975</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-75975">https://advisory.echohq.com/cve/CVE-2026-75975</a>
+          <a href="https://bugzilla.redhat.com/2521778">https://bugzilla.redhat.com/2521778</a>
+          <a href="https://bugzilla.redhat.com/2521779">https://bugzilla.redhat.com/2521779</a>
+          <a href="https://bugzilla.redhat.com/2521798">https://bugzilla.redhat.com/2521798</a>
+          <a href="https://bugzilla.redhat.com/2527747">https://bugzilla.redhat.com/2527747</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521778">https://bugzilla.redhat.com/show_bug.cgi?id=2521778</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521779">https://bugzilla.redhat.com/show_bug.cgi?id=2521779</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521798">https://bugzilla.redhat.com/show_bug.cgi?id=2521798</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2527747">https://bugzilla.redhat.com/show_bug.cgi?id=2527747</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75899">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75899</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75975">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75975</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76172">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76172</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84292">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84292</a>
+          <a href="https://errata.almalinux.org/10/ALSA-2026-71543.html">https://errata.almalinux.org/10/ALSA-2026-71543.html</a>
+          <a href="https://errata.rockylinux.org/RLSA-2026:71543">https://errata.rockylinux.org/RLSA-2026:71543</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/3728465caacef4b16bc84b7d14760f1c8fe41595">https://github.com/fastify/fast-uri/commit/3728465caacef4b16bc84b7d14760f1c8fe41595</a>
+          <a href="https://github.com/fastify/fast-uri/commit/607bfbe953f28a14c2e06ae64aff38c81ca2937f">https://github.com/fastify/fast-uri/commit/607bfbe953f28a14c2e06ae64aff38c81ca2937f</a>
+          <a href="https://github.com/fastify/fast-uri/commit/9161eded1ff55fad9d9714c6ad6c0f0283547799">https://github.com/fastify/fast-uri/commit/9161eded1ff55fad9d9714c6ad6c0f0283547799</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v2.4.5">https://github.com/fastify/fast-uri/releases/tag/v2.4.5</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v3.1.6">https://github.com/fastify/fast-uri/releases/tag/v3.1.6</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.1.3">https://github.com/fastify/fast-uri/releases/tag/v4.1.3</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-f65p-4m7j-42xc">https://github.com/fastify/fast-uri/security/advisories/GHSA-f65p-4m7j-42xc</a>
+          <a href="https://linux.oracle.com/cve/CVE-2026-75975.html">https://linux.oracle.com/cve/CVE-2026-75975.html</a>
+          <a href="https://linux.oracle.com/errata/ELSA-2026-71543.html">https://linux.oracle.com/errata/ELSA-2026-71543.html</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-75975">https://nvd.nist.gov/vuln/detail/CVE-2026-75975</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-75975">https://www.cve.org/CVERecord?id=CVE-2026-75975</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-76172</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>2.4.5, 3.1.6, 4.1.3</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/errata/RHSA-2026:71543">https://access.redhat.com/errata/RHSA-2026:71543</a>
+          <a href="https://access.redhat.com/security/cve/CVE-2026-76172">https://access.redhat.com/security/cve/CVE-2026-76172</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-76172">https://advisory.echohq.com/cve/CVE-2026-76172</a>
+          <a href="https://bugzilla.redhat.com/2521778">https://bugzilla.redhat.com/2521778</a>
+          <a href="https://bugzilla.redhat.com/2521779">https://bugzilla.redhat.com/2521779</a>
+          <a href="https://bugzilla.redhat.com/2521798">https://bugzilla.redhat.com/2521798</a>
+          <a href="https://bugzilla.redhat.com/2527747">https://bugzilla.redhat.com/2527747</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521778">https://bugzilla.redhat.com/show_bug.cgi?id=2521778</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521779">https://bugzilla.redhat.com/show_bug.cgi?id=2521779</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521798">https://bugzilla.redhat.com/show_bug.cgi?id=2521798</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2527747">https://bugzilla.redhat.com/show_bug.cgi?id=2527747</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75899">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75899</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75975">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75975</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76172">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76172</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84292">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84292</a>
+          <a href="https://errata.almalinux.org/10/ALSA-2026-71543.html">https://errata.almalinux.org/10/ALSA-2026-71543.html</a>
+          <a href="https://errata.rockylinux.org/RLSA-2026:71543">https://errata.rockylinux.org/RLSA-2026:71543</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/37f3417c82994279656854f83ce938acd81c3862">https://github.com/fastify/fast-uri/commit/37f3417c82994279656854f83ce938acd81c3862</a>
+          <a href="https://github.com/fastify/fast-uri/commit/a941e626411f576f8d90883231e57b6c9d0ff98b">https://github.com/fastify/fast-uri/commit/a941e626411f576f8d90883231e57b6c9d0ff98b</a>
+          <a href="https://github.com/fastify/fast-uri/commit/c6a74bfd9d8c6b0df5362b3c7ae88d8021cb1e39">https://github.com/fastify/fast-uri/commit/c6a74bfd9d8c6b0df5362b3c7ae88d8021cb1e39</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v2.4.5">https://github.com/fastify/fast-uri/releases/tag/v2.4.5</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v3.1.6">https://github.com/fastify/fast-uri/releases/tag/v3.1.6</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.1.3">https://github.com/fastify/fast-uri/releases/tag/v4.1.3</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-jqff-g426-hqxp">https://github.com/fastify/fast-uri/security/advisories/GHSA-jqff-g426-hqxp</a>
+          <a href="https://linux.oracle.com/cve/CVE-2026-76172.html">https://linux.oracle.com/cve/CVE-2026-76172.html</a>
+          <a href="https://linux.oracle.com/errata/ELSA-2026-71543.html">https://linux.oracle.com/errata/ELSA-2026-71543.html</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-76172">https://nvd.nist.gov/vuln/detail/CVE-2026-76172</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-76172">https://www.cve.org/CVERecord?id=CVE-2026-76172</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-84292</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>2.4.6, 3.1.7, 4.1.4</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/errata/RHSA-2026:71543">https://access.redhat.com/errata/RHSA-2026:71543</a>
+          <a href="https://access.redhat.com/security/cve/CVE-2026-84292">https://access.redhat.com/security/cve/CVE-2026-84292</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-84292">https://advisory.echohq.com/cve/CVE-2026-84292</a>
+          <a href="https://bugzilla.redhat.com/2521778">https://bugzilla.redhat.com/2521778</a>
+          <a href="https://bugzilla.redhat.com/2521779">https://bugzilla.redhat.com/2521779</a>
+          <a href="https://bugzilla.redhat.com/2521798">https://bugzilla.redhat.com/2521798</a>
+          <a href="https://bugzilla.redhat.com/2527747">https://bugzilla.redhat.com/2527747</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521778">https://bugzilla.redhat.com/show_bug.cgi?id=2521778</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521779">https://bugzilla.redhat.com/show_bug.cgi?id=2521779</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2521798">https://bugzilla.redhat.com/show_bug.cgi?id=2521798</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2527747">https://bugzilla.redhat.com/show_bug.cgi?id=2527747</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75899">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75899</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75975">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-75975</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76172">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-76172</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84292">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84292</a>
+          <a href="https://errata.almalinux.org/10/ALSA-2026-71543.html">https://errata.almalinux.org/10/ALSA-2026-71543.html</a>
+          <a href="https://errata.rockylinux.org/RLSA-2026:71543">https://errata.rockylinux.org/RLSA-2026:71543</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/820e8478dd7da3d09f187bfaf35d50b71f67b8b4">https://github.com/fastify/fast-uri/commit/820e8478dd7da3d09f187bfaf35d50b71f67b8b4</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v2.4.6">https://github.com/fastify/fast-uri/releases/tag/v2.4.6</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v3.1.7">https://github.com/fastify/fast-uri/releases/tag/v3.1.7</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.1.4">https://github.com/fastify/fast-uri/releases/tag/v4.1.4</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-qw65-cvwx-89v3">https://github.com/fastify/fast-uri/security/advisories/GHSA-qw65-cvwx-89v3</a>
+          <a href="https://linux.oracle.com/cve/CVE-2026-84292.html">https://linux.oracle.com/cve/CVE-2026-84292.html</a>
+          <a href="https://linux.oracle.com/errata/ELSA-2026-71543.html">https://linux.oracle.com/errata/ELSA-2026-71543.html</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-84292">https://nvd.nist.gov/vuln/detail/CVE-2026-84292</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-84292">https://www.cve.org/CVERecord?id=CVE-2026-84292</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-110306</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>2.4.8, 3.1.9, 4.2.3</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-110306">https://access.redhat.com/security/cve/CVE-2026-110306</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-110306">https://advisory.echohq.com/cve/CVE-2026-110306</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/39933a1f1422986f14e2d844f552238feb40f5d4">https://github.com/fastify/fast-uri/commit/39933a1f1422986f14e2d844f552238feb40f5d4</a>
+          <a href="https://github.com/fastify/fast-uri/commit/597f254c86d151568511eeb9a1df761fd12520b3">https://github.com/fastify/fast-uri/commit/597f254c86d151568511eeb9a1df761fd12520b3</a>
+          <a href="https://github.com/fastify/fast-uri/commit/e60e716f41d1d73717e2d803d20b68d2c6d20a0f">https://github.com/fastify/fast-uri/commit/e60e716f41d1d73717e2d803d20b68d2c6d20a0f</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v2.4.8">https://github.com/fastify/fast-uri/releases/tag/v2.4.8</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v3.1.9">https://github.com/fastify/fast-uri/releases/tag/v3.1.9</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.2.3">https://github.com/fastify/fast-uri/releases/tag/v4.2.3</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-w74x-v6f9-j3xg">https://github.com/fastify/fast-uri/security/advisories/GHSA-w74x-v6f9-j3xg</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110306">https://nvd.nist.gov/vuln/detail/CVE-2026-110306</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-110306">https://www.cve.org/CVERecord?id=CVE-2026-110306</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-86472</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>2.4.7, 3.1.8, 4.1.5</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-86472">https://access.redhat.com/security/cve/CVE-2026-86472</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/5dabb86732aa2a7655e258719970e61e12b6b4d1">https://github.com/fastify/fast-uri/commit/5dabb86732aa2a7655e258719970e61e12b6b4d1</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v2.4.7">https://github.com/fastify/fast-uri/releases/tag/v2.4.7</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v3.1.8">https://github.com/fastify/fast-uri/releases/tag/v3.1.8</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.1.5">https://github.com/fastify/fast-uri/releases/tag/v4.1.5</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-hrr3-gc8f-f4qj">https://github.com/fastify/fast-uri/security/advisories/GHSA-hrr3-gc8f-f4qj</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86472">https://nvd.nist.gov/vuln/detail/CVE-2026-86472</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-86472">https://www.cve.org/CVERecord?id=CVE-2026-86472</a>
+        </td>
+      </tr>
+      <tr class="severity-LOW">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-110095</td>
+        <td class="severity">LOW</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>2.4.8, 3.1.9, 4.2.3</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-110095">https://access.redhat.com/security/cve/CVE-2026-110095</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-110095">https://advisory.echohq.com/cve/CVE-2026-110095</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/048bbd0a252971be86d6579f0dfc87f8de5b9c47">https://github.com/fastify/fast-uri/commit/048bbd0a252971be86d6579f0dfc87f8de5b9c47</a>
+          <a href="https://github.com/fastify/fast-uri/commit/52774a5c35df36b0bbe439cd4c12c3dc0e50e3b9">https://github.com/fastify/fast-uri/commit/52774a5c35df36b0bbe439cd4c12c3dc0e50e3b9</a>
+          <a href="https://github.com/fastify/fast-uri/commit/7c19f8b97ec51f1f20b4e3d9d5820cb8d5176058">https://github.com/fastify/fast-uri/commit/7c19f8b97ec51f1f20b4e3d9d5820cb8d5176058</a>
+          <a href="https://github.com/fastify/fast-uri/commit/9eb8759a9825c046f57f7f695f1944bc39b88abd">https://github.com/fastify/fast-uri/commit/9eb8759a9825c046f57f7f695f1944bc39b88abd</a>
+          <a href="https://github.com/fastify/fast-uri/commit/acc5c5d60c4209571789496e1732468911c7e12a">https://github.com/fastify/fast-uri/commit/acc5c5d60c4209571789496e1732468911c7e12a</a>
+          <a href="https://github.com/fastify/fast-uri/commit/b110a3571c37dfcf9d1c72ce2e2e178c78d1a424">https://github.com/fastify/fast-uri/commit/b110a3571c37dfcf9d1c72ce2e2e178c78d1a424</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v2.4.8">https://github.com/fastify/fast-uri/releases/tag/v2.4.8</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v3.1.9">https://github.com/fastify/fast-uri/releases/tag/v3.1.9</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.2.3">https://github.com/fastify/fast-uri/releases/tag/v4.2.3</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-xhq7-xmqj-769h">https://github.com/fastify/fast-uri/security/advisories/GHSA-xhq7-xmqj-769h</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110095">https://nvd.nist.gov/vuln/detail/CVE-2026-110095</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-110095">https://www.cve.org/CVERecord?id=CVE-2026-110095</a>
+        </td>
+      </tr>
+      <tr class="severity-LOW">
+        <td class="pkg-name">fast-uri</td>
+        <td>CVE-2026-110725</td>
+        <td class="severity">LOW</td>
+        <td class="pkg-version">3.1.2</td>
+        <td>2.4.8, 3.1.9, 4.2.3</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-110725">https://access.redhat.com/security/cve/CVE-2026-110725</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-110725">https://advisory.echohq.com/cve/CVE-2026-110725</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://github.com/fastify/fast-uri">https://github.com/fastify/fast-uri</a>
+          <a href="https://github.com/fastify/fast-uri/commit/39e6493c1356f30a0084171627eb266786e1620e">https://github.com/fastify/fast-uri/commit/39e6493c1356f30a0084171627eb266786e1620e</a>
+          <a href="https://github.com/fastify/fast-uri/commit/a9b8d67353630aab053cd727cf629023dd018d2b">https://github.com/fastify/fast-uri/commit/a9b8d67353630aab053cd727cf629023dd018d2b</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v2.4.8">https://github.com/fastify/fast-uri/releases/tag/v2.4.8</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v3.1.9">https://github.com/fastify/fast-uri/releases/tag/v3.1.9</a>
+          <a href="https://github.com/fastify/fast-uri/releases/tag/v4.2.3">https://github.com/fastify/fast-uri/releases/tag/v4.2.3</a>
+          <a href="https://github.com/fastify/fast-uri/security/advisories/GHSA-333x-w4r6-6crp">https://github.com/fastify/fast-uri/security/advisories/GHSA-333x-w4r6-6crp</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110725">https://nvd.nist.gov/vuln/detail/CVE-2026-110725</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-110725">https://www.cve.org/CVERecord?id=CVE-2026-110725</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-54290</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.25</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-88fw-hqm2-52qc">https://github.com/honojs/hono/security/advisories/GHSA-88fw-hqm2-52qc</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-54290">https://nvd.nist.gov/vuln/detail/CVE-2026-54290</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-111757</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.13.11</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-111757">https://access.redhat.com/security/cve/CVE-2026-111757</a>
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/8b05c774ef1555c70f5ba5e2991b7e77cc3635cc">https://github.com/honojs/hono/commit/8b05c774ef1555c70f5ba5e2991b7e77cc3635cc</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.13.11">https://github.com/honojs/hono/releases/tag/v4.13.11</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-5r4p-p66f-jhc7">https://github.com/honojs/hono/security/advisories/GHSA-5r4p-p66f-jhc7</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-111757">https://nvd.nist.gov/vuln/detail/CVE-2026-111757</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-111757">https://www.cve.org/CVERecord?id=CVE-2026-111757</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-126355</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.13.16</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-126355">https://access.redhat.com/security/cve/CVE-2026-126355</a>
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/bf16471913b5199212dac33f5d170f94745dd26a">https://github.com/honojs/hono/commit/bf16471913b5199212dac33f5d170f94745dd26a</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.13.16">https://github.com/honojs/hono/releases/tag/v4.13.16</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-46wx-v44x-9hh2">https://github.com/honojs/hono/security/advisories/GHSA-46wx-v44x-9hh2</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126355">https://nvd.nist.gov/vuln/detail/CVE-2026-126355</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-126355">https://www.cve.org/CVERecord?id=CVE-2026-126355</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-126356</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.13.16</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-126356">https://access.redhat.com/security/cve/CVE-2026-126356</a>
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/d88fab372415277a9e540e895650943dd08eef4a">https://github.com/honojs/hono/commit/d88fab372415277a9e540e895650943dd08eef4a</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.13.16">https://github.com/honojs/hono/releases/tag/v4.13.16</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-4h7h-rv7c-7m2v">https://github.com/honojs/hono/security/advisories/GHSA-4h7h-rv7c-7m2v</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126356">https://nvd.nist.gov/vuln/detail/CVE-2026-126356</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-126356">https://www.cve.org/CVERecord?id=CVE-2026-126356</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-126357</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.13.16</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-126357">https://access.redhat.com/security/cve/CVE-2026-126357</a>
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/34f90432a1794b28e52802670efcd01963f716d6">https://github.com/honojs/hono/commit/34f90432a1794b28e52802670efcd01963f716d6</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.13.16">https://github.com/honojs/hono/releases/tag/v4.13.16</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-4m76-xfj5-7975">https://github.com/honojs/hono/security/advisories/GHSA-4m76-xfj5-7975</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126357">https://nvd.nist.gov/vuln/detail/CVE-2026-126357</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-126357">https://www.cve.org/CVERecord?id=CVE-2026-126357</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-126358</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.13.16</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-126358">https://access.redhat.com/security/cve/CVE-2026-126358</a>
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/8a103aa59bcfbffd5396b1548a0dff3688777c36">https://github.com/honojs/hono/commit/8a103aa59bcfbffd5396b1548a0dff3688777c36</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.13.16">https://github.com/honojs/hono/releases/tag/v4.13.16</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-h7mg-cq63-vhpq">https://github.com/honojs/hono/security/advisories/GHSA-h7mg-cq63-vhpq</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126358">https://nvd.nist.gov/vuln/detail/CVE-2026-126358</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-126358">https://www.cve.org/CVERecord?id=CVE-2026-126358</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-47673</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.21</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/5463db2735476959b8af67756f4e513f4fe19115">https://github.com/honojs/hono/commit/5463db2735476959b8af67756f4e513f4fe19115</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.21">https://github.com/honojs/hono/releases/tag/v4.12.21</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-f577-qrjj-4474">https://github.com/honojs/hono/security/advisories/GHSA-f577-qrjj-4474</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-47673">https://nvd.nist.gov/vuln/detail/CVE-2026-47673</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-47674</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.21</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/c831020fb1fa2e929d222f6c84e1abfe013e512b">https://github.com/honojs/hono/commit/c831020fb1fa2e929d222f6c84e1abfe013e512b</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.21">https://github.com/honojs/hono/releases/tag/v4.12.21</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-xrhx-7g5j-rcj5">https://github.com/honojs/hono/security/advisories/GHSA-xrhx-7g5j-rcj5</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-47674">https://nvd.nist.gov/vuln/detail/CVE-2026-47674</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-47675</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.21</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/905aedbc20661e0e2fa378783a7ec44a5c3df43d">https://github.com/honojs/hono/commit/905aedbc20661e0e2fa378783a7ec44a5c3df43d</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.21">https://github.com/honojs/hono/releases/tag/v4.12.21</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-3hrh-pfw6-9m5x">https://github.com/honojs/hono/security/advisories/GHSA-3hrh-pfw6-9m5x</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-47675">https://nvd.nist.gov/vuln/detail/CVE-2026-47675</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-47676</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.21</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/6cbb025ff87fca1a3d00d0ccca0eaf3a6385c3f1">https://github.com/honojs/hono/commit/6cbb025ff87fca1a3d00d0ccca0eaf3a6385c3f1</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.21">https://github.com/honojs/hono/releases/tag/v4.12.21</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-2gcr-mfcq-wcc3">https://github.com/honojs/hono/security/advisories/GHSA-2gcr-mfcq-wcc3</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-47676">https://nvd.nist.gov/vuln/detail/CVE-2026-47676</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-54286</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.25</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-wwfh-h76j-fc44">https://github.com/honojs/hono/security/advisories/GHSA-wwfh-h76j-fc44</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-54286">https://nvd.nist.gov/vuln/detail/CVE-2026-54286</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-54287</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.25</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-j6c9-x7qj-28xf">https://github.com/honojs/hono/security/advisories/GHSA-j6c9-x7qj-28xf</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-54287">https://nvd.nist.gov/vuln/detail/CVE-2026-54287</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-54288</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.25</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-rv63-4mwf-qqc2">https://github.com/honojs/hono/security/advisories/GHSA-rv63-4mwf-qqc2</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-54288">https://nvd.nist.gov/vuln/detail/CVE-2026-54288</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-54289</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.25</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-wgpf-jwqj-8h8p">https://github.com/honojs/hono/security/advisories/GHSA-wgpf-jwqj-8h8p</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-54289">https://nvd.nist.gov/vuln/detail/CVE-2026-54289</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-59895</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.27</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-59895">https://access.redhat.com/security/cve/CVE-2026-59895</a>
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/cd3f6f7194f0e5c9d4b26ae0cf232018d0f388fc">https://github.com/honojs/hono/commit/cd3f6f7194f0e5c9d4b26ae0cf232018d0f388fc</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.27">https://github.com/honojs/hono/releases/tag/v4.12.27</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-w62v-xxxg-mg59">https://github.com/honojs/hono/security/advisories/GHSA-w62v-xxxg-mg59</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59895">https://nvd.nist.gov/vuln/detail/CVE-2026-59895</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-59895">https://www.cve.org/CVERecord?id=CVE-2026-59895</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-59896</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.27</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-59896">https://access.redhat.com/security/cve/CVE-2026-59896</a>
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/fab3b13639339cbd5ba1166a5b23d9ac30c5f64f">https://github.com/honojs/hono/commit/fab3b13639339cbd5ba1166a5b23d9ac30c5f64f</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.27">https://github.com/honojs/hono/releases/tag/v4.12.27</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-hvrm-45r6-mjfj">https://github.com/honojs/hono/security/advisories/GHSA-hvrm-45r6-mjfj</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59896">https://nvd.nist.gov/vuln/detail/CVE-2026-59896</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-59896">https://www.cve.org/CVERecord?id=CVE-2026-59896</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-59897</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.27</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-59897">https://access.redhat.com/security/cve/CVE-2026-59897</a>
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/aa921770d09bc35970362d5a2630a878f6d982fd">https://github.com/honojs/hono/commit/aa921770d09bc35970362d5a2630a878f6d982fd</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.27">https://github.com/honojs/hono/releases/tag/v4.12.27</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-xgm2-5f3f-mvvc">https://github.com/honojs/hono/security/advisories/GHSA-xgm2-5f3f-mvvc</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59897">https://nvd.nist.gov/vuln/detail/CVE-2026-59897</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-59897">https://www.cve.org/CVERecord?id=CVE-2026-59897</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-69207</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.34</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/93fc250d8b4df58ea542cb945171de8013d5e6d5">https://github.com/honojs/hono/commit/93fc250d8b4df58ea542cb945171de8013d5e6d5</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.34">https://github.com/honojs/hono/releases/tag/v4.12.34</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-8j4g-w8fx-2239">https://github.com/honojs/hono/security/advisories/GHSA-8j4g-w8fx-2239</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-71848</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.34</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/f70e2c31684387b3231cc38512a31df6ca76a1c7">https://github.com/honojs/hono/commit/f70e2c31684387b3231cc38512a31df6ca76a1c7</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.34">https://github.com/honojs/hono/releases/tag/v4.12.34</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-54fx-42gc-7vw4">https://github.com/honojs/hono/security/advisories/GHSA-54fx-42gc-7vw4</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-71850</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.34</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/0c45036d6b0ddf42ab2fa44639dc8710825d5c0f">https://github.com/honojs/hono/commit/0c45036d6b0ddf42ab2fa44639dc8710825d5c0f</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.34">https://github.com/honojs/hono/releases/tag/v4.12.34</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-f23p-vx2j-j53r">https://github.com/honojs/hono/security/advisories/GHSA-f23p-vx2j-j53r</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-84363</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.13.5</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/9c28d724c5a7fb086ebaa812fdc1ad6e957c63bc">https://github.com/honojs/hono/commit/9c28d724c5a7fb086ebaa812fdc1ad6e957c63bc</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.13.5">https://github.com/honojs/hono/releases/tag/v4.13.5</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-crvj-82cr-hjcx">https://github.com/honojs/hono/security/advisories/GHSA-crvj-82cr-hjcx</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-84363">https://nvd.nist.gov/vuln/detail/CVE-2026-84363</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-84364</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.13.5</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/531e9c5a3ae058d10de33f643055bd4009a87178">https://github.com/honojs/hono/commit/531e9c5a3ae058d10de33f643055bd4009a87178</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.13.5">https://github.com/honojs/hono/releases/tag/v4.13.5</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-g6gw-c38x-mqfc">https://github.com/honojs/hono/security/advisories/GHSA-g6gw-c38x-mqfc</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-84364">https://nvd.nist.gov/vuln/detail/CVE-2026-84364</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-84365</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.13.5</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/3a67f7f3997e1437d108f7bcba2dbcee2df69221">https://github.com/honojs/hono/commit/3a67f7f3997e1437d108f7bcba2dbcee2df69221</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.13.5">https://github.com/honojs/hono/releases/tag/v4.13.5</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-gqvv-2mrq-wpjv">https://github.com/honojs/hono/security/advisories/GHSA-gqvv-2mrq-wpjv</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-84365">https://nvd.nist.gov/vuln/detail/CVE-2026-84365</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-93981</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.13.7</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-93981">https://access.redhat.com/security/cve/CVE-2026-93981</a>
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/2b8ed402cdab6dfc5e829b480806dcd8db94161e">https://github.com/honojs/hono/commit/2b8ed402cdab6dfc5e829b480806dcd8db94161e</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.13.7">https://github.com/honojs/hono/releases/tag/v4.13.7</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-hxh3-vqpv-xpqv">https://github.com/honojs/hono/security/advisories/GHSA-hxh3-vqpv-xpqv</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93981">https://nvd.nist.gov/vuln/detail/CVE-2026-93981</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-93981">https://www.cve.org/CVERecord?id=CVE-2026-93981</a>
+          <a href="https://www.vulncheck.com/advisories/hono-jsx-before-4.13.7-cross-site-scripting-via-unescaped-strings">https://www.vulncheck.com/advisories/hono-jsx-before-4.13.7-cross-site-scripting-via-unescaped-strings</a>
+        </td>
+      </tr>
+      <tr class="severity-LOW">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-126359</td>
+        <td class="severity">LOW</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.13.16</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-126359">https://access.redhat.com/security/cve/CVE-2026-126359</a>
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/15bbd96ad1b62a0b189db4fd8dc7bf8ef280c513">https://github.com/honojs/hono/commit/15bbd96ad1b62a0b189db4fd8dc7bf8ef280c513</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.13.16">https://github.com/honojs/hono/releases/tag/v4.13.16</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-3gg2-335m-rxc6">https://github.com/honojs/hono/security/advisories/GHSA-3gg2-335m-rxc6</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126359">https://nvd.nist.gov/vuln/detail/CVE-2026-126359</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-126359">https://www.cve.org/CVERecord?id=CVE-2026-126359</a>
+        </td>
+      </tr>
+      <tr class="severity-LOW">
+        <td class="pkg-name">hono</td>
+        <td>CVE-2026-71849</td>
+        <td class="severity">LOW</td>
+        <td class="pkg-version">4.12.18</td>
+        <td>4.12.34</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/honojs/hono">https://github.com/honojs/hono</a>
+          <a href="https://github.com/honojs/hono/commit/720b566290793d4358bf39843adcb7cf4da4548f">https://github.com/honojs/hono/commit/720b566290793d4358bf39843adcb7cf4da4548f</a>
+          <a href="https://github.com/honojs/hono/releases/tag/v4.12.34">https://github.com/honojs/hono/releases/tag/v4.12.34</a>
+          <a href="https://github.com/honojs/hono/security/advisories/GHSA-79qm-7rj5-m7r9">https://github.com/honojs/hono/security/advisories/GHSA-79qm-7rj5-m7r9</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">ip-address</td>
+        <td>CVE-2026-69192</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">10.2.0</td>
+        <td>10.3.1</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/errata/RHSA-2026:55603">https://access.redhat.com/errata/RHSA-2026:55603</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:58819">https://access.redhat.com/errata/RHSA-2026:58819</a>
+          <a href="https://access.redhat.com/security/cve/CVE-2026-69192">https://access.redhat.com/security/cve/CVE-2026-69192</a>
+          <a href="https://bugzilla.redhat.com/2506433">https://bugzilla.redhat.com/2506433</a>
+          <a href="https://bugzilla.redhat.com/2507593">https://bugzilla.redhat.com/2507593</a>
+          <a href="https://bugzilla.redhat.com/2510722">https://bugzilla.redhat.com/2510722</a>
+          <a href="https://bugzilla.redhat.com/2510801">https://bugzilla.redhat.com/2510801</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2506433">https://bugzilla.redhat.com/show_bug.cgi?id=2506433</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2507593">https://bugzilla.redhat.com/show_bug.cgi?id=2507593</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2510722">https://bugzilla.redhat.com/show_bug.cgi?id=2510722</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2510801">https://bugzilla.redhat.com/show_bug.cgi?id=2510801</a>
+          <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-14257">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-14257</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-54272">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-54272</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69152">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69152</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69192">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69192</a>
+          <a href="https://errata.almalinux.org/9/ALSA-2026-55603.html">https://errata.almalinux.org/9/ALSA-2026-55603.html</a>
+          <a href="https://errata.rockylinux.org/RLSA-2026:58819">https://errata.rockylinux.org/RLSA-2026:58819</a>
+          <a href="https://github.com/beaugunderson/ip-address">https://github.com/beaugunderson/ip-address</a>
+          <a href="https://github.com/beaugunderson/ip-address/commit/56368cb3d66c73ba0ee9b6b834fd31b22c2fd71e">https://github.com/beaugunderson/ip-address/commit/56368cb3d66c73ba0ee9b6b834fd31b22c2fd71e</a>
+          <a href="https://github.com/beaugunderson/ip-address/releases/tag/v10.3.1">https://github.com/beaugunderson/ip-address/releases/tag/v10.3.1</a>
+          <a href="https://github.com/beaugunderson/ip-address/security/advisories/GHSA-mwp4-54f8-5fhr">https://github.com/beaugunderson/ip-address/security/advisories/GHSA-mwp4-54f8-5fhr</a>
+          <a href="https://linux.oracle.com/cve/CVE-2026-69192.html">https://linux.oracle.com/cve/CVE-2026-69192.html</a>
+          <a href="https://linux.oracle.com/errata/ELSA-2026-58819.html">https://linux.oracle.com/errata/ELSA-2026-58819.html</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-69192">https://nvd.nist.gov/vuln/detail/CVE-2026-69192</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-69192">https://www.cve.org/CVERecord?id=CVE-2026-69192</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">ip-address</td>
+        <td>CVE-2026-101910</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">10.2.0</td>
+        <td>10.5.1</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-101910">https://access.redhat.com/security/cve/CVE-2026-101910</a>
+          <a href="https://github.com/beaugunderson/ip-address">https://github.com/beaugunderson/ip-address</a>
+          <a href="https://github.com/beaugunderson/ip-address/commit/ab3dc88bcf5374344168a2ba075ca7ac4ff257f8">https://github.com/beaugunderson/ip-address/commit/ab3dc88bcf5374344168a2ba075ca7ac4ff257f8</a>
+          <a href="https://github.com/beaugunderson/ip-address/releases/tag/v10.5.1">https://github.com/beaugunderson/ip-address/releases/tag/v10.5.1</a>
+          <a href="https://github.com/beaugunderson/ip-address/security/advisories/GHSA-2vr4-cq9g-pvrc">https://github.com/beaugunderson/ip-address/security/advisories/GHSA-2vr4-cq9g-pvrc</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-101910">https://nvd.nist.gov/vuln/detail/CVE-2026-101910</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-101910">https://www.cve.org/CVERecord?id=CVE-2026-101910</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">ip-address</td>
+        <td>CVE-2026-101911</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">10.2.0</td>
+        <td>10.7.1</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/errata/RHSA-2026:92378">https://access.redhat.com/errata/RHSA-2026:92378</a>
+          <a href="https://access.redhat.com/security/cve/CVE-2026-101911">https://access.redhat.com/security/cve/CVE-2026-101911</a>
+          <a href="https://bugzilla.redhat.com/2542596">https://bugzilla.redhat.com/2542596</a>
+          <a href="https://bugzilla.redhat.com/2542700">https://bugzilla.redhat.com/2542700</a>
+          <a href="https://bugzilla.redhat.com/2542706">https://bugzilla.redhat.com/2542706</a>
+          <a href="https://bugzilla.redhat.com/2542707">https://bugzilla.redhat.com/2542707</a>
+          <a href="https://bugzilla.redhat.com/2558973">https://bugzilla.redhat.com/2558973</a>
+          <a href="https://bugzilla.redhat.com/2559870">https://bugzilla.redhat.com/2559870</a>
+          <a href="https://bugzilla.redhat.com/2559873">https://bugzilla.redhat.com/2559873</a>
+          <a href="https://bugzilla.redhat.com/2559875">https://bugzilla.redhat.com/2559875</a>
+          <a href="https://bugzilla.redhat.com/2560016">https://bugzilla.redhat.com/2560016</a>
+          <a href="https://bugzilla.redhat.com/2560018">https://bugzilla.redhat.com/2560018</a>
+          <a href="https://bugzilla.redhat.com/2560019">https://bugzilla.redhat.com/2560019</a>
+          <a href="https://bugzilla.redhat.com/2560021">https://bugzilla.redhat.com/2560021</a>
+          <a href="https://bugzilla.redhat.com/2560022">https://bugzilla.redhat.com/2560022</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2542596">https://bugzilla.redhat.com/show_bug.cgi?id=2542596</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2542700">https://bugzilla.redhat.com/show_bug.cgi?id=2542700</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2542706">https://bugzilla.redhat.com/show_bug.cgi?id=2542706</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2542707">https://bugzilla.redhat.com/show_bug.cgi?id=2542707</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2558973">https://bugzilla.redhat.com/show_bug.cgi?id=2558973</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2559870">https://bugzilla.redhat.com/show_bug.cgi?id=2559870</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2559873">https://bugzilla.redhat.com/show_bug.cgi?id=2559873</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2559875">https://bugzilla.redhat.com/show_bug.cgi?id=2559875</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2560016">https://bugzilla.redhat.com/show_bug.cgi?id=2560016</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2560018">https://bugzilla.redhat.com/show_bug.cgi?id=2560018</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2560019">https://bugzilla.redhat.com/show_bug.cgi?id=2560019</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2560021">https://bugzilla.redhat.com/show_bug.cgi?id=2560021</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2560022">https://bugzilla.redhat.com/show_bug.cgi?id=2560022</a>
+          <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-101911">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-101911</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102276">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102276</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102277">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102277</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102278">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102278</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105481">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105481</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105482">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105482</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105483">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105483</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106069">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106069</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106071">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106071</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106072">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106072</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106073">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106073</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106074">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106074</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111497">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111497</a>
+          <a href="https://errata.almalinux.org/9/ALSA-2026-92378.html">https://errata.almalinux.org/9/ALSA-2026-92378.html</a>
+          <a href="https://errata.rockylinux.org/RLSA-2026:92378">https://errata.rockylinux.org/RLSA-2026:92378</a>
+          <a href="https://github.com/beaugunderson/ip-address">https://github.com/beaugunderson/ip-address</a>
+          <a href="https://github.com/beaugunderson/ip-address/commit/469ead1231b4cc059f2150c626e1e0c2895c0134">https://github.com/beaugunderson/ip-address/commit/469ead1231b4cc059f2150c626e1e0c2895c0134</a>
+          <a href="https://github.com/beaugunderson/ip-address/commit/8b34a21e0839b37c094066816fb2c2c48a2adcf5">https://github.com/beaugunderson/ip-address/commit/8b34a21e0839b37c094066816fb2c2c48a2adcf5</a>
+          <a href="https://github.com/beaugunderson/ip-address/releases/tag/v10.7.1">https://github.com/beaugunderson/ip-address/releases/tag/v10.7.1</a>
+          <a href="https://github.com/beaugunderson/ip-address/security/advisories/GHSA-h3mg-xc3c-68pw">https://github.com/beaugunderson/ip-address/security/advisories/GHSA-h3mg-xc3c-68pw</a>
+          <a href="https://linux.oracle.com/cve/CVE-2026-101911.html">https://linux.oracle.com/cve/CVE-2026-101911.html</a>
+          <a href="https://linux.oracle.com/errata/ELSA-2026-92378.html">https://linux.oracle.com/errata/ELSA-2026-92378.html</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-101911">https://nvd.nist.gov/vuln/detail/CVE-2026-101911</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-101911">https://www.cve.org/CVERecord?id=CVE-2026-101911</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">ip-address</td>
+        <td>CVE-2026-101912</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">10.2.0</td>
+        <td>10.7.1</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-101912">https://access.redhat.com/security/cve/CVE-2026-101912</a>
+          <a href="https://github.com/beaugunderson/ip-address">https://github.com/beaugunderson/ip-address</a>
+          <a href="https://github.com/beaugunderson/ip-address/commit/1343629d57fea413644a5c9d41ff1e59619f3f28">https://github.com/beaugunderson/ip-address/commit/1343629d57fea413644a5c9d41ff1e59619f3f28</a>
+          <a href="https://github.com/beaugunderson/ip-address/releases/tag/v10.7.1">https://github.com/beaugunderson/ip-address/releases/tag/v10.7.1</a>
+          <a href="https://github.com/beaugunderson/ip-address/security/advisories/GHSA-j6r3-76f7-8jcv">https://github.com/beaugunderson/ip-address/security/advisories/GHSA-j6r3-76f7-8jcv</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-101912">https://nvd.nist.gov/vuln/detail/CVE-2026-101912</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-101912">https://www.cve.org/CVERecord?id=CVE-2026-101912</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">ip-address</td>
+        <td>CVE-2026-101913</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">10.2.0</td>
+        <td>10.5.1</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-101913">https://access.redhat.com/security/cve/CVE-2026-101913</a>
+          <a href="https://github.com/beaugunderson/ip-address">https://github.com/beaugunderson/ip-address</a>
+          <a href="https://github.com/beaugunderson/ip-address/commit/d03e960c7cc3179ef25c8a44b4f94dd499625546">https://github.com/beaugunderson/ip-address/commit/d03e960c7cc3179ef25c8a44b4f94dd499625546</a>
+          <a href="https://github.com/beaugunderson/ip-address/releases/tag/v10.5.1">https://github.com/beaugunderson/ip-address/releases/tag/v10.5.1</a>
+          <a href="https://github.com/beaugunderson/ip-address/security/advisories/GHSA-rpw4-54j3-4h4q">https://github.com/beaugunderson/ip-address/security/advisories/GHSA-rpw4-54j3-4h4q</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-101913">https://nvd.nist.gov/vuln/detail/CVE-2026-101913</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-101913">https://www.cve.org/CVERecord?id=CVE-2026-101913</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">ip-address</td>
+        <td>CVE-2026-111997</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">10.2.0</td>
+        <td>10.7.4</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-111997">https://access.redhat.com/security/cve/CVE-2026-111997</a>
+          <a href="https://github.com/beaugunderson/ip-address">https://github.com/beaugunderson/ip-address</a>
+          <a href="https://github.com/beaugunderson/ip-address/commit/ec80fcd5d7b97defecfd39717d782a9f9f8b89dd">https://github.com/beaugunderson/ip-address/commit/ec80fcd5d7b97defecfd39717d782a9f9f8b89dd</a>
+          <a href="https://github.com/beaugunderson/ip-address/releases/tag/v10.7.4">https://github.com/beaugunderson/ip-address/releases/tag/v10.7.4</a>
+          <a href="https://github.com/beaugunderson/ip-address/security/advisories/GHSA-rxp7-6hxx-x8q5">https://github.com/beaugunderson/ip-address/security/advisories/GHSA-rxp7-6hxx-x8q5</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-111997">https://nvd.nist.gov/vuln/detail/CVE-2026-111997</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-111997">https://www.cve.org/CVERecord?id=CVE-2026-111997</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">ip-address</td>
+        <td>CVE-2026-54272</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">10.2.0</td>
+        <td>10.2.1</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/errata/RHSA-2026:55603">https://access.redhat.com/errata/RHSA-2026:55603</a>
+          <a href="https://access.redhat.com/errata/RHSA-2026:58819">https://access.redhat.com/errata/RHSA-2026:58819</a>
+          <a href="https://access.redhat.com/security/cve/CVE-2026-54272">https://access.redhat.com/security/cve/CVE-2026-54272</a>
+          <a href="https://bugzilla.redhat.com/2506433">https://bugzilla.redhat.com/2506433</a>
+          <a href="https://bugzilla.redhat.com/2507593">https://bugzilla.redhat.com/2507593</a>
+          <a href="https://bugzilla.redhat.com/2510722">https://bugzilla.redhat.com/2510722</a>
+          <a href="https://bugzilla.redhat.com/2510801">https://bugzilla.redhat.com/2510801</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2506433">https://bugzilla.redhat.com/show_bug.cgi?id=2506433</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2507593">https://bugzilla.redhat.com/show_bug.cgi?id=2507593</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2510722">https://bugzilla.redhat.com/show_bug.cgi?id=2510722</a>
+          <a href="https://bugzilla.redhat.com/show_bug.cgi?id=2510801">https://bugzilla.redhat.com/show_bug.cgi?id=2510801</a>
+          <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-14257">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-14257</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-54272">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-54272</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69152">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69152</a>
+          <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69192">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69192</a>
+          <a href="https://errata.almalinux.org/9/ALSA-2026-55603.html">https://errata.almalinux.org/9/ALSA-2026-55603.html</a>
+          <a href="https://errata.rockylinux.org/RLSA-2026:58819">https://errata.rockylinux.org/RLSA-2026:58819</a>
+          <a href="https://github.com/beaugunderson/ip-address">https://github.com/beaugunderson/ip-address</a>
+          <a href="https://github.com/beaugunderson/ip-address/commit/4a1f613f4c1bec915677dea923c10aaa09361ef9">https://github.com/beaugunderson/ip-address/commit/4a1f613f4c1bec915677dea923c10aaa09361ef9</a>
+          <a href="https://github.com/beaugunderson/ip-address/releases/tag/v10.2.1">https://github.com/beaugunderson/ip-address/releases/tag/v10.2.1</a>
+          <a href="https://github.com/beaugunderson/ip-address/security/advisories/GHSA-22jq-vg5j-6vgg">https://github.com/beaugunderson/ip-address/security/advisories/GHSA-22jq-vg5j-6vgg</a>
+          <a href="https://linux.oracle.com/cve/CVE-2026-54272.html">https://linux.oracle.com/cve/CVE-2026-54272.html</a>
+          <a href="https://linux.oracle.com/errata/ELSA-2026-58819.html">https://linux.oracle.com/errata/ELSA-2026-58819.html</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-54272">https://nvd.nist.gov/vuln/detail/CVE-2026-54272</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-54272">https://www.cve.org/CVERecord?id=CVE-2026-54272</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">ip-address</td>
+        <td>CVE-2026-69198</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">10.2.0</td>
+        <td>10.2.2</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-69198">https://access.redhat.com/security/cve/CVE-2026-69198</a>
+          <a href="https://github.com/beaugunderson/ip-address">https://github.com/beaugunderson/ip-address</a>
+          <a href="https://github.com/beaugunderson/ip-address/commit/488fe9bc7c35363b4b090494fc38c266d217740d">https://github.com/beaugunderson/ip-address/commit/488fe9bc7c35363b4b090494fc38c266d217740d</a>
+          <a href="https://github.com/beaugunderson/ip-address/releases/tag/v10.2.2">https://github.com/beaugunderson/ip-address/releases/tag/v10.2.2</a>
+          <a href="https://github.com/beaugunderson/ip-address/security/advisories/GHSA-4xrf-jv44-h6hh">https://github.com/beaugunderson/ip-address/security/advisories/GHSA-4xrf-jv44-h6hh</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-69198">https://nvd.nist.gov/vuln/detail/CVE-2026-69198</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-69198">https://www.cve.org/CVERecord?id=CVE-2026-69198</a>
+        </td>
+      </tr>
+      <tr class="severity-HIGH">
+        <td class="pkg-name">mysql2</td>
+        <td>GHSA-3f6p-5ww8-9rcr</td>
+        <td class="severity">HIGH</td>
+        <td class="pkg-version">3.15.3</td>
+        <td>3.22.0</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/sidorares/node-mysql2">https://github.com/sidorares/node-mysql2</a>
+          <a href="https://github.com/sidorares/node-mysql2/commit/884bec56288d827939d0dd3f1f4ae476fbc8dbeb">https://github.com/sidorares/node-mysql2/commit/884bec56288d827939d0dd3f1f4ae476fbc8dbeb</a>
+          <a href="https://github.com/sidorares/node-mysql2/issues/1617">https://github.com/sidorares/node-mysql2/issues/1617</a>
+          <a href="https://github.com/sidorares/node-mysql2/pull/4236">https://github.com/sidorares/node-mysql2/pull/4236</a>
+          <a href="https://github.com/sidorares/node-mysql2/releases/tag/v3.22.0">https://github.com/sidorares/node-mysql2/releases/tag/v3.22.0</a>
+          <a href="https://github.com/sidorares/node-mysql2/security/advisories/GHSA-3f6p-5ww8-9rcr">https://github.com/sidorares/node-mysql2/security/advisories/GHSA-3f6p-5ww8-9rcr</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">mysql2</td>
+        <td>GHSA-rgwj-5xj2-c3m3</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">3.15.3</td>
+        <td>3.23.1</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/sidorares/node-mysql2">https://github.com/sidorares/node-mysql2</a>
+          <a href="https://github.com/sidorares/node-mysql2/commit/7c48343c95ecc80d30d6ebfa67875947b7d848d2">https://github.com/sidorares/node-mysql2/commit/7c48343c95ecc80d30d6ebfa67875947b7d848d2</a>
+          <a href="https://github.com/sidorares/node-mysql2/releases/tag/v3.23.1">https://github.com/sidorares/node-mysql2/releases/tag/v3.23.1</a>
+          <a href="https://github.com/sidorares/node-mysql2/security/advisories/GHSA-rgwj-5xj2-c3m3">https://github.com/sidorares/node-mysql2/security/advisories/GHSA-rgwj-5xj2-c3m3</a>
+        </td>
+      </tr>
+      <tr class="severity-CRITICAL">
+        <td class="pkg-name">proxy-addr</td>
+        <td>CVE-2026-90711</td>
+        <td class="severity">CRITICAL</td>
+        <td class="pkg-version">2.0.7</td>
+        <td>2.0.8</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-90711">https://access.redhat.com/security/cve/CVE-2026-90711</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-90711">https://advisory.echohq.com/cve/CVE-2026-90711</a>
+          <a href="https://cna.openjsf.org/security-advisories.html">https://cna.openjsf.org/security-advisories.html</a>
+          <a href="https://github.com/jshttp/proxy-addr">https://github.com/jshttp/proxy-addr</a>
+          <a href="https://github.com/jshttp/proxy-addr/commit/780911d84d18e2c5fa008ed0c0d387631ec11965">https://github.com/jshttp/proxy-addr/commit/780911d84d18e2c5fa008ed0c0d387631ec11965</a>
+          <a href="https://github.com/jshttp/proxy-addr/releases/tag/v2.0.8">https://github.com/jshttp/proxy-addr/releases/tag/v2.0.8</a>
+          <a href="https://github.com/jshttp/proxy-addr/security/advisories/GHSA-jqcg-44mw-7w3h">https://github.com/jshttp/proxy-addr/security/advisories/GHSA-jqcg-44mw-7w3h</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90711">https://nvd.nist.gov/vuln/detail/CVE-2026-90711</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-90711">https://www.cve.org/CVERecord?id=CVE-2026-90711</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">qs</td>
+        <td>CVE-2026-110816</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">6.15.1</td>
+        <td>6.16.1</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-110816">https://access.redhat.com/security/cve/CVE-2026-110816</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-110816">https://advisory.echohq.com/cve/CVE-2026-110816</a>
+          <a href="https://github.com/advisories/GHSA-6pq8-jhm2-2vcw">https://github.com/advisories/GHSA-6pq8-jhm2-2vcw</a>
+          <a href="https://github.com/ljharb/qs">https://github.com/ljharb/qs</a>
+          <a href="https://github.com/ljharb/qs/commit/a952e7519338ef0cfb25694a2988848f93333727">https://github.com/ljharb/qs/commit/a952e7519338ef0cfb25694a2988848f93333727</a>
+          <a href="https://github.com/ljharb/qs/releases/tag/v6.16.1">https://github.com/ljharb/qs/releases/tag/v6.16.1</a>
+          <a href="https://github.com/ljharb/qs/security/advisories/GHSA-6pq8-jhm2-2vcw">https://github.com/ljharb/qs/security/advisories/GHSA-6pq8-jhm2-2vcw</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110816">https://nvd.nist.gov/vuln/detail/CVE-2026-110816</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-110816">https://www.cve.org/CVERecord?id=CVE-2026-110816</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">qs</td>
+        <td>CVE-2026-82417</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">6.15.1</td>
+        <td>6.16.0</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-82417">https://access.redhat.com/security/cve/CVE-2026-82417</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-82417">https://advisory.echohq.com/cve/CVE-2026-82417</a>
+          <a href="https://github.com/ljharb/qs">https://github.com/ljharb/qs</a>
+          <a href="https://github.com/ljharb/qs/commit/e83d321ffafb38cf210683ac31714fce6ce1c6c6">https://github.com/ljharb/qs/commit/e83d321ffafb38cf210683ac31714fce6ce1c6c6</a>
+          <a href="https://github.com/ljharb/qs/security/advisories/GHSA-4mjr-xmp4-gh2g">https://github.com/ljharb/qs/security/advisories/GHSA-4mjr-xmp4-gh2g</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-82417">https://nvd.nist.gov/vuln/detail/CVE-2026-82417</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-82417">https://www.cve.org/CVERecord?id=CVE-2026-82417</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">qs</td>
+        <td>CVE-2026-82562</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">6.15.1</td>
+        <td>6.16.0</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-82562">https://access.redhat.com/security/cve/CVE-2026-82562</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-82562">https://advisory.echohq.com/cve/CVE-2026-82562</a>
+          <a href="https://github.com/ljharb/qs">https://github.com/ljharb/qs</a>
+          <a href="https://github.com/ljharb/qs/commit/8859c37470e11b42b547b275e4e9bd0bc8cc5464">https://github.com/ljharb/qs/commit/8859c37470e11b42b547b275e4e9bd0bc8cc5464</a>
+          <a href="https://github.com/ljharb/qs/security/advisories/GHSA-w7fw-mjwx-w883">https://github.com/ljharb/qs/security/advisories/GHSA-w7fw-mjwx-w883</a>
+          <a href="https://github.com/ljharb/qs/security/advisories/GHSA-x5fp-wj9c-mxmx">https://github.com/ljharb/qs/security/advisories/GHSA-x5fp-wj9c-mxmx</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-82562">https://nvd.nist.gov/vuln/detail/CVE-2026-82562</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-82562">https://www.cve.org/CVERecord?id=CVE-2026-82562</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">qs</td>
+        <td>CVE-2026-8723</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">6.15.1</td>
+        <td>6.15.2</td>
+        <td class="links" data-more-links="off">
+          <a href="https://access.redhat.com/security/cve/CVE-2026-8723">https://access.redhat.com/security/cve/CVE-2026-8723</a>
+          <a href="https://advisory.echohq.com/cve/CVE-2026-8723">https://advisory.echohq.com/cve/CVE-2026-8723</a>
+          <a href="https://github.com/advisories/GHSA-q8mj-m7cp-5q26">https://github.com/advisories/GHSA-q8mj-m7cp-5q26</a>
+          <a href="https://github.com/ljharb/qs">https://github.com/ljharb/qs</a>
+          <a href="https://github.com/ljharb/qs/commit/21f80b33e5c8b3f7eba1034fff0da4a4a37a1d41">https://github.com/ljharb/qs/commit/21f80b33e5c8b3f7eba1034fff0da4a4a37a1d41</a>
+          <a href="https://github.com/ljharb/qs/security/advisories/GHSA-q8mj-m7cp-5q26">https://github.com/ljharb/qs/security/advisories/GHSA-q8mj-m7cp-5q26</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-8723">https://nvd.nist.gov/vuln/detail/CVE-2026-8723</a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-8723">https://www.cve.org/CVERecord?id=CVE-2026-8723</a>
+        </td>
+      </tr>
+      <tr class="severity-MEDIUM">
+        <td class="pkg-name">valibot</td>
+        <td>CVE-2026-59952</td>
+        <td class="severity">MEDIUM</td>
+        <td class="pkg-version">1.2.0</td>
+        <td>1.4.2</td>
+        <td class="links" data-more-links="off">
+          <a href="https://github.com/open-circle/valibot">https://github.com/open-circle/valibot</a>
+          <a href="https://github.com/open-circle/valibot/commit/1bd01c304657cd0809cc92694360b6cc60f700bf">https://github.com/open-circle/valibot/commit/1bd01c304657cd0809cc92694360b6cc60f700bf</a>
+          <a href="https://github.com/open-circle/valibot/pull/1522">https://github.com/open-circle/valibot/pull/1522</a>
+          <a href="https://github.com/open-circle/valibot/releases/tag/v1.4.2">https://github.com/open-circle/valibot/releases/tag/v1.4.2</a>
+          <a href="https://github.com/open-circle/valibot/security/advisories/GHSA-5qjj-4xww-7phc">https://github.com/open-circle/valibot/security/advisories/GHSA-5qjj-4xww-7phc</a>
+        </td>
+      </tr>
+      <tr><th colspan="6">No Misconfigurations found</th></tr>
+    </table>
+  </body>
+</html>

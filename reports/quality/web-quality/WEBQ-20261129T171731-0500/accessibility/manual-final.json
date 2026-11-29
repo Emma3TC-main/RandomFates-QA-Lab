@@ -1,0 +1,112 @@
+[
+  {
+    "ID": "MAN-01",
+    "Pagina_estado": "Inicio desktop",
+    "Comprobacion": "Tab: orden y foco en muestra",
+    "Resultado": "OBSERVED",
+    "Observado": "[{\"tag\": \"BUTTON\", \"text\": \"Empezar gratis\", \"name\": \"\", \"href\": null, \"ariaLabel\": null, \"focusVisible\": true, \"outline\": \"rgb(0, 0, 0) auto 3px\", \"boxShadow\": \"none\", \"bounds\": {\"x\": 60.5, \"y\": 441, \"width\": 339.328125, \"height\": 58, \"top\": 441, \"right\": 399.828125, \"bottom\": 499, \"left\": 60.5}}, {\"tag\": \"BUTTON\", \"text\": \"Pagar con PayPal Sandbox\", \"name\": \"\", \"href\": null, \"ariaLabel\": null, \"focusVisible\": true, \"outline\": \"rgb(0, 0, 0) auto 3px\", \"boxShadow\": \"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(34, 211, 238, 0.3) 0px 10px 15px -3px, rgba(34, 211, 238, 0.3) 0px 4px 6px -4px\", \"bounds\": {\"x\": 497.828125, \"y\": 441, \"width\": 339.328125, \"height\": 56, \"top\": 441, \"right\": 837.15625, \"bottom\": 497, \"left\": 497.828125}}, {\"tag\": \"BUTTON\", \"text\": \"Pagar con PayPal Sandbox\", \"name\": \"\", \"href\": null, \"ariaLabel\": null, \"focusVisible\": true, \"outline\": \"rgb(0, 0, 0) auto 3px\", \"boxShadow\": \"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(34, 211, 238, 0.3) 0px 10px 15px -3px, rgba(34, 211, 238, 0.3) 0px 4px 6px -4px\", \"bounds\": {\"x\": 935.15625, \"y\": 441, \"width\": 339.34375, \"height\": 56, \"top\": 441, \"right\": 1274.5, \"bottom\": 497, \"left\": 935.15625}}, {\"tag\": \"A\", \"text\": \"Mi cuenta\", \"name\": \"\", \"href\": \"/account\", \"ariaLabel\": null, \"focusVisible\": true, \"outline\": \"rgb(16, 16, 16) auto 1px\", \"boxShadow\": \"none\", \"bounds\": {\"x\": 772.5, \"y\": 564, \"width\": 65.46875, \"height\": 19, \"top\": 564, \"right\": 837.96875, \"bottom\": 583, \"left\": 772.5}}, {\"tag\": \"BUTTON\", \"text\": \"Crear cuenta\", \"name\": \"\", \"href\": null, \"ariaLabel\": null, \"focusVisible\": true, \"outline\": \"rgb(16, 16, 16) auto 1px\", \"boxShadow\": \"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(34, 211, 238, 0.3) 0px 20px 25px -5px, rgba(34, 211, 238, 0.3) 0px 8px 10px -6px\", \"bounds\": {\"x\": 583.90625, \"y\": 440.1510009765625, \"width\": 167.1875, \"height\": 60, \"top\": 440.1510009765625, \"right\": 751.09375, \"bottom\": 500.1510009765625, \"left\": 583.90625}}, {\"tag\": \"A\", \"text\": \"RandomFates\\n\\nSorteos digitales modernos\", \"name\": \"\", \"href\": \"/\", \"ariaLabel\": null, \"focusVisible\": true, \"outline\": \"rgb(16, 16, 16) auto 1px\", \"boxShadow\": \"none\", \"bounds\": {\"x\": 51.5, \"y\": 876.0182495117188, \"width\": 384, \"height\": 64, \"top\": 876.0182495117188, \"right\": 435.5, \"bottom\": 940.0182495117188, \"left\": 51.5}}, {\"tag\": \"BUTTON\", \"text\": \"Privacidad\", \"name\": \"\", \"href\": null, \"ariaLabel\": null, \"focusVisible\": true, \"outline\": \"rgb(16, 16, 16) auto 1px\", \"boxShadow\": \"none\", \"bounds\": {\"x\": 1075.40625, \"y\": 884, \"width\": 63.40625, \"height\": 20, \"top\": 884, \"right\": 1138.8125, \"bottom\": 904, \"left\": 1075.40625}}, {\"tag\": \"BUTTON\", \"text\": \"Términos\", \"name\": \"\", \"href\": null, \"ariaLabel\": null, \"focusVisible\": true, \"outline\": \"rgb(16, 16, 16) auto 1px\", \"boxShadow\": \"none\", \"bounds\": {\"x\": 1158.8125, \"y\": 884, \"width\": 55.671875, \"height\": 20, \"top\": 884, \"right\": 1214.484375, \"bottom\": 904, \"left\": 1158.8125}}]",
+    "WCAG_referencia": "2.1.1;2.4.3;2.4.7",
+    "Evidencia": "accessibility/keyboard-home.json; captures/07-keyboard-focus.png",
+    "Metodo": "Evaluador mediante teclado/puntero real, DOM/AX y captura; sin lector de pantalla"
+  },
+  {
+    "ID": "MAN-02",
+    "Pagina_estado": "Registro",
+    "Comprobacion": "Etiqueta visible y asociación programática",
+    "Resultado": "REVIEW_REQUIRED",
+    "Observado": "AX original y captura conservados; las etiquetas visibles se inspeccionaron; confirmar sus asociaciones en el análisis",
+    "WCAG_referencia": "1.3.1;3.3.2;4.1.2",
+    "Evidencia": "accessibility/register-AX.json; captures/06-register-labels.png",
+    "Metodo": "Evaluador mediante teclado/puntero real, DOM/AX y captura; sin lector de pantalla"
+  },
+  {
+    "ID": "MAN-03",
+    "Pagina_estado": "Registro error",
+    "Comprobacion": "Mensaje asociado y anunciado programáticamente",
+    "Resultado": "ISSUE",
+    "Observado": "{\"text\": \"Completa correo, contraseña y confirmación.\", \"role\": null, \"ariaLive\": null, \"id\": \"\", \"active\": \"BUTTON\", \"requiredFlags\": [{\"name\": \"email\", \"required\": false, \"ariaInvalid\": null, \"describedBy\": null}, {\"name\": \"password\", \"required\": false, \"ariaInvalid\": null, \"describedBy\": null}, {\"name\": \"confirmPassword\", \"required\": false, \"ariaInvalid\": null, \"describedBy\": null}]}",
+    "WCAG_referencia": "3.3.1;3.3.2;4.1.3",
+    "Evidencia": "accessibility/register-error-observation.json; captures/08-error-semantics.png",
+    "Metodo": "Evaluador mediante teclado/puntero real, DOM/AX y captura; sin lector de pantalla"
+  },
+  {
+    "ID": "MAN-04",
+    "Pagina_estado": "Inicio móvil menú",
+    "Comprobacion": "Tab, Enter, Space, nombre y estado ARIA",
+    "Resultado": "ISSUE",
+    "Observado": "{\"text\": \"\", \"ariaLabel\": null, \"title\": null, \"expanded\": null, \"controls\": null, \"isOpen\": true, \"viewport\": {\"width\": 390, \"height\": 844}, \"overflow\": false, \"space_closes\": true, \"tab_sequence\": [{\"tag\": \"A\", \"text\": \"\", \"name\": \"\", \"href\": \"/\", \"ariaLabel\": null, \"focusVisible\": true, \"outline\": \"rgb(16, 16, 16) auto 1px\", \"boxShadow\": \"none\", \"bounds\": {\"x\": 24, \"y\": 16, \"width\": 56, \"height\": 56, \"top\": 16, \"right\": 80, \"bottom\": 72, \"left\": 24}}, {\"tag\": \"BUTTON\", \"text\": \"\", \"name\": \"\", \"href\": null, \"ariaLabel\": null, \"focusVisible\": true, \"outline\": \"rgb(16, 16, 16) auto 1px\", \"boxShadow\": \"none\", \"bounds\": {\"x\": 330, \"y\": 26, \"width\": 36, \"height\": 36, \"top\": 26, \"right\": 366, \"bottom\": 62, \"left\": 330}}]}",
+    "WCAG_referencia": "2.1.1;4.1.2",
+    "Evidencia": "accessibility/home-mobile-menu-AX.json; captures/09-mobile-menu.png",
+    "Metodo": "Evaluador mediante teclado/puntero real, DOM/AX y captura; sin lector de pantalla"
+  },
+  {
+    "ID": "MAN-05",
+    "Pagina_estado": "Contacto 320 px",
+    "Comprobacion": "Reflow y ausencia de scroll horizontal global",
+    "Resultado": "OBSERVED",
+    "Observado": "{\"viewport\": {\"width\": 320, \"height\": 844}, \"scrollWidth\": 320, \"overflow\": false, \"visibleInputs\": [{\"placeholder\": \"Tu nombre\", \"bounds\": {\"x\": 57, \"y\": 3086.75, \"width\": 206, \"height\": 58, \"top\": 3086.75, \"right\": 263, \"bottom\": 3144.75, \"left\": 57}}, {\"placeholder\": \"correo@ejemplo.com\", \"bounds\": {\"x\": 57, \"y\": 3192.75, \"width\": 206, \"height\": 58, \"top\": 3192.75, \"right\": 263, \"bottom\": 3250.75, \"left\": 57}}, {\"placeholder\": \"Escribe tu mensaje...\", \"bounds\": {\"x\": 57, \"y\": 3298.75, \"width\": 206, \"height\": 178, \"top\": 3298.75, \"right\": 263, \"bottom\": 3476.75, \"left\": 57}}]}",
+    "WCAG_referencia": "1.4.10",
+    "Evidencia": "accessibility/reflow-320.json; captures/10-reflow-320.png",
+    "Metodo": "Evaluador mediante teclado/puntero real, DOM/AX y captura; sin lector de pantalla"
+  },
+  {
+    "ID": "MAN-06",
+    "Pagina_estado": "Registro zoom",
+    "Comprobacion": "Ampliación de navegador y redistribución",
+    "Resultado": "OBSERVED",
+    "Observado": "{\"before\": {\"width\": 1920, \"dpr\": 1, \"scale\": 1, \"screenWidth\": 1920}, \"after\": {\"width\": 960, \"dpr\": 2, \"scale\": 1, \"scrollWidth\": 952, \"overflow\": false}, \"observed_device_pixel_ratio_multiplier\": 2.0, \"keyboard\": \"Ctrl+0 then 5 Ctrl+plus presses\"}",
+    "WCAG_referencia": "1.4.4",
+    "Evidencia": "accessibility/browser-zoom.json; captures/11-zoom-200.png",
+    "Metodo": "Evaluador mediante teclado/puntero real, DOM/AX y captura; sin lector de pantalla"
+  },
+  {
+    "ID": "MAN-07",
+    "Pagina_estado": "Contacto",
+    "Comprobacion": "Etiquetas y requisitos del formulario sin envío",
+    "Resultado": "OBSERVED",
+    "Observado": "[{\"name\": \"\", \"type\": \"text\", \"placeholder\": \"Tu nombre\", \"labels\": [], \"required\": false, \"ariaRequired\": null, \"ariaInvalid\": null, \"describedBy\": null, \"id\": \"\"}, {\"name\": \"\", \"type\": \"email\", \"placeholder\": \"correo@ejemplo.com\", \"labels\": [], \"required\": false, \"ariaRequired\": null, \"ariaInvalid\": null, \"describedBy\": null, \"id\": \"\"}, {\"name\": \"\", \"type\": \"textarea\", \"placeholder\": \"Escribe tu mensaje...\", \"labels\": [], \"required\": false, \"ariaRequired\": null, \"ariaInvalid\": null, \"describedBy\": null, \"id\": \"\"}]",
+    "WCAG_referencia": "1.3.1;3.3.2",
+    "Evidencia": "accessibility/contact-AX.json; captures/13-contact-form.png",
+    "Metodo": "Evaluador mediante teclado/puntero real, DOM/AX y captura; sin lector de pantalla"
+  },
+  {
+    "ID": "MAN-08",
+    "Pagina_estado": "Tres páginas",
+    "Comprobacion": "Encabezados y alternativas de imágenes",
+    "Resultado": "REVIEW_REQUIRED",
+    "Observado": "Jerarquías y atributos alt inventariados; revisar pertinencia semántica y decorativa por elemento; no se declara cobertura exhaustiva",
+    "WCAG_referencia": "1.1.1;1.3.1;2.4.6",
+    "Evidencia": "accessibility/interface-observations.json",
+    "Metodo": "Evaluador mediante teclado/puntero real, DOM/AX y captura; sin lector de pantalla"
+  },
+  {
+    "ID": "MAN-09",
+    "Pagina_estado": "Tres páginas",
+    "Comprobacion": "Contraste de texto y controles",
+    "Resultado": "REVIEW_REQUIRED",
+    "Observado": "Ver resultados color-contrast de axe y muestras de Lighthouse; gradients y estados necesitan valoración visual; no se asume todo contraste correcto",
+    "WCAG_referencia": "1.4.3;1.4.11",
+    "Evidencia": "accessibility/axe-*.json",
+    "Metodo": "Evaluador mediante teclado/puntero real, DOM/AX y captura; sin lector de pantalla"
+  },
+  {
+    "ID": "MAN-10",
+    "Pagina_estado": "Tres páginas",
+    "Comprobacion": "Lector de pantalla",
+    "Resultado": "NOT_EXECUTED",
+    "Observado": "No se utilizó lector de pantalla; AX tree no equivale a una prueba con tecnología asistiva",
+    "WCAG_referencia": "4.1.2;4.1.3",
+    "Evidencia": "accessibility/*-AX.json",
+    "Metodo": "Evaluador mediante teclado/puntero real, DOM/AX y captura; sin lector de pantalla"
+  },
+  {
+    "ID": "MAN-11",
+    "Pagina_estado": "Contacto desktop",
+    "Comprobacion": "Idioma principal declarado",
+    "Resultado": "ISSUE",
+    "Observado": "html lang=en mientras los encabezados y formulario son predominantemente españoles. axe valida presencia de lang pero no determina el idioma semántico del texto.",
+    "WCAG_referencia": "3.1.1",
+    "Evidencia": "accessibility/language-and-labels.json",
+    "Metodo": "Lectura del atributo real y contenido visible; sin lector de pantalla"
+  }
+]

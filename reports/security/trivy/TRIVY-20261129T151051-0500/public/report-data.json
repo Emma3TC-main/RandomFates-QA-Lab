@@ -1,0 +1,305 @@
+{
+  "run_id": "TRIVY-20261129T151051-0500",
+  "tool": "Aqua Security Trivy",
+  "version": "0.76.2",
+  "db": {
+    "Version": 2,
+    "NextUpdate": "2026-11-30T19:07:16.8329783Z",
+    "UpdatedAt": "2026-11-29T19:07:16.832978601Z",
+    "DownloadedAt": "2026-11-29T20:11:58.566164739Z"
+  },
+  "install": {
+    "run_id": "TRIVY-20261129T151051-0500",
+    "run_directory": "${RUN_DIR}",
+    "started_at": "2026-11-29T15:10:55.261414-05:00",
+    "version": "0.76.2",
+    "architecture": "x86_64",
+    "binary": "/home/emma3tc/.local/share/randomfates-tools/trivy/0.76.2/trivy",
+    "download_url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-64bit.tar.gz",
+    "checksums_url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_checksums.txt",
+    "archive_sha256": "bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf",
+    "checksum_match": true,
+    "binary_sha256": "6a972c69606c7b3ea4c6bdcc6fc9332ea9ad38381624310c1e85cc77345909f3",
+    "sudo_used": false,
+    "signature_verification": "SHA-256 compared with official release checksums over HTTPS; Sigstore signature not independently verified"
+  },
+  "scan_summaries": [
+    {
+      "scan": "backend-production",
+      "repository": "backend",
+      "scope": "PRODUCCION_SEGUN_LOCK",
+      "packages_analyzed": 208,
+      "vulnerability_occurrences": 61,
+      "unique_advisories": 61,
+      "vulnerable_package_versions": 11,
+      "without_fix": 0,
+      "severity": {
+        "CRITICAL": 1,
+        "HIGH": 13,
+        "MEDIUM": 42,
+        "LOW": 5,
+        "UNKNOWN": 0
+      },
+      "execution_exit_code": 0
+    },
+    {
+      "scan": "backend-production-development",
+      "repository": "backend",
+      "scope": "PRODUCCION_Y_DESARROLLO",
+      "packages_analyzed": 598,
+      "vulnerability_occurrences": 71,
+      "unique_advisories": 69,
+      "vulnerable_package_versions": 16,
+      "without_fix": 0,
+      "severity": {
+        "CRITICAL": 1,
+        "HIGH": 18,
+        "MEDIUM": 47,
+        "LOW": 5,
+        "UNKNOWN": 0
+      },
+      "execution_exit_code": 0
+    },
+    {
+      "scan": "frontend-production",
+      "repository": "frontend",
+      "scope": "PRODUCCION_SEGUN_LOCK",
+      "packages_analyzed": 1248,
+      "vulnerability_occurrences": 128,
+      "unique_advisories": 103,
+      "vulnerable_package_versions": 43,
+      "without_fix": 1,
+      "severity": {
+        "CRITICAL": 3,
+        "HIGH": 60,
+        "MEDIUM": 50,
+        "LOW": 15,
+        "UNKNOWN": 0
+      },
+      "execution_exit_code": 0
+    },
+    {
+      "scan": "frontend-production-development",
+      "repository": "frontend",
+      "scope": "PRODUCCION_Y_DESARROLLO",
+      "packages_analyzed": 1248,
+      "vulnerability_occurrences": 128,
+      "unique_advisories": 103,
+      "vulnerable_package_versions": 43,
+      "without_fix": 1,
+      "severity": {
+        "CRITICAL": 3,
+        "HIGH": 60,
+        "MEDIUM": 50,
+        "LOW": 15,
+        "UNKNOWN": 0
+      },
+      "execution_exit_code": 0
+    }
+  ],
+  "configuration": {
+    "recognized_files": 1,
+    "results": [
+      {
+        "target": "frontend/Dockerfile",
+        "type": "dockerfile",
+        "summary": {
+          "Successes": 25,
+          "Failures": 2
+        },
+        "failures": [
+          {
+            "ID": "DS-0002",
+            "Title": "Image user should not be 'root'",
+            "Severity": "HIGH",
+            "Status": "FAIL",
+            "Description": "Running containers with 'root' user can lead to a container escape situation. It is a best practice to run containers as non-root users, which can be done by adding a 'USER' statement to the Dockerfile.",
+            "Resolution": "Add 'USER <non root user name>' line to the Dockerfile",
+            "PrimaryURL": "https://avd.aquasec.com/misconfig/ds-0002"
+          },
+          {
+            "ID": "DS-0026",
+            "Title": "No HEALTHCHECK defined",
+            "Severity": "LOW",
+            "Status": "FAIL",
+            "Description": "You should add HEALTHCHECK instruction in your docker container images to perform the health check on running containers.",
+            "Resolution": "Add HEALTHCHECK instruction in Dockerfile",
+            "PrimaryURL": "https://avd.aquasec.com/misconfig/ds-0026"
+          }
+        ]
+      }
+    ],
+    "compose_blackbox": {
+      "status": "NOT_EVALUATED_UNSUPPORTED_TYPE",
+      "findings_reported": 0,
+      "reason": "Copia suministrada a Trivy, pero la detección reportó un único archivo: Dockerfile. La versión no incluyó un analizador Compose. Cero resultados no demuestra configuración segura."
+    },
+    "excluded_historical": [
+      "infra/i2/docker-compose.i2.yml",
+      "infra/i3/docker-compose.i3.yml"
+    ],
+    "secrets_scanner_enabled": false
+  },
+  "repositories": {
+    "backend": {
+      "path": "${LAB}/repos/randomfates-backend",
+      "commit": "48bf31ee32752bf9d6b7505928738b0c0cafc8aa",
+      "branch": "qa/lab-server",
+      "status_before": "",
+      "effective_lock": "package-lock.json",
+      "lockfileVersion": 3,
+      "input_sha256": {
+        "package.json": "82857383aa638f7609dc12444efe090b8191515d55ca5f0b2df048165fae33d1",
+        "package-lock.json": "31cb5a2a836c564d56fe6b258b49b084478e61ae09103403d82bcdf21d40eaa7"
+      }
+    },
+    "frontend": {
+      "path": "${LAB}/repos/random-fates-frontend",
+      "commit": "bd6e7931b03004384ae14fd6116dabe46f766d80",
+      "branch": "main",
+      "status_before": "",
+      "effective_lock": "package-lock.json",
+      "lockfileVersion": 3,
+      "input_sha256": {
+        "package.json": "a18d5512526ec41952a8e3a49474e3aaf3578662c5ca614e88f3d60615f0a319",
+        "package-lock.json": "a97956e8b8ba88fb1345d32b8ed99c6a0cd8d5e079d895e9f31ae2742cd3c2b9"
+      }
+    }
+  },
+  "relevant_findings": [
+    {
+      "scan": "backend-production",
+      "repositorio": "backend",
+      "alcance_solicitado": "PRODUCCION_SEGUN_LOCK",
+      "clasificacion_dependencia": "PRODUCCION_SEGUN_LOCK",
+      "CVE_advisory": "CVE-2026-90711",
+      "paquete": "proxy-addr",
+      "version_instalada_lock": "2.0.7",
+      "severidad_Trivy": "CRITICAL",
+      "versiones_corregidas_reportadas": "2.0.8",
+      "estado_advisory": "fixed",
+      "relacion": "indirect",
+      "ruta_desde_dependencia_produccion": "express@5.2.1 → proxy-addr@2.0.7",
+      "titulo": "proxy-addr: proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet",
+      "referencia_oficial": "https://github.com/jshttp/proxy-addr/security/advisories/GHSA-jqcg-44mw-7w3h",
+      "referencia_Trivy": "https://avd.aquasec.com/nvd/cve-2026-90711",
+      "aplicabilidad_conocida": "Versión afectada presente en el lock. El advisory exige una configuración concreta de trust proxy/subred IPv6; no se verificó esa precondición ni se probó suplantación de IP.",
+      "limitaciones": "SCA del lock; no ejecución, no análisis del bundle o imagen, no prueba de explotación; versión instalada significa resuelta en lock, no verificación node_modules."
+    },
+    {
+      "scan": "backend-production",
+      "repositorio": "backend",
+      "alcance_solicitado": "PRODUCCION_SEGUN_LOCK",
+      "clasificacion_dependencia": "PRODUCCION_SEGUN_LOCK",
+      "CVE_advisory": "CVE-2026-111181",
+      "paquete": "body-parser",
+      "version_instalada_lock": "2.2.2",
+      "severidad_Trivy": "HIGH",
+      "versiones_corregidas_reportadas": "2.4.0, 1.20.9",
+      "estado_advisory": "fixed",
+      "relacion": "indirect",
+      "ruta_desde_dependencia_produccion": "express@5.2.1 → body-parser@2.2.2",
+      "titulo": "body-parser: body-parser: Denial of Service via unhandled decompression stream error",
+      "referencia_oficial": "https://github.com/expressjs/body-parser/security/advisories/GHSA-27r3-jxmh-p828",
+      "referencia_Trivy": "https://avd.aquasec.com/nvd/cve-2026-111181",
+      "aplicabilidad_conocida": "Presencia transitiva confirmada mediante Express. El impacto depende del parser y de aceptar cuerpos comprimidos; no se enviaron payloads ni se demostró caída del proceso.",
+      "limitaciones": "SCA del lock; no ejecución, no análisis del bundle o imagen, no prueba de explotación; versión instalada significa resuelta en lock, no verificación node_modules."
+    },
+    {
+      "scan": "backend-production-development",
+      "repositorio": "backend",
+      "alcance_solicitado": "PRODUCCION_Y_DESARROLLO",
+      "clasificacion_dependencia": "DESARROLLO_ADICIONAL",
+      "CVE_advisory": "CVE-2026-102276",
+      "paquete": "brace-expansion",
+      "version_instalada_lock": "1.1.14",
+      "severidad_Trivy": "HIGH",
+      "versiones_corregidas_reportadas": "5.0.10, 3.0.7, 2.1.5, 1.1.19",
+      "estado_advisory": "fixed",
+      "relacion": "indirect",
+      "ruta_desde_dependencia_produccion": "",
+      "titulo": "brace-expansion: brace-expansion: Denial of Service via stack exhaustion from crafted brace patterns",
+      "referencia_oficial": "https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-6j4f-fj2g-mc7p",
+      "referencia_Trivy": "https://avd.aquasec.com/nvd/cve-2026-102276",
+      "aplicabilidad_conocida": "Solo apareció al incluir desarrollo. Riesgo a valorar para herramientas/CI y entradas no confiables; no equivale a exposición del servicio desplegado.",
+      "limitaciones": "SCA del lock; no ejecución, no análisis del bundle o imagen, no prueba de explotación; versión instalada significa resuelta en lock, no verificación node_modules."
+    },
+    {
+      "scan": "frontend-production",
+      "repositorio": "frontend",
+      "alcance_solicitado": "PRODUCCION_SEGUN_LOCK",
+      "clasificacion_dependencia": "PRODUCCION_SEGUN_LOCK",
+      "CVE_advisory": "CVE-2026-9277",
+      "paquete": "shell-quote",
+      "version_instalada_lock": "1.8.3",
+      "severidad_Trivy": "CRITICAL",
+      "versiones_corregidas_reportadas": "1.8.4",
+      "estado_advisory": "fixed",
+      "relacion": "indirect",
+      "ruta_desde_dependencia_produccion": "react-scripts@5.0.1 → react-dev-utils@12.0.1 → shell-quote@1.8.3",
+      "titulo": "shell-quote: shell-quote: Arbitrary code execution via command injection due to unescaped line terminators",
+      "referencia_oficial": "https://github.com/ljharb/shell-quote/security/advisories/GHSA-w7jw-789q-3m8p",
+      "referencia_Trivy": "https://avd.aquasec.com/nvd/cve-2026-9277",
+      "aplicabilidad_conocida": "En frontend llega por react-scripts → react-dev-utils. La inyección requiere objetos .op influenciables y pasar la salida a un shell; no se demostró alcanzabilidad de esa ruta.",
+      "limitaciones": "SCA del lock; no ejecución, no análisis del bundle o imagen, no prueba de explotación; versión instalada significa resuelta en lock, no verificación node_modules."
+    },
+    {
+      "scan": "frontend-production",
+      "repositorio": "frontend",
+      "alcance_solicitado": "PRODUCCION_SEGUN_LOCK",
+      "clasificacion_dependencia": "PRODUCCION_SEGUN_LOCK",
+      "CVE_advisory": "CVE-2026-54466",
+      "paquete": "websocket-driver",
+      "version_instalada_lock": "0.7.4",
+      "severidad_Trivy": "CRITICAL",
+      "versiones_corregidas_reportadas": "0.7.5",
+      "estado_advisory": "fixed",
+      "relacion": "indirect",
+      "ruta_desde_dependencia_produccion": "react-scripts@5.0.1 → webpack-dev-server@4.15.2 → sockjs@0.3.24 → websocket-driver@0.7.4",
+      "titulo": "websocket-driver is a WebSocket protocol handler with pluggable I/O. P ...",
+      "referencia_oficial": "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-xv26-6w52-cph6",
+      "referencia_Trivy": "https://avd.aquasec.com/nvd/cve-2026-54466",
+      "aplicabilidad_conocida": "Llega por react-scripts → webpack-dev-server → sockjs. El advisory trata encabezados de longitud del protocolo WebSocket antiguo; exposición/configuración no verificadas.",
+      "limitaciones": "SCA del lock; no ejecución, no análisis del bundle o imagen, no prueba de explotación; versión instalada significa resuelta en lock, no verificación node_modules."
+    },
+    {
+      "scan": "frontend-production",
+      "repositorio": "frontend",
+      "alcance_solicitado": "PRODUCCION_SEGUN_LOCK",
+      "clasificacion_dependencia": "PRODUCCION_SEGUN_LOCK",
+      "CVE_advisory": "CVE-2026-90711",
+      "paquete": "proxy-addr",
+      "version_instalada_lock": "2.0.7",
+      "severidad_Trivy": "CRITICAL",
+      "versiones_corregidas_reportadas": "2.0.8",
+      "estado_advisory": "fixed",
+      "relacion": "indirect",
+      "ruta_desde_dependencia_produccion": "react-scripts@5.0.1 → webpack-dev-server@4.15.2 → express@4.22.1 → proxy-addr@2.0.7",
+      "titulo": "proxy-addr: proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet",
+      "referencia_oficial": "https://github.com/jshttp/proxy-addr/security/advisories/GHSA-jqcg-44mw-7w3h",
+      "referencia_Trivy": "https://avd.aquasec.com/nvd/cve-2026-90711",
+      "aplicabilidad_conocida": "Versión afectada presente en el lock. El advisory exige una configuración concreta de trust proxy/subred IPv6; no se verificó esa precondición ni se probó suplantación de IP.",
+      "limitaciones": "SCA del lock; no ejecución, no análisis del bundle o imagen, no prueba de explotación; versión instalada significa resuelta en lock, no verificación node_modules."
+    }
+  ],
+  "repository_integrity": {
+    "backend": {
+      "commit": "48bf31ee32752bf9d6b7505928738b0c0cafc8aa",
+      "branch": "qa/lab-server",
+      "tracked_files_checked": 2242,
+      "changed_tracked_files": [],
+      "status_before": "",
+      "status_after": "",
+      "working_tree_clean": true
+    },
+    "frontend": {
+      "commit": "bd6e7931b03004384ae14fd6116dabe46f766d80",
+      "branch": "main",
+      "tracked_files_checked": 147,
+      "changed_tracked_files": [],
+      "status_before": "",
+      "status_after": "",
+      "working_tree_clean": true
+    }
+  }
+}

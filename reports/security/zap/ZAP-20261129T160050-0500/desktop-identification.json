@@ -1,0 +1,20 @@
+{
+  "install": "C:\\Program Files\\ZAP\\Zed Attack Proxy",
+  "originalHwnd": 788136,
+  "argsContainApiKey": false,
+  "originalPid": 15096,
+  "pid": 18380,
+  "proxy": "127.0.0.1:18080",
+  "window": {
+    "pid": 18380,
+    "hwnd": 67850,
+    "title": "Sesi\u00f3n sin Nombre - session - ZAP 2.16.0",
+    "class": "SunAwtFrame",
+    "rect": [
+      -8,
+      -8,
+      1928,
+      1048
+    ]
+  }
+}

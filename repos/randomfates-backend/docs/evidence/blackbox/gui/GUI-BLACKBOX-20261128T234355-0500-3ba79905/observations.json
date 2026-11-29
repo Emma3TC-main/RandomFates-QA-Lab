@@ -1,0 +1,651 @@
+{
+  "run_id": "GUI-BLACKBOX-20261128T234355-0500-3ba79905",
+  "kind": "NEW_DESKTOP_OBSERVATIONS",
+  "window": {
+    "pid": 18404,
+    "hwnd_decimal": 2163990,
+    "hwnd_hex": "0x210516",
+    "title": "Bruno",
+    "version": "4.4.0"
+  },
+  "original_bruno_pid": 18124,
+  "cases_executed": 9,
+  "pass": 9,
+  "fail": 0,
+  "blocked_final": 0,
+  "native_tests_pass": 30,
+  "native_assertions_pass": 27,
+  "native_checks_pass": 57,
+  "figures": 10,
+  "png_files": 12,
+  "target": "http://127.0.0.1:13001/v1",
+  "connectivity_check_http": 200,
+  "auth_records_without_secrets": [
+    {
+      "actor": "USER_A",
+      "started_at": "2026-11-28T23:52:30.389036-05:00",
+      "login_http": 200,
+      "verify_http": 200,
+      "me_http": 200,
+      "confirmed": true,
+      "role": "USER",
+      "active": true,
+      "confirmed_at": "2026-11-28T23:52:31.010390-05:00",
+      "mfa_source": "fresh login + OTP verification",
+      "mfa_window_seconds": null
+    },
+    {
+      "actor": "ADMIN",
+      "started_at": "2026-11-28T23:59:46.301186-05:00",
+      "login_http": 200,
+      "verify_http": 200,
+      "me_http": 200,
+      "confirmed": true,
+      "role": "ADMIN",
+      "active": true,
+      "confirmed_at": "2026-11-28T23:59:46.878365-05:00",
+      "mfa_source": "fresh login + OTP verification",
+      "mfa_window_seconds": 900
+    },
+    {
+      "actor": "ADMIN",
+      "started_at": "2026-11-29T00:01:09.261944-05:00",
+      "login_http": 200,
+      "verify_http": 200,
+      "me_http": 200,
+      "confirmed": true,
+      "role": "ADMIN",
+      "active": true,
+      "confirmed_at": "2026-11-29T00:01:09.840686-05:00",
+      "mfa_source": "fresh login + OTP verification",
+      "mfa_window_seconds": 900
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "BB-API-001",
+      "gui_id": "GUI-01",
+      "http": 200,
+      "status_label": "200 OK",
+      "duration": "11ms",
+      "tests_counts": {
+        "total": 4,
+        "passed": 4,
+        "failed": 0
+      },
+      "assertions_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "pass": 7,
+      "fail": 0,
+      "state": "PASS",
+      "method": "GET",
+      "endpoint": "/health",
+      "expected_http": 200,
+      "started_at": "",
+      "observed_at": "2026-11-28T23:56:02.845292-05:00",
+      "server_response_timestamp": "2026-11-29T04:55:09.149Z",
+      "resolved_base_url_visible": true,
+      "captures": [],
+      "capture_files": [
+        "capturas/GUI-01_BB-API-001_HEALTH_JSON.png",
+        "capturas/GUI-01_BB-API-001_HEALTH_TESTS.png"
+      ]
+    },
+    {
+      "tests": "Tests (3), Passed: 3, Failed: 0",
+      "assertions": "Assertions (3), Passed: 3, Failed: 0",
+      "pass": 6,
+      "fail": 0,
+      "http": 401,
+      "status_label": "401 Unauthorized",
+      "duration": "8ms",
+      "tests_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "assertions_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "case_id": "BB-API-002",
+      "gui_id": "GUI-02",
+      "started_at": "2026-11-28T23:59:34.032946-05:00",
+      "observed_at": "2026-11-28T23:59:35.751773-05:00",
+      "method": "GET",
+      "endpoint": "/auth/me",
+      "expected_http": 401,
+      "state": "PASS",
+      "resolved_base_url_visible": true,
+      "captures": [
+        {
+          "pid": 18404,
+          "hwnd": 2163990,
+          "title": "Bruno",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1048
+          ],
+          "size": [
+            1920,
+            1048
+          ],
+          "redaction_rectangles": 0,
+          "source": "Win32 desktop pixels, verified Bruno foreground"
+        }
+      ],
+      "capture_files": [
+        "capturas/GUI-02_BB-API-002_AUTH_401.png"
+      ]
+    },
+    {
+      "tests": "Tests (4), Passed: 4, Failed: 0",
+      "assertions": "Assertions (3), Passed: 3, Failed: 0",
+      "pass": 7,
+      "fail": 0,
+      "http": 200,
+      "status_label": "200 OK",
+      "duration": "30ms",
+      "tests_counts": {
+        "total": 4,
+        "passed": 4,
+        "failed": 0
+      },
+      "assertions_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "case_id": "BB-API-004",
+      "gui_id": "GUI-03",
+      "started_at": "2026-11-28T23:59:39.015785-05:00",
+      "observed_at": "2026-11-28T23:59:40.728050-05:00",
+      "method": "GET",
+      "endpoint": "/auth/me",
+      "expected_http": 200,
+      "state": "PASS",
+      "resolved_base_url_visible": true,
+      "captures": [
+        {
+          "pid": 18404,
+          "hwnd": 2163990,
+          "title": "Bruno",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1048
+          ],
+          "size": [
+            1920,
+            1048
+          ],
+          "redaction_rectangles": 0,
+          "source": "Win32 desktop pixels, verified Bruno foreground"
+        },
+        {
+          "pid": 18404,
+          "hwnd": 2163990,
+          "title": "Bruno",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1048
+          ],
+          "size": [
+            1920,
+            1048
+          ],
+          "redaction_rectangles": 4,
+          "source": "Win32 desktop pixels, verified Bruno foreground"
+        }
+      ],
+      "capture_files": [
+        "capturas/GUI-03_BB-API-004_USER_200.png",
+        "capturas/GUI-03_BB-API-004_USER_200_JSON.png"
+      ]
+    },
+    {
+      "tests": "Tests (3), Passed: 3, Failed: 0",
+      "assertions": "Assertions (3), Passed: 3, Failed: 0",
+      "pass": 6,
+      "fail": 0,
+      "http": 403,
+      "status_label": "403 Forbidden",
+      "duration": "9ms",
+      "tests_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "assertions_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "case_id": "BB-API-005",
+      "gui_id": "GUI-04",
+      "started_at": "2026-11-29T00:01:06.408254-05:00",
+      "observed_at": "2026-11-29T00:01:08.111481-05:00",
+      "method": "GET",
+      "endpoint": "/users",
+      "expected_http": 403,
+      "state": "PASS",
+      "resolved_base_url_visible": true,
+      "captures": [
+        {
+          "pid": 18404,
+          "hwnd": 2163990,
+          "title": "Bruno",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1048
+          ],
+          "size": [
+            1920,
+            1048
+          ],
+          "redaction_rectangles": 0,
+          "source": "Win32 desktop pixels, verified Bruno foreground"
+        }
+      ],
+      "capture_files": [
+        "capturas/GUI-04_BB-API-005_FORBIDDEN_403.png"
+      ]
+    },
+    {
+      "tests": "Tests (3), Passed: 3, Failed: 0",
+      "assertions": "Assertions (3), Passed: 3, Failed: 0",
+      "pass": 6,
+      "fail": 0,
+      "http": 400,
+      "status_label": "400 Bad Request",
+      "duration": "8ms",
+      "tests_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "assertions_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "case_id": "BB-API-006",
+      "gui_id": "GUI-05",
+      "started_at": "2026-11-29T00:01:12.641975-05:00",
+      "observed_at": "2026-11-29T00:01:14.354614-05:00",
+      "method": "GET",
+      "endpoint": "/users/:id",
+      "expected_http": 400,
+      "state": "PASS",
+      "resolved_base_url_visible": true,
+      "captures": [
+        {
+          "pid": 18404,
+          "hwnd": 2163990,
+          "title": "Bruno",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1048
+          ],
+          "size": [
+            1920,
+            1048
+          ],
+          "redaction_rectangles": 0,
+          "source": "Win32 desktop pixels, verified Bruno foreground"
+        }
+      ],
+      "capture_files": [
+        "capturas/GUI-05_BB-API-006_ADMIN_400.png"
+      ],
+      "admin_mfa_age_seconds": 2.831
+    },
+    {
+      "tests": "Tests (3), Passed: 3, Failed: 0",
+      "assertions": "Assertions (3), Passed: 3, Failed: 0",
+      "pass": 6,
+      "fail": 0,
+      "http": 403,
+      "status_label": "403 Forbidden",
+      "duration": "33ms",
+      "tests_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "assertions_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "case_id": "BB-API-011",
+      "gui_id": "GUI-06",
+      "started_at": "2026-11-29T00:01:17.149488-05:00",
+      "observed_at": "2026-11-29T00:01:18.867361-05:00",
+      "method": "GET",
+      "endpoint": "/raffles/:id",
+      "expected_http": 403,
+      "state": "PASS",
+      "resolved_base_url_visible": true,
+      "captures": [
+        {
+          "pid": 18404,
+          "hwnd": 2163990,
+          "title": "Bruno",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1048
+          ],
+          "size": [
+            1920,
+            1048
+          ],
+          "redaction_rectangles": 0,
+          "source": "Win32 desktop pixels, verified Bruno foreground"
+        }
+      ],
+      "capture_files": [
+        "capturas/GUI-06_BB-API-011_PROPIEDAD_403.png"
+      ]
+    },
+    {
+      "tests": "Tests (3), Passed: 3, Failed: 0",
+      "assertions": "Assertions (3), Passed: 3, Failed: 0",
+      "pass": 6,
+      "fail": 0,
+      "http": 403,
+      "status_label": "403 Forbidden",
+      "duration": "45ms",
+      "tests_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "assertions_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "case_id": "BB-API-014",
+      "gui_id": "GUI-07",
+      "started_at": "2026-11-29T00:01:21.705819-05:00",
+      "observed_at": "2026-11-29T00:01:23.418253-05:00",
+      "method": "GET",
+      "endpoint": "/executions/:id",
+      "expected_http": 403,
+      "state": "PASS",
+      "resolved_base_url_visible": true,
+      "captures": [
+        {
+          "pid": 18404,
+          "hwnd": 2163990,
+          "title": "Bruno",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1048
+          ],
+          "size": [
+            1920,
+            1048
+          ],
+          "redaction_rectangles": 0,
+          "source": "Win32 desktop pixels, verified Bruno foreground"
+        }
+      ],
+      "capture_files": [
+        "capturas/GUI-07_BB-API-014_EJECUCION_AJENA_403.png"
+      ]
+    },
+    {
+      "tests": "Tests (3), Passed: 3, Failed: 0",
+      "assertions": "Assertions (3), Passed: 3, Failed: 0",
+      "pass": 6,
+      "fail": 0,
+      "http": 404,
+      "status_label": "404 Not Found",
+      "duration": "17ms",
+      "tests_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "assertions_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "case_id": "BB-API-015",
+      "gui_id": "GUI-08",
+      "started_at": "2026-11-29T00:01:26.218572-05:00",
+      "observed_at": "2026-11-29T00:01:27.936300-05:00",
+      "method": "GET",
+      "endpoint": "/public/results/:verificationHash",
+      "expected_http": 404,
+      "state": "PASS",
+      "resolved_base_url_visible": true,
+      "captures": [
+        {
+          "pid": 18404,
+          "hwnd": 2163990,
+          "title": "Bruno",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1048
+          ],
+          "size": [
+            1920,
+            1048
+          ],
+          "redaction_rectangles": 0,
+          "source": "Win32 desktop pixels, verified Bruno foreground"
+        }
+      ],
+      "capture_files": [
+        "capturas/GUI-08_BB-API-015_PRIVACIDAD_404.png"
+      ]
+    },
+    {
+      "tests": "Tests (4), Passed: 4, Failed: 0",
+      "assertions": "Assertions (3), Passed: 3, Failed: 0",
+      "pass": 7,
+      "fail": 0,
+      "http": 200,
+      "status_label": "200 OK",
+      "duration": "49ms",
+      "tests_counts": {
+        "total": 4,
+        "passed": 4,
+        "failed": 0
+      },
+      "assertions_counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "case_id": "BB-API-016",
+      "gui_id": "GUI-09",
+      "started_at": "2026-11-28T23:59:57.915522-05:00",
+      "observed_at": "2026-11-28T23:59:59.626498-05:00",
+      "method": "GET",
+      "endpoint": "/billing/subscription",
+      "expected_http": 200,
+      "state": "PASS",
+      "resolved_base_url_visible": true,
+      "captures": [
+        {
+          "pid": 18404,
+          "hwnd": 2163990,
+          "title": "Bruno",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1048
+          ],
+          "size": [
+            1920,
+            1048
+          ],
+          "redaction_rectangles": 0,
+          "source": "Win32 desktop pixels, verified Bruno foreground"
+        }
+      ],
+      "capture_files": [
+        "capturas/GUI-09_BB-API-016_SUSCRIPCION_AUSENTE_200.png"
+      ]
+    }
+  ],
+  "png_metadata": [
+    {
+      "file": "capturas/GUI-00_COLECCION.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 173093,
+      "sha256": "02af764778a6a2e352decd2717a2f1f508ee9abf77dec49127743b7618efc4ab",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-01_BB-API-001_HEALTH_JSON.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 128863,
+      "sha256": "2ee2d784415e180a24dcbc76dabdfe5140e953dd83fe07f54c42a414da40613e",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-01_BB-API-001_HEALTH_TESTS.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 142986,
+      "sha256": "c9477f97c7cabc302172313ae7e17c059b5245f31f8341c0e188a664d0e459ae",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-02_BB-API-002_AUTH_401.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 144040,
+      "sha256": "b8f3872c55a1ac8f21940cf73fe365a73b9ebd26e57d175ddeda08dc6f3d7e74",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-03_BB-API-004_USER_200.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 148790,
+      "sha256": "aa3748d6b2577304f464143d0de1a0ae455c1808ae8f77db97c6224dcbeb539c",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-03_BB-API-004_USER_200_JSON.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 141261,
+      "sha256": "2e3d41198c9f0983e294276489b598e91df804d095c4e2a653fd804fd5f56358",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-04_BB-API-005_FORBIDDEN_403.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 149282,
+      "sha256": "2b218bdc7bd53327010f52bde439b5c85402caad4ecedad6f711605f9460ca20",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-05_BB-API-006_ADMIN_400.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 150793,
+      "sha256": "38e3e28780149ac0b36c366c625d4b1abd500d2dd28820a97721fc542e7a74f4",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-06_BB-API-011_PROPIEDAD_403.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 152029,
+      "sha256": "5454ac01b1815fca5a032e748f15f3f2123ab4c436876e051153d49fcf5b0a57",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-07_BB-API-014_EJECUCION_AJENA_403.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 153313,
+      "sha256": "1e2b6bfa05a3086e85337e820ecbb35cf6b7c62957633a62aa14edfa5058ac5e",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-08_BB-API-015_PRIVACIDAD_404.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 156062,
+      "sha256": "3c2bf660d90159e3284e183513d440ae30c0a3f7dcf15d2a390fa35fe54b725c",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    },
+    {
+      "file": "capturas/GUI-09_BB-API-016_SUSCRIPCION_AUSENTE_200.png",
+      "size": [
+        1920,
+        1048
+      ],
+      "bytes": 149138,
+      "sha256": "e6adae1af10a5c58bd3a92ffd0d8eebc6527343e2417dc5376a6e6d34b20d65a",
+      "opened_successfully": true,
+      "manually_visually_reviewed": true
+    }
+  ]
+}

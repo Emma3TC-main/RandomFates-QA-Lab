@@ -1,0 +1,230 @@
+{
+  "run_id": "RUN-20261128T225035-0500-2a6df7f9",
+  "started_at": "2026-11-28T22:50:35.8775632-05:00",
+  "finished_at": "2026-11-28T22:53:47.695349-05:00",
+  "timezone": "America/Lima",
+  "cli_version": "4.4.0",
+  "counts": {
+    "PASS": 3,
+    "BLOCKED": 14,
+    "NOT_EXECUTED": 8,
+    "FAIL": 0
+  },
+  "http_requests_executed": 3,
+  "assertions_passed": 9,
+  "assertions_failed": 0,
+  "tests_passed": 10,
+  "tests_failed": 0,
+  "functional_defects_observed": [],
+  "warnings": [
+    "CLI-WARN-001",
+    "CLI-REPORT-002"
+  ],
+  "yaml_integrity": {
+    "unchanged_at_run_start": 88,
+    "originals_match_baseline": 58,
+    "changed_yaml": []
+  },
+  "cases": [
+    {
+      "case_id": "BB-API-001",
+      "state": "PASS",
+      "http_observed": "200",
+      "cli_exit_code": "0",
+      "response_time_ms": "17",
+      "reason": ""
+    },
+    {
+      "case_id": "BB-API-002",
+      "state": "PASS",
+      "http_observed": "401",
+      "cli_exit_code": "0",
+      "response_time_ms": "25",
+      "reason": ""
+    },
+    {
+      "case_id": "BB-API-003",
+      "state": "PASS",
+      "http_observed": "401",
+      "cli_exit_code": "0",
+      "response_time_ms": "18",
+      "reason": ""
+    },
+    {
+      "case_id": "BB-API-004",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Faltan bbTokenUser vigente y bbUserId confirmado; no se suministraron credenciales a CLI."
+    },
+    {
+      "case_id": "BB-API-005",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Falta bbTokenUser y confirmación de rol USER activo."
+    },
+    {
+      "case_id": "BB-API-006",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Falta bbTokenAdmin de ADMIN activo con MFA reciente."
+    },
+    {
+      "case_id": "BB-API-007",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Falta bbTokenUser vigente; el caso necesita autenticación válida."
+    },
+    {
+      "case_id": "BB-API-008",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Falta bbTokenUser vigente y ratificar mínimo de página; no evaluar validación con un 401."
+    },
+    {
+      "case_id": "BB-API-009",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Falta bbTokenUser vigente y ratificar mínimo de tamaño; no evaluar validación con un 401."
+    },
+    {
+      "case_id": "BB-API-010",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Faltan bbTokenUser y bbMissingRaffleId válido confirmado inexistente."
+    },
+    {
+      "case_id": "BB-API-011",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Faltan bbTokenUser USER A y bbForeignRaffleId privado existente de USER B."
+    },
+    {
+      "case_id": "BB-API-012",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Faltan bbTokenUser, bbOwnRaffleId y confirmación de ausencia del texto de búsqueda."
+    },
+    {
+      "case_id": "BB-API-013",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Faltan bbTokenUser y bbOwnRaffleId propio existente."
+    },
+    {
+      "case_id": "BB-API-014",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Faltan bbTokenUser USER A y bbForeignExecutionId existente de USER B."
+    },
+    {
+      "case_id": "BB-API-015",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Falta bbPrivateResultHash existente y confirmación de isPublic=false; no inventar un hash."
+    },
+    {
+      "case_id": "BB-API-016",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Falta bbTokenUser y confirmación de que no tiene suscripción activa vigente."
+    },
+    {
+      "case_id": "BB-API-017",
+      "state": "BLOCKED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Falta bbTokenUser USER activo y confirmar segmento administrativo /ops."
+    },
+    {
+      "case_id": "BB-API-018",
+      "state": "NOT_EXECUTED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Excluido expresamente de esta corrida: requiere QA aislado y autorización separada; no se intentó ejecutar."
+    },
+    {
+      "case_id": "BB-API-019",
+      "state": "NOT_EXECUTED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Excluido expresamente de esta corrida: requiere QA aislado y autorización separada; no se intentó ejecutar."
+    },
+    {
+      "case_id": "BB-API-020",
+      "state": "NOT_EXECUTED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Excluido expresamente de esta corrida: requiere QA aislado y autorización separada; no se intentó ejecutar."
+    },
+    {
+      "case_id": "BB-API-021",
+      "state": "NOT_EXECUTED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Excluido expresamente de esta corrida: requiere QA aislado y autorización separada; no se intentó ejecutar."
+    },
+    {
+      "case_id": "BB-API-022",
+      "state": "NOT_EXECUTED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Excluido expresamente de esta corrida: requiere QA aislado y autorización separada; no se intentó ejecutar."
+    },
+    {
+      "case_id": "BB-API-023",
+      "state": "NOT_EXECUTED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Excluido expresamente de esta corrida: requiere QA aislado y autorización separada; no se intentó ejecutar."
+    },
+    {
+      "case_id": "BB-API-024",
+      "state": "NOT_EXECUTED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Excluido expresamente de esta corrida: requiere QA aislado y autorización separada; no se intentó ejecutar."
+    },
+    {
+      "case_id": "BB-API-025",
+      "state": "NOT_EXECUTED",
+      "http_observed": null,
+      "cli_exit_code": null,
+      "response_time_ms": null,
+      "reason": "Excluido expresamente de esta corrida: requiere QA aislado y autorización separada; no se intentó ejecutar."
+    }
+  ]
+}

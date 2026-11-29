@@ -1,0 +1,14 @@
+{
+  "downloaded_only_sanitized_remote_public": true,
+  "transfer_checksums_verified": 60,
+  "source_env_copied": false,
+  "secret_scanner_disabled": true,
+  "known_fixture_secrets_accessed": false,
+  "raw_config_code_omitted_from_shared_copy": true,
+  "PNG_count": 8,
+  "PNG_opened_and_visually_reviewed": 8,
+  "PNG_modified_pixels": false,
+  "JWT_shape_detected_in_public_text": false,
+  "note": "Public advisories, package identities and repository commits are evidence, not user authentication secrets.",
+  "temporary_directory_cleanup": "partial; see cleanup.json"
+}

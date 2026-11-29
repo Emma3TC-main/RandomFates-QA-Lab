@@ -1,0 +1,13 @@
+run_id=2026-11-27-i2-remediation-r2-02
+runner_exit=0
+integration_jest_exit=0
+formal_jest_exit=0
+openapi_exit=0
+negative_checker_exit=0
+preparation_result=PASS
+integration_result=PASS
+functional_result=PASS
+coverage_gate=PASS
+cleanup_result=PASS
+input_integrity_result=PASS
+pipeline_result=PASS

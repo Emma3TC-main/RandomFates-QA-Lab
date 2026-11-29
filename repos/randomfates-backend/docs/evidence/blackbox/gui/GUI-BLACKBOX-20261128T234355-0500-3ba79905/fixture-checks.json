@@ -1,0 +1,10 @@
+{
+  "source": "private laboratory manifest and Bruno variables, both mode 0600",
+  "distinct_accounts": true,
+  "expected_roles_match": true,
+  "foreign_owner_and_privacy_match": true,
+  "execution_result_links_match": true,
+  "variable_names_match": true,
+  "private_values_archived": false,
+  "user_b_authenticated_in_this_run": false
+}

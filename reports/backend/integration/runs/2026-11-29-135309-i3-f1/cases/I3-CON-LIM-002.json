@@ -1,0 +1,54 @@
+{
+  "caseId": "I3-CON-LIM-002",
+  "type": "AP",
+  "initial": {
+    "activeParticipants": 24
+  },
+  "requests": [
+    {
+      "status": 201,
+      "body": {
+        "success": true,
+        "message": "Participante registrado",
+        "data": {
+          "id": "0aae1b37-b50a-4722-a988-1848165097b9",
+          "raffleId": "84c64608-464f-46dd-aa4f-e11ad33ceb55",
+          "fullName": "Limit A",
+          "identifier": "LIMIT-A",
+          "email": null,
+          "source": "MANUAL",
+          "metadata": {},
+          "createdAt": "2026-11-29T18:53:37.513Z",
+          "updatedAt": "2026-11-29T18:53:37.513Z",
+          "deletedAt": null
+        }
+      }
+    },
+    {
+      "status": 201,
+      "body": {
+        "success": true,
+        "message": "Participante registrado",
+        "data": {
+          "id": "e389758d-e15e-4c63-9e72-db08b52151d5",
+          "raffleId": "84c64608-464f-46dd-aa4f-e11ad33ceb55",
+          "fullName": "Limit B",
+          "identifier": "LIMIT-B",
+          "email": null,
+          "source": "MANUAL",
+          "metadata": {},
+          "createdAt": "2026-11-29T18:53:37.513Z",
+          "updatedAt": "2026-11-29T18:53:37.513Z",
+          "deletedAt": null
+        }
+      }
+    }
+  ],
+  "final": {
+    "activeParticipants": 26
+  },
+  "invariants": {
+    "maximumTwentyFive": false
+  },
+  "verdict": "FAIL"
+}

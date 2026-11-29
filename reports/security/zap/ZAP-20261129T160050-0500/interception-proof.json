@@ -1,0 +1,8 @@
+{
+  "frontend_message_id": "5",
+  "api_health_message_id": "12",
+  "source": "ZAP core messages from actual browser proxy traffic",
+  "proxy": "127.0.0.1:18080",
+  "frontend_API_origin": "http://127.0.0.1:13001",
+  "global_windows_proxy_modified": false
+}

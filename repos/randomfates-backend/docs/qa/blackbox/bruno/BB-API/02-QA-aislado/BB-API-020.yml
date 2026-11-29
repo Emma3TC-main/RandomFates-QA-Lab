@@ -1,0 +1,132 @@
+info:
+  name: BB-API-020 - Crear sorteo sin título
+  type: http
+  seq: 20
+  tags:
+  - BB-API
+  - Raffles
+  - QA_ISOLATED
+http:
+  method: POST
+  url: '{{baseUrl}}/raffles'
+  auth:
+    type: bearer
+    token: '{{bbTokenUser}}'
+  headers:
+  - name: Content-Type
+    value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "description": "BB-API-020",
+        "type": "ROULETTE",
+        "configuration": {
+          "winnersCount": 1,
+          "allowDuplicates": false
+        },
+        "isPublic": false
+      }
+runtime:
+  scripts:
+  - type: before-request
+    code: |-
+      function block(message) {
+        bru.runner.skipRequest();
+        throw new Error(message);
+      }
+      const caseId = "BB-API-020";
+      if (bru.getEnvVar("bbRunCase") !== caseId) {
+        block(caseId + ": NOT_EXECUTED; habilitar este ID expresamente en bbRunCase.");
+      }
+      const target = bru.interpolate("{{baseUrl}}").replace(/\/$/, "");
+      if (!/^https?:\/\/[^\s]+\/v1$/.test(target) || target.indexOf("{{") !== -1) {
+        block(caseId + ": configurar baseUrl HTTP(S) terminada en /v1.");
+      }
+      const approvedQaUrl = String(bru.getEnvVar("bbQaBaseUrl") || "").replace(/\/$/, "");
+      if (bru.getEnvVar("bbTargetClass") !== "QA_ISOLATED" ||
+          bru.getEnvVar("bbAllowWrites") !== "AUTHORIZED_QA_ONLY" ||
+          !approvedQaUrl || approvedQaUrl !== target ||
+          /^https?:\/\/(127\.0\.0\.1|localhost|\[::1\]):13000(?:\/|$)/i.test(target)) {
+        block(caseId + ": bloqueado; requiere QA aislado autorizado fuera del túnel actual.");
+      }
+      const required = ["bbTokenUser"];
+      required.forEach(function (name) {
+        const value = bru.getEnvVar(name);
+        if (typeof value !== "string" || !value.trim() || value.indexOf("{{") !== -1) {
+          block(caseId + ": falta variable " + name + "; NOT_EXECUTED.");
+        }
+      });
+  - type: tests
+    code: |-
+      test("BB-API-020 | HTTP 400", function () {
+        expect(res.getStatus()).to.equal(400);
+      });
+      const body = res.getBody();
+      test("BB-API-020 | JSON y sobre de respuesta", function () {
+        expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+        expect(body).to.be.an("object");
+        expect(body.success).to.equal(false);
+        expect(body.message).to.be.a("string");
+      });
+      test("BB-API-020 | Error funcional estructurado", function () {
+        expect(body.error).to.be.an("object");
+        expect(body.error.code).to.be.a("string").and.not.empty;
+        expect(body).not.to.have.property("stack");
+        expect(body.error).not.to.have.property("stack");
+      });
+  assertions:
+  - expression: res.status
+    operator: eq
+    value: '400'
+    description: BB-API-020 HTTP esperado
+  - expression: res.body.success
+    operator: isFalsy
+    description: BB-API-020 éxito/error; Tests exige booleano exacto
+  - expression: res.body.message
+    operator: isString
+    description: BB-API-020 mensaje estructurado
+settings:
+  encodeUrl: true
+  timeout: 15000
+  followRedirects: false
+  maxRedirects: 0
+  forwardAuthorizationHeader: false
+docs: |
+  # BB-API-020 — Crear sorteo sin título
+
+  Estado: NOT_EXECUTED. Fecha de diseño: 2026-11-28.
+
+  - Módulo: Raffles
+  - Método y endpoint: POST /raffles
+  - Objetivo funcional: Rechazar sorteo que omite title con los demás datos válidos.
+  - Técnica: Campos obligatorios: omisión única
+  - Datos de entrada: {"auth": "user", "params": [], "body": {"description": "BB-API-020", "type": "ROULETTE", "configuration": {"winnersCount": 1, "allowDuplicates": false}, "isPublic": false}}
+  - Resultado esperado: HTTP 400; JSON; success=false; error.code no vacío.
+  - Precondiciones: QA aislado; USER con entitlement y cupo para crear; no aceptar 403 como validación de title.
+  - Habilitación: bbRunCase=BB-API-020. Además QA_ISOLATED, bbQaBaseUrl coincidente y bbAllowWrites=AUTHORIZED_QA_ONLY.
+  - Requisito asociado: REQ-BB-RAFFLES-02 (identificador de consultoría derivado/propuesto; no es un ID oficial del proyecto).
+  - Oráculo: Contrato importado: documentación funcional y códigos de ejemplo; pendiente de ratificación del responsable.
+  - Evidencia por recoger: BB-API-020_<fecha-hora>_<PASS-FAIL>_01.png; método, URL sin secretos, status, JSON anonimizado, Assertions y Tests; reporte saneado si se autoriza.
+  - Archivo: BB-API/02-QA-aislado/BB-API-020.yml
+
+  Aserciones declarativas: res.status eq 400; res.body.success isFalsy; message isString. Tests exige success booleano exacto, tipo JSON, sobre de respuesta, error cuando corresponde y reglas funcionales del caso. No hay aceptación de 500 ni de defectos conocidos.
+
+  ```javascript
+  test("BB-API-020 | HTTP 400", function () {
+    expect(res.getStatus()).to.equal(400);
+  });
+  const body = res.getBody();
+  test("BB-API-020 | JSON y sobre de respuesta", function () {
+    expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+    expect(body).to.be.an("object");
+    expect(body.success).to.equal(false);
+    expect(body.message).to.be.a("string");
+  });
+  test("BB-API-020 | Error funcional estructurado", function () {
+    expect(body.error).to.be.an("object");
+    expect(body.error.code).to.be.a("string").and.not.empty;
+    expect(body).not.to.have.property("stack");
+    expect(body.error).not.to.have.property("stack");
+  });
+  ```

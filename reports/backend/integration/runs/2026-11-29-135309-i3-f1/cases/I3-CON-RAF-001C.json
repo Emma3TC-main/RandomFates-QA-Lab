@@ -1,0 +1,132 @@
+{
+  "caseId": "I3-CON-RAF-001C",
+  "type": "AP/CAR",
+  "initial": {
+    "raffle": {
+      "id": "b0c27543-dfd0-4f3e-987a-72e72ee178ea",
+      "state": "DRAFT",
+      "metrics": {
+        "executions": 0,
+        "participants": 0
+      },
+      "publicTokenDigest": null
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": []
+  },
+  "requests": {
+    "publish": {
+      "status": 200,
+      "body": {
+        "success": true,
+        "message": "Sorteo publicado y listo para ejecución",
+        "data": {
+          "id": "b0c27543-dfd0-4f3e-987a-72e72ee178ea",
+          "userId": "e9b9e430-edcf-48c9-8066-5170d543d83f",
+          "title": "I3 publish-cancel",
+          "description": null,
+          "type": "RANDOM_PICKER",
+          "state": "ACTIVE",
+          "configuration": {},
+          "metrics": {
+            "prizes": 2,
+            "participants": 3
+          },
+          "publicToken": "<redacted:sha256:65f5d988c7405c3df1cdb10f44756d951479b7d9571d14960a299185002c35d0>",
+          "isPublic": true,
+          "createdAt": "2026-11-29T18:53:35.638Z",
+          "updatedAt": "2026-11-29T18:53:35.761Z",
+          "deletedAt": null,
+          "prizes": [
+            {
+              "id": "c2fe9660-8bb1-4608-b84c-c0edc7614d6f",
+              "raffleId": "b0c27543-dfd0-4f3e-987a-72e72ee178ea",
+              "name": "publish-cancel-prize-1",
+              "description": null,
+              "quantity": 1,
+              "createdAt": "2026-11-29T18:53:35.714Z"
+            },
+            {
+              "id": "2fa1022f-e757-4165-bdad-934950a916c3",
+              "raffleId": "b0c27543-dfd0-4f3e-987a-72e72ee178ea",
+              "name": "publish-cancel-prize-2",
+              "description": null,
+              "quantity": 1,
+              "createdAt": "2026-11-29T18:53:35.724Z"
+            }
+          ],
+          "_count": {
+            "participants": 3,
+            "executions": 0
+          }
+        }
+      }
+    },
+    "cancel": {
+      "status": 200,
+      "body": {
+        "success": true,
+        "message": "Sorteo cancelado",
+        "data": {
+          "id": "b0c27543-dfd0-4f3e-987a-72e72ee178ea",
+          "userId": "e9b9e430-edcf-48c9-8066-5170d543d83f",
+          "title": "I3 publish-cancel",
+          "description": null,
+          "type": "RANDOM_PICKER",
+          "state": "CANCELLED",
+          "configuration": {},
+          "metrics": {
+            "executions": 0,
+            "participants": 0
+          },
+          "publicToken": null,
+          "isPublic": false,
+          "createdAt": "2026-11-29T18:53:35.638Z",
+          "updatedAt": "2026-11-29T18:53:35.757Z",
+          "deletedAt": null,
+          "prizes": [
+            {
+              "id": "c2fe9660-8bb1-4608-b84c-c0edc7614d6f",
+              "raffleId": "b0c27543-dfd0-4f3e-987a-72e72ee178ea",
+              "name": "publish-cancel-prize-1",
+              "description": null,
+              "quantity": 1,
+              "createdAt": "2026-11-29T18:53:35.714Z"
+            },
+            {
+              "id": "2fa1022f-e757-4165-bdad-934950a916c3",
+              "raffleId": "b0c27543-dfd0-4f3e-987a-72e72ee178ea",
+              "name": "publish-cancel-prize-2",
+              "description": null,
+              "quantity": 1,
+              "createdAt": "2026-11-29T18:53:35.724Z"
+            }
+          ],
+          "_count": {
+            "participants": 3,
+            "executions": 0
+          }
+        }
+      }
+    }
+  },
+  "final": {
+    "raffle": {
+      "id": "b0c27543-dfd0-4f3e-987a-72e72ee178ea",
+      "state": "ACTIVE",
+      "metrics": {
+        "prizes": 2,
+        "participants": 3
+      },
+      "publicTokenDigest": "<redacted:sha256:ebd7289d673ec5034613a5134439b10928e87653bda7e01d9bb3f5d2c2259101>"
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": []
+  },
+  "invariants": {
+    "notTwoContradictorySuccesses": false
+  },
+  "verdict": "FAIL"
+}

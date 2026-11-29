@@ -1,0 +1,108 @@
+info:
+  name: BB-API-001 - Health público
+  type: http
+  seq: 1
+  tags:
+  - BB-API
+  - Health
+  - READ_ONLY
+http:
+  method: GET
+  url: '{{baseUrl}}/health'
+  auth:
+    type: none
+runtime:
+  scripts:
+  - type: before-request
+    code: |-
+      function block(message) {
+        bru.runner.skipRequest();
+        throw new Error(message);
+      }
+      const caseId = "BB-API-001";
+      if (bru.getEnvVar("bbRunCase") !== caseId) {
+        block(caseId + ": NOT_EXECUTED; habilitar este ID expresamente en bbRunCase.");
+      }
+      const target = bru.interpolate("{{baseUrl}}").replace(/\/$/, "");
+      if (!/^https?:\/\/[^\s]+\/v1$/.test(target) || target.indexOf("{{") !== -1) {
+        block(caseId + ": configurar baseUrl HTTP(S) terminada en /v1.");
+      }
+  - type: tests
+    code: |-
+      test("BB-API-001 | HTTP 200", function () {
+        expect(res.getStatus()).to.equal(200);
+      });
+      const body = res.getBody();
+      test("BB-API-001 | JSON y sobre de respuesta", function () {
+        expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+        expect(body).to.be.an("object");
+        expect(body.success).to.equal(true);
+        expect(body.message).to.be.a("string");
+      });
+      test("BB-API-001 | Campo data presente", function () {
+        expect(body).to.have.property("data");
+      });
+      test("Estado y timestamp presentes", function () {
+        expect(body.data).to.be.an("object");
+        expect(body.data.status).to.be.a("string").and.not.empty;
+        expect(body.data.timestamp).to.be.a("string").and.not.empty;
+        expect(Number.isNaN(Date.parse(body.data.timestamp))).to.equal(false);
+      });
+  assertions:
+  - expression: res.status
+    operator: eq
+    value: '200'
+    description: BB-API-001 HTTP esperado
+  - expression: res.body.success
+    operator: isTruthy
+    description: BB-API-001 éxito/error; Tests exige booleano exacto
+  - expression: res.body.message
+    operator: isString
+    description: BB-API-001 mensaje estructurado
+settings:
+  encodeUrl: true
+  timeout: 15000
+  followRedirects: false
+  maxRedirects: 0
+  forwardAuthorizationHeader: false
+docs: |
+  # BB-API-001 — Health público
+
+  Estado: NOT_EXECUTED. Fecha de diseño: 2026-11-28.
+
+  - Módulo: Health
+  - Método y endpoint: GET /health
+  - Objetivo funcional: Confirmar disponibilidad HTTP pública y respuesta JSON.
+  - Técnica: Partición válida
+  - Datos de entrada: {"auth": "none", "params": [], "body": null}
+  - Resultado esperado: HTTP 200; JSON; success=true; data presente. Comprobaciones funcionales adicionales en Tests.
+  - Precondiciones: Túnel activo; no necesita sesión.
+  - Habilitación: bbRunCase=BB-API-001. Entorno de lectura autorizado.
+  - Requisito asociado: REQ-BB-HEALTH-01 (identificador de consultoría derivado/propuesto; no es un ID oficial del proyecto).
+  - Oráculo: Contrato importado: documentación funcional y códigos de ejemplo; pendiente de ratificación del responsable.
+  - Evidencia por recoger: BB-API-001_<fecha-hora>_<PASS-FAIL>_01.png; método, URL sin secretos, status, JSON anonimizado, Assertions y Tests; reporte saneado si se autoriza.
+  - Archivo: BB-API/01-Lectura/BB-API-001.yml
+
+  Aserciones declarativas: res.status eq 200; res.body.success isTruthy; message isString. Tests exige success booleano exacto, tipo JSON, sobre de respuesta, error cuando corresponde y reglas funcionales del caso. No hay aceptación de 500 ni de defectos conocidos.
+
+  ```javascript
+  test("BB-API-001 | HTTP 200", function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+  const body = res.getBody();
+  test("BB-API-001 | JSON y sobre de respuesta", function () {
+    expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+    expect(body).to.be.an("object");
+    expect(body.success).to.equal(true);
+    expect(body.message).to.be.a("string");
+  });
+  test("BB-API-001 | Campo data presente", function () {
+    expect(body).to.have.property("data");
+  });
+  test("Estado y timestamp presentes", function () {
+    expect(body.data).to.be.an("object");
+    expect(body.data.status).to.be.a("string").and.not.empty;
+    expect(body.data.timestamp).to.be.a("string").and.not.empty;
+    expect(Number.isNaN(Date.parse(body.data.timestamp))).to.equal(false);
+  });
+  ```

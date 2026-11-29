@@ -1,0 +1,15 @@
+NODE_ENV=test
+API_PREFIX=/v1
+ADMIN_API_SEGMENT=/ops
+CORS_ORIGIN=http://localhost:5173
+DATABASE_HOST=127.0.0.1
+DATABASE_PORT=55432
+DATABASE_NAME=randomfates_i2_test
+DATABASE_USER=randomfates_i2
+PAYPAL_MODE=sandbox
+PAYPAL_ENABLE_MOCK=true
+FORCE_REAL_EMAIL_IN_DEV=false
+JWT_SECRET=[generated-local-redacted]
+OTP_PEPPER=[generated-local-redacted]
+I2_POSTGRES_PASSWORD=[generated-local-redacted]
+

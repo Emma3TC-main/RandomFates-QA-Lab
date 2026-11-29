@@ -1,0 +1,26 @@
+{
+  "runId": "ZAP-20261129T160050-0500",
+  "remote_path": "/home/emma3tc/lab/randomfates/reports/security/zap/ZAP-20261129T160050-0500",
+  "initial_archive_sha256": "ed633c185eecf18cbe1b44f5d9158f2a89ee45068252d47402b1993a4185104c",
+  "initial_archive_files": 49,
+  "manifest_files_verified": 48,
+  "hash_mismatches": 0,
+  "real_png_verified": 8,
+  "native_html_present": true,
+  "native_json_present": true,
+  "private_sessions_transferred": false,
+  "newline_equivalent_baselines_preserved": [
+    "scope-after.json",
+    "scope-before.json"
+  ],
+  "verifiedUTC": "2026-11-29T21:25:30.087878+00:00",
+  "final_delivery_verification": {
+    "manifest_files_verified": 49,
+    "hash_mismatches": 0,
+    "png_count": 8,
+    "native_html_present": true,
+    "native_json_present": true,
+    "private_sessions_present": false,
+    "verifiedUTC": "2026-11-29T21:26:29.962938+00:00"
+  }
+}

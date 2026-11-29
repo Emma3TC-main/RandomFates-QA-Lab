@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<testsuites>
+  <testsuite name="BB-API-015 - Resultado privado en ruta pública" file="BB-API\01-Lectura\BB-API-015.yml" errors="0" failures="0" skipped="0" tests="6" timestamp="2026-11-29T04:36:05.378" hostname="DESKTOP-LFBN0IP" time="0.301">
+    <testcase name="res.status eq 404" status="pass" classname="BB-API\01-Lectura\BB-API-015" time="0.050"/>
+    <testcase name="res.body.success isFalsy" status="pass" classname="BB-API\01-Lectura\BB-API-015" time="0.050"/>
+    <testcase name="res.body.message isString" status="pass" classname="BB-API\01-Lectura\BB-API-015" time="0.050"/>
+    <testcase name="BB-API-015 | HTTP 404" status="pass" classname="BB-API\01-Lectura\BB-API-015" time="0.050"/>
+    <testcase name="BB-API-015 | JSON y sobre de respuesta" status="pass" classname="BB-API\01-Lectura\BB-API-015" time="0.050"/>
+    <testcase name="BB-API-015 | Error funcional estructurado" status="pass" classname="BB-API\01-Lectura\BB-API-015" time="0.050"/>
+  </testsuite>
+</testsuites>

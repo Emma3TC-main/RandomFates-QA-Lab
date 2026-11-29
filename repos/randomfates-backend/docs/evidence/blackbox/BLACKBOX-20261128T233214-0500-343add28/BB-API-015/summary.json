@@ -1,0 +1,60 @@
+{
+  "case_id": "BB-API-015",
+  "state": "PASS",
+  "http_expected": 404,
+  "http_observed": 404,
+  "reason": "",
+  "attempted": true,
+  "started_at": "2026-11-28T23:36:02.609366-05:00",
+  "cli_exit_code": 0,
+  "response_time_ms": 38,
+  "assertions": [
+    {
+      "uid": "-zHSbSGzEACJPwiE8qFz9",
+      "lhsExpr": "res.status",
+      "rhsExpr": "eq 404",
+      "rhsOperand": "404",
+      "operator": "eq",
+      "status": "pass"
+    },
+    {
+      "uid": "wA07IkdFd_5UfDBkUy03T",
+      "lhsExpr": "res.body.success",
+      "rhsExpr": "isFalsy",
+      "rhsOperand": "",
+      "operator": "isFalsy",
+      "status": "pass"
+    },
+    {
+      "uid": "e-FQ6d3kKcBgHl-Lw5Qdo",
+      "lhsExpr": "res.body.message",
+      "rhsExpr": "isString",
+      "rhsOperand": "",
+      "operator": "isString",
+      "status": "pass"
+    }
+  ],
+  "tests": [
+    {
+      "description": "BB-API-015 | HTTP 404",
+      "status": "pass",
+      "uid": "9EAS2JyrDXnCWQY3IU2rO"
+    },
+    {
+      "description": "BB-API-015 | JSON y sobre de respuesta",
+      "status": "pass",
+      "uid": "GUtYZRujKl_bPLFNFyhlH"
+    },
+    {
+      "description": "BB-API-015 | Error funcional estructurado",
+      "status": "pass",
+      "uid": "9L9jxK0hPoLhAYZQYymX0"
+    }
+  ],
+  "reports": {
+    "json": "BB-API-015/results.json",
+    "junit": "BB-API-015/results.xml",
+    "html": "BB-API-015/results.html"
+  },
+  "finished_at": "2026-11-28T23:36:05.433808-05:00"
+}

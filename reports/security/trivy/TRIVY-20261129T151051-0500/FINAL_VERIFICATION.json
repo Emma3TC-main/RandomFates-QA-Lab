@@ -1,0 +1,24 @@
+{
+  "run_id": "TRIVY-20261129T151051-0500",
+  "completed_at": "2026-11-29T15:24:35.120118-05:00",
+  "sanitized_archive_sha256": "7cb4cd583baf2dbac9587a0f1995baf6af777ccdaa426cd3f795888c63890ff9",
+  "shared_checksums_verified": 81,
+  "original_raw_json_preserved": 5,
+  "PNG_received": 8,
+  "repositories_final": {
+    "backend": {
+      "commit": "48bf31ee32752bf9d6b7505928738b0c0cafc8aa",
+      "clean": true,
+      "tracked_files_verified": 2242,
+      "modified": []
+    },
+    "frontend": {
+      "commit": "bd6e7931b03004384ae14fd6116dabe46f766d80",
+      "clean": true,
+      "tracked_files_verified": 147,
+      "modified": []
+    }
+  },
+  "active_API_scans": 0,
+  "local_private_profile_cleanup": "partial; Windows LOCK denied deletion; contains no task credentials; see public/cleanup.json"
+}

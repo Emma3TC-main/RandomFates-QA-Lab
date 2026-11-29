@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="RandomFates backend I1-A remediation unit tests" tests="57" failures="0" errors="0" time="19.079">
+  <testsuite name="Random Engine — I1-RNG" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:37:55" time="5.446" tests="21">
+    <testcase classname="Random Engine — I1-RNG I1-RNG-001 [PA/P0] genera una semilla criptográfica coherente" name="Random Engine — I1-RNG I1-RNG-001 [PA/P0] genera una semilla criptográfica coherente" time="0.005">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-002 [PA/P0] usa exactamente 32 bytes y produce el vector controlado" name="Random Engine — I1-RNG I1-RNG-002 [PA/P0] usa exactamente 32 bytes y produce el vector controlado" time="0.004">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-003 [PA/P0] repite ganadores, premios, posiciones y proofs" name="Random Engine — I1-RNG I1-RNG-003 [PA/P0] repite ganadores, premios, posiciones y proofs" time="0.014">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-004 [PA/P0] canonicaliza el orden de participantes" name="Random Engine — I1-RNG I1-RNG-004 [PA/P0] canonicaliza el orden de participantes" time="0.002">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-005 [PA/P0] entrega la cardinalidad solicitada por premios" name="Random Engine — I1-RNG I1-RNG-005 [PA/P0] entrega la cardinalidad solicitada por premios" time="0.002">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-006 [PA/P0] limita ganadores al pool disponible" name="Random Engine — I1-RNG I1-RNG-006 [PA/P0] limita ganadores al pool disponible" time="0.001">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-007 [PA/P0] devuelve vacío para participantes vacíos" name="Random Engine — I1-RNG I1-RNG-007 [PA/P0] devuelve vacío para participantes vacíos" time="0.001">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-008 [PM/P1] conserva los fallbacks omitido, dos y cero" name="Random Engine — I1-RNG I1-RNG-008 [PM/P1] conserva los fallbacks omitido, dos y cero" time="0.002">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-009 [PA/P0] excluye un ganador reciente cuando hay elegibles" name="Random Engine — I1-RNG I1-RNG-009 [PA/P0] excluye un ganador reciente cuando hay elegibles" time="0.002">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-010 [PC/P0] caracteriza el fallback actual al pool total" name="Random Engine — I1-RNG I1-RNG-010 [PC/P0] caracteriza el fallback actual al pool total" time="0.002">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-011 [PA/P0] asigna slots Z1, Z1, Z2 y posiciones consecutivas" name="Random Engine — I1-RNG I1-RNG-011 [PA/P0] asigna slots Z1, Z1, Z2 y posiciones consecutivas" time="0.002">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-012 [PA/P0] no muta entradas congeladas ni repite IDs únicos" name="Random Engine — I1-RNG I1-RNG-012 [PA/P0] no muta entradas congeladas ni repite IDs únicos" time="0.002">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-013 [PA/P0] deriva el mismo proof con seedHash omitido o explícito" name="Random Engine — I1-RNG I1-RNG-013 [PA/P0] deriva el mismo proof con seedHash omitido o explícito" time="0.001">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-014 [PA/P0] calcula un proof SHA-256 independiente de 64 hex" name="Random Engine — I1-RNG I1-RNG-014 [PA/P0] calcula un proof SHA-256 independiente de 64 hex" time="0.001">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-015 [PA/P0] canonicaliza IDs de participantes en verification hash" name="Random Engine — I1-RNG I1-RNG-015 [PA/P0] canonicaliza IDs de participantes en verification hash" time="0.001">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-016 [PA/P0] conserva como significativo el orden de winners" name="Random Engine — I1-RNG I1-RNG-016 [PA/P0] conserva como significativo el orden de winners" time="0.001">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-017 [PA/P0] cambia el hash al variar cada campo del snapshot" name="Random Engine — I1-RNG I1-RNG-017 [PA/P0] cambia el hash al variar cada campo del snapshot" time="0.003">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-018 [PM/P1] estabiliza defaults y sensibiliza valores explícitos" name="Random Engine — I1-RNG I1-RNG-018 [PM/P1] estabiliza defaults y sensibiliza valores explícitos" time="0.001">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-019 [PC/PD/P1] caracteriza cantidades no válidas sin aprobarlas" name="Random Engine — I1-RNG I1-RNG-019 [PC/PD/P1] caracteriza cantidades no válidas sin aprobarlas" time="0.003">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-020 [PC/PD/P1] caracteriza IDs duplicados como ganadores repetidos" name="Random Engine — I1-RNG I1-RNG-020 [PC/PD/P1] caracteriza IDs duplicados como ganadores repetidos" time="0.001">
+    </testcase>
+    <testcase classname="SHA-256 integrado al motor mantiene la misma función SHA-256 pública usada por el motor" name="SHA-256 integrado al motor mantiene la misma función SHA-256 pública usada por el motor" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Participants" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:01" time="1.065" tests="4">
+    <testcase classname="validadores Participants I1-VAL-PAR-001 [PA/P1] transforma campos y aplica defaults" name="validadores Participants I1-VAL-PAR-001 [PA/P1] transforma campos y aplica defaults" time="0.011">
+    </testcase>
+    <testcase classname="validadores Participants I1-VAL-PAR-001 [PA/P1] rechaza límites y tipos inválidos del participante" name="validadores Participants I1-VAL-PAR-001 [PA/P1] rechaza límites y tipos inválidos del participante" time="0.004">
+    </testcase>
+    <testcase classname="validadores Participants I1-VAL-PAR-001 [PA/P1] limita lote a 1..5000 y aplica defaults" name="validadores Participants I1-VAL-PAR-001 [PA/P1] limita lote a 1..5000 y aplica defaults" time="0.087">
+    </testcase>
+    <testcase classname="validadores Participants I1-VAL-PAR-001 [PA/P1] coerciona, limita y limpia query de listado" name="validadores Participants I1-VAL-PAR-001 [PA/P1] coerciona, limita y limpia query de listado" time="0.003">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Raffles" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:02" time="0.982" tests="4">
+    <testcase classname="validadores Raffles I1-VAL-RAF-001 [PM/P1] aplica defaults, límites y passthrough actual" name="validadores Raffles I1-VAL-RAF-001 [PM/P1] aplica defaults, límites y passthrough actual" time="0.011">
+    </testcase>
+    <testcase classname="validadores Raffles I1-VAL-RAF-001 [PM/PC/P1] caracteriza defaults anidados y enums válidos" name="validadores Raffles I1-VAL-RAF-001 [PM/PC/P1] caracteriza defaults anidados y enums válidos" time="0.005">
+    </testcase>
+    <testcase classname="validadores Raffles I1-VAL-RAF-001 [PM/PC/P1] caracteriza defaults conservados por update parcial" name="validadores Raffles I1-VAL-RAF-001 [PM/PC/P1] caracteriza defaults conservados por update parcial" time="0.003">
+    </testcase>
+    <testcase classname="validadores Raffles I1-VAL-RAF-001 [PM/P1] coerciona query y restringe estados" name="validadores Raffles I1-VAL-RAF-001 [PM/P1] coerciona query y restringe estados" time="0.004">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Billing" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:03" time="0.954" tests="4">
+    <testcase classname="validadores Billing I1-VAL-BIL-001 [PA/P1] valida plan, precio y default de features" name="validadores Billing I1-VAL-BIL-001 [PA/P1] valida plan, precio y default de features" time="0.011">
+    </testcase>
+    <testcase classname="validadores Billing I1-VAL-BIL-001 [PA/P1] restringe meses 1..24 y aplica default" name="validadores Billing I1-VAL-BIL-001 [PA/P1] restringe meses 1..24 y aplica default" time="0.003">
+    </testcase>
+    <testcase classname="validadores Billing I1-VAL-BIL-001 [PA/P1] aplica paths PayPal por defecto" name="validadores Billing I1-VAL-BIL-001 [PA/P1] aplica paths PayPal por defecto" time="0.003">
+    </testcase>
+    <testcase classname="validadores Billing I1-VAL-BIL-001 [PA/P1] restringe referencias a 3..255 y defaults gateway" name="validadores Billing I1-VAL-BIL-001 [PA/P1] restringe referencias a 3..255 y defaults gateway" time="0.004">
+    </testcase>
+  </testsuite>
+  <testsuite name="utilidades OTP con configuración sintética" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:04" time="0.894" tests="4">
+    <testcase classname="utilidades OTP con configuración sintética I1-OTP-001 [PM/P1] caracteriza seis dígitos y upper bound exclusivo" name="utilidades OTP con configuración sintética I1-OTP-001 [PM/P1] caracteriza seis dígitos y upper bound exclusivo" time="0.011">
+    </testcase>
+    <testcase classname="utilidades OTP con configuración sintética I1-OTP-002 [PA/P1] genera un challenge exacto de 64 hex" name="utilidades OTP con configuración sintética I1-OTP-002 [PA/P1] genera un challenge exacto de 64 hex" time="0.004">
+    </testcase>
+    <testcase classname="utilidades OTP con configuración sintética I1-OTP-003 [PA/P1] mantiene el hash y sensibiliza cada componente" name="utilidades OTP con configuración sintética I1-OTP-003 [PA/P1] mantiene el hash y sensibiliza cada componente" time="0.013">
+    </testcase>
+    <testcase classname="utilidades OTP con configuración sintética I1-OTP-004 [PM/P1] caracteriza máscaras normales, cortas y entradas inválidas" name="utilidades OTP con configuración sintética I1-OTP-004 [PM/P1] caracteriza máscaras normales, cortas y entradas inválidas" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Users" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:05" time="1.002" tests="3">
+    <testcase classname="validadores Users I1-VAL-USR-001 [PA/P1] coerciona y limita query de usuarios" name="validadores Users I1-VAL-USR-001 [PA/P1] coerciona y limita query de usuarios" time="0.011">
+    </testcase>
+    <testcase classname="validadores Users I1-VAL-USR-001 [PA/P1] restringe roles y estados a enums" name="validadores Users I1-VAL-USR-001 [PA/P1] restringe roles y estados a enums" time="0.002">
+    </testcase>
+    <testcase classname="validadores Users I1-VAL-USR-001 [PA/P1] normaliza email y exige password actual" name="validadores Users I1-VAL-USR-001 [PA/P1] normaliza email y exige password actual" time="0.004">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Auth" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:06" time="1.017" tests="3">
+    <testcase classname="validadores Auth I1-VAL-AUT-001 [PA/P1] normaliza email y aplica límites de password" name="validadores Auth I1-VAL-AUT-001 [PA/P1] normaliza email y aplica límites de password" time="0.011">
+    </testcase>
+    <testcase classname="validadores Auth I1-VAL-AUT-001 [PA/P1] aplica límites y opcionalidad de refresh/logout" name="validadores Auth I1-VAL-AUT-001 [PA/P1] aplica límites y opcionalidad de refresh/logout" time="0.003">
+    </testcase>
+    <testcase classname="validadores Auth I1-VAL-AUT-001 [PA/P1] valida challenge y OTP de seis dígitos" name="validadores Auth I1-VAL-AUT-001 [PA/P1] valida challenge y OTP de seis dígitos" time="0.003">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Prizes" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:07" time="1.021" tests="3">
+    <testcase classname="validadores Prizes I1-VAL-PRI-001 [PA/P0] limpia textos y aplica quantity 1 por defecto" name="validadores Prizes I1-VAL-PRI-001 [PA/P0] limpia textos y aplica quantity 1 por defecto" time="0.01">
+    </testcase>
+    <testcase classname="validadores Prizes I1-VAL-PRI-001 [PA/P0] restringe quantity a enteros 1..100" name="validadores Prizes I1-VAL-PRI-001 [PA/P0] restringe quantity a enteros 1..100" time="0.003">
+    </testcase>
+    <testcase classname="validadores Prizes I1-VAL-PRI-001 [PA/P0] aplica y limita paginación" name="validadores Prizes I1-VAL-PRI-001 [PA/P0] aplica y limita paginación" time="0.003">
+    </testcase>
+  </testsuite>
+  <testsuite name="protecciones I1-A" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:08" time="0.78" tests="2">
+    <testcase classname="protecciones I1-A rechaza imports de Prisma, mail, PayPal, realtime, app y server" name="protecciones I1-A rechaza imports de Prisma, mail, PayPal, realtime, app y server" time="0.015">
+    </testcase>
+    <testcase classname="protecciones I1-A permite imports puros y bloquea fetch" name="protecciones I1-A permite imports puros y bloquea fetch" time="0.003">
+    </testcase>
+  </testsuite>
+  <testsuite name="asyncHandler" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:09" time="0.85" tests="1">
+    <testcase classname="asyncHandler I1-ASY-001 [PA/P1] delega rechazos una vez y no inventa errores al resolver" name="asyncHandler I1-ASY-001 [PA/P1] delega rechazos una vez y no inventa errores al resolver" time="0.007">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Executions" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:09" time="0.961" tests="2">
+    <testcase classname="validadores Executions I1-VAL-EXE-001 [PA/P0] aplica force false y exige boolean" name="validadores Executions I1-VAL-EXE-001 [PA/P0] aplica force false y exige boolean" time="0.009">
+    </testcase>
+    <testcase classname="validadores Executions I1-VAL-EXE-001 [PA/P0] coerciona paginación y restringe límites" name="validadores Executions I1-VAL-EXE-001 [PA/P0] coerciona paginación y restringe límites" time="0.004">
+    </testcase>
+  </testsuite>
+  <testsuite name="excepciones HTTP" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:10" time="0.841" tests="1">
+    <testcase classname="excepciones HTTP I1-EXC-001 [PA/P1] construye las seis clases con su contrato" name="excepciones HTTP I1-EXC-001 [PA/P1] construye las seis clases con su contrato" time="0.008">
+    </testcase>
+  </testsuite>
+  <testsuite name="utilidades criptográficas" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:11" time="0.934" tests="2">
+    <testcase classname="utilidades criptográficas I1-CRY-001 [PA/P0] coincide con el vector SHA-256 estándar de abc" name="utilidades criptográficas I1-CRY-001 [PA/P0] coincide con el vector SHA-256 estándar de abc" time="0.004">
+    </testcase>
+    <testcase classname="utilidades criptográficas I1-CRY-002 [PA/P1] genera tokens exactos desde 24 y 48 bytes controlados" name="utilidades criptográficas I1-CRY-002 [PA/P1] genera tokens exactos desde 24 y 48 bytes controlados" time="0.004">
+    </testcase>
+  </testsuite>
+  <testsuite name="DTO de respuesta API" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:12" time="0.863" tests="2">
+    <testcase classname="DTO de respuesta API I1-DTO-001 [PA/P2] conserva contrato exacto con y sin meta" name="DTO de respuesta API I1-DTO-001 [PA/P2] conserva contrato exacto con y sin meta" time="0.005">
+    </testcase>
+    <testcase classname="DTO de respuesta API I1-DTO-002 [PM/P2] incluye details truthy y caracteriza falsy omitidos" name="DTO de respuesta API I1-DTO-002 [PM/P2] incluye details truthy y caracteriza falsy omitidos" time="0.002">
+    </testcase>
+  </testsuite>
+  <testsuite name="validador común" errors="0" failures="0" skipped="0" timestamp="2026-11-22T01:38:13" time="0.942" tests="1">
+    <testcase classname="validador común I1-VAL-COM-001 [PA/P1] acepta solo un objeto con UUID válido" name="validador común I1-VAL-COM-001 [PA/P1] acepta solo un objeto con UUID válido" time="0.009">
+    </testcase>
+  </testsuite>
+</testsuites>

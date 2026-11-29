@@ -1,0 +1,4 @@
+	repos/randomfates-backend/scripts/generate-i2-r3-documents.cjs
+	repos/randomfates-backend/scripts/generate-i2-traceability.cjs
+	repos/randomfates-backend/scripts/i2-expected-inventory.json
+	repos/randomfates-backend/scripts/test-evaluate-i2-results.cjs

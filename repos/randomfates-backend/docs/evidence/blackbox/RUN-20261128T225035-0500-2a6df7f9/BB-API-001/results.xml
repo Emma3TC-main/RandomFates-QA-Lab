@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<testsuites>
+  <testsuite name="BB-API-001 - Health público" file="BB-API\01-Lectura\BB-API-001.yml" errors="0" failures="0" skipped="0" tests="7" timestamp="2026-11-29T03:50:55.928" hostname="DESKTOP-LFBN0IP" time="0.268">
+    <testcase name="res.status eq 200" status="pass" classname="BB-API\01-Lectura\BB-API-001" time="0.038"/>
+    <testcase name="res.body.success isTruthy" status="pass" classname="BB-API\01-Lectura\BB-API-001" time="0.038"/>
+    <testcase name="res.body.message isString" status="pass" classname="BB-API\01-Lectura\BB-API-001" time="0.038"/>
+    <testcase name="BB-API-001 | HTTP 200" status="pass" classname="BB-API\01-Lectura\BB-API-001" time="0.038"/>
+    <testcase name="BB-API-001 | JSON y sobre de respuesta" status="pass" classname="BB-API\01-Lectura\BB-API-001" time="0.038"/>
+    <testcase name="BB-API-001 | Campo data presente" status="pass" classname="BB-API\01-Lectura\BB-API-001" time="0.038"/>
+    <testcase name="Estado y timestamp presentes" status="pass" classname="BB-API\01-Lectura\BB-API-001" time="0.038"/>
+  </testsuite>
+</testsuites>

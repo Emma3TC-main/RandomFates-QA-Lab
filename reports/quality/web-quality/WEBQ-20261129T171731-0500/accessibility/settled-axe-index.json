@@ -1,0 +1,90 @@
+[
+  {
+    "state": "home-desktop-settled",
+    "description": "Control estable: fuentes listas y animaciones finitas finalizadas",
+    "url": "http://127.0.0.1:5173/",
+    "version": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "counts": {
+      "violations": 3,
+      "passes": 31,
+      "incomplete": 1,
+      "inapplicable": 60
+    },
+    "nodes_violations": 106,
+    "file": "accessibility/axe-home-desktop-settled.json"
+  },
+  {
+    "state": "register-desktop-settled",
+    "description": "Control estable: fuentes listas y animaciones finitas finalizadas",
+    "url": "http://127.0.0.1:5173/register",
+    "version": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "counts": {
+      "violations": 3,
+      "passes": 28,
+      "incomplete": 1,
+      "inapplicable": 62
+    },
+    "nodes_violations": 19,
+    "file": "accessibility/axe-register-desktop-settled.json"
+  },
+  {
+    "state": "register-error-settled",
+    "description": "Control estable del mensaje de error; sin envío de registro",
+    "url": "http://127.0.0.1:5173/register",
+    "version": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "counts": {
+      "violations": 3,
+      "passes": 28,
+      "incomplete": 1,
+      "inapplicable": 62
+    },
+    "nodes_violations": 20,
+    "file": "accessibility/axe-register-error-settled.json"
+  },
+  {
+    "state": "contact-desktop-settled",
+    "description": "Control estable: fuentes listas y animaciones finitas finalizadas",
+    "url": "http://127.0.0.1:5173/contact",
+    "version": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "counts": {
+      "violations": 4,
+      "passes": 33,
+      "incomplete": 1,
+      "inapplicable": 58
+    },
+    "nodes_violations": 31,
+    "file": "accessibility/axe-contact-desktop-settled.json"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "3001": {
+    "pid": 188046,
+    "port": 3001,
+    "cwd": "/home/emma3tc/lab/randomfates/repos/randomfates-backend",
+    "database_target": {
+      "host": "127.0.0.1",
+      "port": 55434,
+      "database": "randomfates_blackbox"
+    }
+  },
+  "5173": {
+    "pid": 184265,
+    "port": 5173,
+    "cwd": "/home/emma3tc/lab/randomfates/repos/random-fates-frontend",
+    "api_url": "http://127.0.0.1:13001/v1"
+  }
+}

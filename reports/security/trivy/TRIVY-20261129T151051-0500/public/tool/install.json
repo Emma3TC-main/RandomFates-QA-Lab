@@ -1,0 +1,15 @@
+{
+  "run_id": "TRIVY-20261129T151051-0500",
+  "run_directory": "${RUN_DIR}",
+  "started_at": "2026-11-29T15:10:55.261414-05:00",
+  "version": "0.76.2",
+  "architecture": "x86_64",
+  "binary": "/home/emma3tc/.local/share/randomfates-tools/trivy/0.76.2/trivy",
+  "download_url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-64bit.tar.gz",
+  "checksums_url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_checksums.txt",
+  "archive_sha256": "bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf",
+  "checksum_match": true,
+  "binary_sha256": "6a972c69606c7b3ea4c6bdcc6fc9332ea9ad38381624310c1e85cc77345909f3",
+  "sudo_used": false,
+  "signature_verification": "SHA-256 compared with official release checksums over HTTPS; Sigstore signature not independently verified"
+}

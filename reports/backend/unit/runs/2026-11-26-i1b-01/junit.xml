@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="RandomFates backend I1-B unit tests" tests="25" failures="0" errors="0" time="7.389">
+  <testsuite name="authenticate" errors="0" failures="0" skipped="0" timestamp="2026-11-27T01:34:22" time="5.317" tests="11">
+    <testcase classname="authenticate I1-MID-003.a [PA/P1] rechaza Authorization ausente" name="authenticate I1-MID-003.a [PA/P1] rechaza Authorization ausente" time="0.007">
+    </testcase>
+    <testcase classname="authenticate I1-MID-003.b [PA/P1] rechaza un esquema diferente de Bearer" name="authenticate I1-MID-003.b [PA/P1] rechaza un esquema diferente de Bearer" time="0.002">
+    </testcase>
+    <testcase classname="authenticate I1-MID-003.c [PA/P1] rechaza Bearer sin token efectivo" name="authenticate I1-MID-003.c [PA/P1] rechaza Bearer sin token efectivo" time="0.002">
+    </testcase>
+    <testcase classname="authenticate I1-MID-003.d [PA/P1] adapta exactamente los claims y llama next una vez" name="authenticate I1-MID-003.d [PA/P1] adapta exactamente los claims y llama next una vez" time="0.003">
+    </testcase>
+    <testcase classname="authenticate I1-MID-003.e [PA/P1] normaliza errores del verificador como 401" name="authenticate I1-MID-003.e [PA/P1] normaliza errores del verificador como 401" time="0.002">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.a [PA/P1] rechaza cuando no existe authUser" name="authorize I1-MID-001.a [PA/P1] rechaza cuando no existe authUser" time="0.002">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.b [PA/P1] rechaza USER en una operación ADMIN" name="authorize I1-MID-001.b [PA/P1] rechaza USER en una operación ADMIN" time="0.002">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.c [PA/P1] rechaza PREMIUM en una operación ADMIN" name="authorize I1-MID-001.c [PA/P1] rechaza PREMIUM en una operación ADMIN" time="0.001">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.d [PA/P1] autoriza el rol USER" name="authorize I1-MID-001.d [PA/P1] autoriza el rol USER" time="0.001">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.e [PA/P1] autoriza PREMIUM entre varios roles admitidos" name="authorize I1-MID-001.e [PA/P1] autoriza PREMIUM entre varios roles admitidos" time="0.001">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.f [PA/P1] autoriza el rol ADMIN" name="authorize I1-MID-001.f [PA/P1] autoriza el rol ADMIN" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="servicio JWT aislado con configuración sintética" errors="0" failures="0" skipped="0" timestamp="2026-11-27T01:34:27" time="0.865" tests="7">
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-001.a [PA/P1] conserva claims completos y TTL configurado" name="servicio JWT aislado con configuración sintética I1-JWT-001.a [PA/P1] conserva claims completos y TTL configurado" time="0.018">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-001.b [PA/P1] admite claims válidos sin MFA opcional" name="servicio JWT aislado con configuración sintética I1-JWT-001.b [PA/P1] admite claims válidos sin MFA opcional" time="0.006">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-002.a [PA/P1] rechaza una firma manipulada" name="servicio JWT aislado con configuración sintética I1-JWT-002.a [PA/P1] rechaza una firma manipulada" time="0.013">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-002.b [PA/P1] rechaza un token firmado con otro secreto" name="servicio JWT aislado con configuración sintética I1-JWT-002.b [PA/P1] rechaza un token firmado con otro secreto" time="0.005">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-002.c [PA/P1] rechaza un token después de su expiración" name="servicio JWT aislado con configuración sintética I1-JWT-002.c [PA/P1] rechaza un token después de su expiración" time="0.004">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-002.d [PA/P1] rechaza una cadena malformada" name="servicio JWT aislado con configuración sintética I1-JWT-002.d [PA/P1] rechaza una cadena malformada" time="0.002">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-003 [PC/PD/P1] caracteriza un JWT válido sin claims obligatorios" name="servicio JWT aislado con configuración sintética I1-JWT-003 [PC/PD/P1] caracteriza un JWT válido sin claims obligatorios" time="0.005">
+    </testcase>
+  </testsuite>
+  <testsuite name="requireRecentMfa" errors="0" failures="0" skipped="0" timestamp="2026-11-27T01:34:28" time="0.842" tests="7">
+    <testcase classname="requireRecentMfa I1-MID-002.a [PA/P1] rechaza cuando no existe authUser" name="requireRecentMfa I1-MID-002.a [PA/P1] rechaza cuando no existe authUser" time="0.007">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.b [PA/P1] rechaza cuando falta el timestamp MFA" name="requireRecentMfa I1-MID-002.b [PA/P1] rechaza cuando falta el timestamp MFA" time="0.003">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.c [PA/P1] rechaza un timestamp no parseable" name="requireRecentMfa I1-MID-002.c [PA/P1] rechaza un timestamp no parseable" time="0.011">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.d.1 [PA/P1] admite MFA vigente" name="requireRecentMfa I1-MID-002.d.1 [PA/P1] admite MFA vigente" time="0.004">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.d.2 [PA/PC/P1] admite el límite exacto de 15 minutos" name="requireRecentMfa I1-MID-002.d.2 [PA/PC/P1] admite el límite exacto de 15 minutos" time="0.002">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.e [PA/P1] rechaza una expiración de 15 minutos y 1 ms" name="requireRecentMfa I1-MID-002.e [PA/P1] rechaza una expiración de 15 minutos y 1 ms" time="0.002">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.f [PC/PD/P1] caracteriza que un timestamp futuro es aceptado" name="requireRecentMfa I1-MID-002.f [PC/PD/P1] caracteriza que un timestamp futuro es aceptado" time="0.002">
+    </testcase>
+  </testsuite>
+</testsuites>

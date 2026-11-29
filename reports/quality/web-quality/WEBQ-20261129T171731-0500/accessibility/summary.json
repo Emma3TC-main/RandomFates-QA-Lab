@@ -1,0 +1,141 @@
+{
+  "scans": [
+    {
+      "state": "contact-320",
+      "used_for_final_analysis": true,
+      "version": "4.14.1",
+      "url": "http://127.0.0.1:5173/contact",
+      "violations": 5,
+      "passes": 28,
+      "incomplete": 1,
+      "inapplicable": 63,
+      "violation_nodes": 32
+    },
+    {
+      "state": "contact-desktop-settled",
+      "used_for_final_analysis": true,
+      "version": "4.14.1",
+      "url": "http://127.0.0.1:5173/contact",
+      "violations": 4,
+      "passes": 33,
+      "incomplete": 1,
+      "inapplicable": 58,
+      "violation_nodes": 31
+    },
+    {
+      "state": "contact-desktop",
+      "used_for_final_analysis": false,
+      "version": "4.14.1",
+      "url": "http://127.0.0.1:5173/contact",
+      "violations": 4,
+      "passes": 33,
+      "incomplete": 1,
+      "inapplicable": 58,
+      "violation_nodes": 53
+    },
+    {
+      "state": "home-desktop-settled",
+      "used_for_final_analysis": true,
+      "version": "4.14.1",
+      "url": "http://127.0.0.1:5173/",
+      "violations": 3,
+      "passes": 31,
+      "incomplete": 1,
+      "inapplicable": 60,
+      "violation_nodes": 106
+    },
+    {
+      "state": "home-desktop",
+      "used_for_final_analysis": false,
+      "version": "4.14.1",
+      "url": "http://127.0.0.1:5173/",
+      "violations": 3,
+      "passes": 31,
+      "incomplete": 2,
+      "inapplicable": 60,
+      "violation_nodes": 147
+    },
+    {
+      "state": "home-mobile-menu",
+      "used_for_final_analysis": true,
+      "version": "4.14.1",
+      "url": "http://127.0.0.1:5173/",
+      "violations": 4,
+      "passes": 31,
+      "incomplete": 1,
+      "inapplicable": 60,
+      "violation_nodes": 107
+    },
+    {
+      "state": "register-desktop-settled",
+      "used_for_final_analysis": true,
+      "version": "4.14.1",
+      "url": "http://127.0.0.1:5173/register",
+      "violations": 3,
+      "passes": 28,
+      "incomplete": 1,
+      "inapplicable": 62,
+      "violation_nodes": 19
+    },
+    {
+      "state": "register-desktop",
+      "used_for_final_analysis": false,
+      "version": "4.14.1",
+      "url": "http://127.0.0.1:5173/register",
+      "violations": 3,
+      "passes": 28,
+      "incomplete": 1,
+      "inapplicable": 62,
+      "violation_nodes": 27
+    },
+    {
+      "state": "register-error-settled",
+      "used_for_final_analysis": true,
+      "version": "4.14.1",
+      "url": "http://127.0.0.1:5173/register",
+      "violations": 3,
+      "passes": 28,
+      "incomplete": 1,
+      "inapplicable": 62,
+      "violation_nodes": 20
+    },
+    {
+      "state": "register-error",
+      "used_for_final_analysis": false,
+      "version": "4.14.1",
+      "url": "http://127.0.0.1:5173/register",
+      "violations": 3,
+      "passes": 28,
+      "incomplete": 1,
+      "inapplicable": 62,
+      "violation_nodes": 28
+    }
+  ],
+  "final_states": [
+    "contact-320",
+    "contact-desktop-settled",
+    "home-desktop-settled",
+    "home-mobile-menu",
+    "register-desktop-settled",
+    "register-error-settled"
+  ],
+  "initial_animation_affected_states_preserved": 4,
+  "unique_violated_rules": [
+    "button-name",
+    "color-contrast",
+    "heading-order",
+    "landmark-one-main",
+    "nested-interactive",
+    "region"
+  ],
+  "violation_rule_instances": 22,
+  "violation_element_instances": 315,
+  "incomplete_rule_instances": 6,
+  "final_counts_by_classification": {
+    "violations": 22,
+    "passes": 179,
+    "incomplete": 6,
+    "inapplicable": 365
+  },
+  "note": "Final counts use six settled states. Four initial animation-affected JSON preserved, excluded from final aggregate. Counts repeat components across states, not independent defects. Incomplete is never counted as pass."
+}

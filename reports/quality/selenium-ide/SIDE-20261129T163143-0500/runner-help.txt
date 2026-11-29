@@ -1,0 +1,23 @@
+Usage: bin [options] your-project-glob-here-*.side [variadic-project-globs-*.side]
+
+Options:
+  -V, --version                                   output the version number
+  --base-url [url]                                Override the base URL that was set in the IDE
+  -c, --capabilities [list]                       Webdriver capabilities
+  -j, --jest-options [list]                       Options to configure Jest, wrap in extra quotes to allow shell to process (default: "\"\"")
+  -s, --server [url]                              Webdriver remote server
+  -r, --retries [number]                          Retry tests N times on failures, thin wrapper on jest.retryTimes (default: 0)
+  -f, --filter [string]                           Run suites matching name, takes a regex without slashes, eg (^(hello|goodbye).*$)
+  -w, --max-workers [number]                      Maximum amount of workers that will run your tests, defaults to number of cores
+  -t, --timeout [number]                          The maximimum amount of time, in milliseconds, to spend attempting to locate an element. (default: 15000) (default: 15000)
+  -T, --jest-timeout [number]                     The maximimum amount of time, in milliseconds, to wait for a test to finish. (default: 60000) (default: 60000)
+  -x, --proxy-type [type]                         Type of proxy to use (one of: direct, manual, pac, socks, system)
+  -y, --proxy-options [list]                      Proxy options to pass, for use with manual, pac and socks proxies
+  -n, --config-file [filepath]                    Use specified YAML file for configuration. (default: .side.yml)
+  -o, --output-directory [directory]              Write test results as json to file in specified directory. Name will be based on timestamp.
+  -z, --screenshot-failure-directory [directory]  Write screenshots of failed tests to file in specified directory. Name will be based on test + timestamp.
+  -f, --force                                     Forcibly run the project, regardless of project's version
+  -d, --debug                                     Print debug logs
+  -D, --debug-startup                             Print debug startup logs
+  -X, --debug-connection-mode                     Debug driver connection mode
+  -h, --help                                      display help for command

@@ -1,0 +1,98 @@
+[
+  {
+    "figure_id": "ZAP-F01",
+    "file": "captures/00-preparation.png",
+    "action": "ZAP Desktop y versión",
+    "expected": "Evidencia auténtica de configuración, tráfico o resultados de esta corrida",
+    "observed": "Instancia aislada en modo seguro; título ZAP 2.16.0",
+    "pid": 18380,
+    "hwnd": 67850,
+    "capturedUTC": "2026-11-29T21:05:00.387598+00:00",
+    "source": "Actual Win32 desktop pixels of ZAP; no reconstructed content",
+    "sha256": "53705facdec07bc73867a396159ce42eb3ba512c3a1eb92dd89e49d80e5d4bdb"
+  },
+  {
+    "figure_id": "ZAP-F02",
+    "file": "captures/01-context-scope.png",
+    "action": "Contexto y alcance",
+    "expected": "Evidencia auténtica de configuración, tráfico o resultados de esta corrida",
+    "observed": "Dos expresiones de inclusión para loopback 5173 y 13001",
+    "pid": 18380,
+    "hwnd": 67850,
+    "capturedUTC": "2026-11-29T21:12:52.610674+00:00",
+    "source": "Actual Win32 desktop pixels of ZAP; no reconstructed content",
+    "sha256": "11b78421776db9dc6742a9a751eb7d368878487b3724fbf0891aa5af80190bc8"
+  },
+  {
+    "figure_id": "ZAP-F03",
+    "file": "captures/02-sites-tree.png",
+    "action": "Árbol Blackbox",
+    "expected": "Evidencia auténtica de configuración, tráfico o resultados de esta corrida",
+    "observed": "Árbol de sitios expandido con filtro de alcance",
+    "pid": 18380,
+    "hwnd": 67850,
+    "capturedUTC": "2026-11-29T21:16:32.713686+00:00",
+    "source": "Actual Win32 desktop pixels of ZAP; no reconstructed content",
+    "sha256": "5e9327a6e9f79f6eccef3f265682c7cdf8acae2cf4e5e24ce009549eb69fb980"
+  },
+  {
+    "figure_id": "ZAP-F04",
+    "file": "captures/03-http-history.png",
+    "action": "Historial HTTP",
+    "expected": "Evidencia auténtica de configuración, tráfico o resultados de esta corrida",
+    "observed": "Solicitudes GET y OPTIONS reales; health 200, /auth/me 401 y ruta inexistente 404",
+    "pid": 18380,
+    "hwnd": 67850,
+    "capturedUTC": "2026-11-29T21:13:59.840387+00:00",
+    "source": "Actual Win32 desktop pixels of ZAP; no reconstructed content",
+    "sha256": "051c9990c8aba5d3adf78f89421eb4d376b7d4db79dbaf56ed509b7f3d9e7bdb"
+  },
+  {
+    "figure_id": "ZAP-F05",
+    "file": "captures/04-http-response.png",
+    "action": "Respuesta API",
+    "expected": "Evidencia auténtica de configuración, tráfico o resultados de esta corrida",
+    "observed": "Cabeceras y JSON reales de GET /v1/health",
+    "pid": 18380,
+    "hwnd": 67850,
+    "capturedUTC": "2026-11-29T21:14:25.707945+00:00",
+    "source": "Actual Win32 desktop pixels of ZAP; no reconstructed content",
+    "sha256": "706bc1693afee58fb436d4341127dc4c4a008759f86328a2976c0ebfa6256bb3"
+  },
+  {
+    "figure_id": "ZAP-F06",
+    "file": "captures/05-passive-alerts.png",
+    "action": "Panel de alertas",
+    "expected": "Evidencia auténtica de configuración, tráfico o resultados de esta corrida",
+    "observed": "Ocho grupos de alerta en el panel nativo",
+    "pid": 18380,
+    "hwnd": 67850,
+    "capturedUTC": "2026-11-29T21:14:40.420785+00:00",
+    "source": "Actual Win32 desktop pixels of ZAP; no reconstructed content",
+    "sha256": "874bdc433ffe0756b2a11389499828d421e723b461ab962f1828df153752169a"
+  },
+  {
+    "figure_id": "ZAP-F07",
+    "file": "captures/06-alert-detail.png",
+    "action": "Detalle de alerta",
+    "expected": "Evidencia auténtica de configuración, tráfico o resultados de esta corrida",
+    "observed": "CSP ausente: riesgo Medium, confianza High; cabeceras reales del frontend",
+    "pid": 18380,
+    "hwnd": 67850,
+    "capturedUTC": "2026-11-29T21:15:12.616737+00:00",
+    "source": "Actual Win32 desktop pixels of ZAP; no reconstructed content",
+    "sha256": "cdd63233d65ab33f7efef5a361260d8677e3e8eb38ddf79c74c349bb5e32d5aa"
+  },
+  {
+    "figure_id": "ZAP-F08",
+    "file": "captures/07-native-report.png",
+    "action": "Reporte nativo abierto",
+    "expected": "Evidencia auténtica de configuración, tráfico o resultados de esta corrida",
+    "observed": "HTML generado por ZAP abierto en Chrome: 0 altos, 3 medios, 3 bajos, 2 informativos por grupo",
+    "pid": 7096,
+    "hwnd": 3409836,
+    "capturedUTC": "2026-11-29T21:19:34.209244+00:00",
+    "source": "Actual Chrome window displaying the native ZAP HTML export; no generated/reconstructed report content",
+    "sha256": "7bef43694cfc37170979dd21044da5da1800eb0a74c290c7a8fcf09fc2ba58d0"
+  }
+]

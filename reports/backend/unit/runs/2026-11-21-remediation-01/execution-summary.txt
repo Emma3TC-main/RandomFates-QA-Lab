@@ -1,0 +1,93 @@
+RandomFates backend — I1-A remediation formal execution
+=======================================================
+
+Execution date: 2026-11-21
+Timezone: America/Lima (UTC-05:00)
+Backend branch: qa/lab-server
+Backend HEAD: 78cfbd19605493a4607baebc93fba96648ec8eeb
+Commit state: I1-A remains uncommitted by explicit instruction.
+
+Git status at execution
+-----------------------
+ M package-lock.json
+ M package.json
+?? jest.unit.config.cjs
+?? jest.unit.remediation.config.cjs
+?? tests/
+?? tsconfig.test.json
+
+Runtime and test dependencies
+-----------------------------
+Node.js: v20.20.2
+npm: 10.8.2
+Jest: 30.5.2
+@jest/globals: 30.5.2
+ts-jest: 29.4.15
+jest-junit: 17.0.0
+TypeScript: 6.0.3
+
+Commands and exit codes
+-----------------------
+git diff --check: 0
+./node_modules/.bin/tsc -p tsconfig.json --noEmit: 0
+./node_modules/.bin/tsc -p tsconfig.test.json --noEmit: 0
+./node_modules/.bin/jest --config jest.unit.remediation.config.cjs --ci --coverage --runInBand: 0
+
+Formal result
+-------------
+Suites: 15 passed, 0 failed, 15 total
+Concrete test cases: 57 passed, 0 failed, 0 skipped, 57 total
+Catalog identifiers: 38 present, 0 missing, 0 extra
+Snapshots: 0
+JUnit execution time: 19.079 s
+
+Remediation variants added without increasing the test counter
+--------------------------------------------------------------
+I1-RNG-017: independent verification-hash sensitivity for winner participantId, prizeId and position.
+I1-OTP-003: same OTP/challenge with a second synthetic pepper after module reset and config remock.
+I1-VAL: missing zero-length password, exact valid text limits, wrong JavaScript types,
+and nonredundant default/boundary checks across the affected validator groups.
+
+Coverage universe (14 production files)
+---------------------------------------
+src/modules/executions/engine/random-engine.ts
+src/shared/utils/tokens.ts
+src/shared/utils/otp.ts
+src/shared/utils/async-handler.ts
+src/shared/dto/api-response.ts
+src/shared/exceptions/http.exception.ts
+src/shared/validators/common.schemas.ts
+src/modules/auth/validators/auth.schemas.ts
+src/modules/billing/validators/billing.schemas.ts
+src/modules/executions/validators/execution.schemas.ts
+src/modules/participants/validators/participant.schemas.ts
+src/modules/prizes/validators/prize.schemas.ts
+src/modules/raffles/validators/raffle.schemas.ts
+src/modules/users/validators/user.schemas.ts
+
+Coverage gate and result (DEC-I1-04 for I1-A)
+---------------------------------------------
+Policy applied: each of statements, branches, functions and lines must be >=80%
+over the explicit I1-A universe above. This is not a global backend coverage claim.
+Statements: 519/521 = 99.61% — gate PASS
+Branches: 57/59 = 96.61% — gate PASS
+Functions: 26/26 = 100% — gate PASS
+Lines: 519/521 = 99.61% — gate PASS
+
+Tree identity
+-------------
+Manifest entries: 40
+Canonical tree-manifest SHA-256: f4ae4e7a69e81940d79f337b37195cfd1bfe02a3674358f71a7dde05f8ce3f88
+Pre-execution digest: f4ae4e7a69e81940d79f337b37195cfd1bfe02a3674358f71a7dde05f8ce3f88
+Post-execution digest: f4ae4e7a69e81940d79f337b37195cfd1bfe02a3674358f71a7dde05f8ce3f88
+Verification working directory: repos/randomfates-backend
+Verification command: sha256sum -c ../../reports/backend/unit/runs/2026-11-21-remediation-01/tree-sha256.txt
+
+Isolation and limits
+--------------------
+No src file was modified. No PostgreSQL, .env, network, Mailpit, PayPal, Resend,
+Docker, migration or external service was used. No dependency was installed or updated.
+Historical I1-A artifact hashes were reverified successfully after the new execution.
+
+CR-05 remains partial: this run covers deterministic selection, validation, proofs and hashes.
+Persistence, atomicity, concurrency, timestamps and transactional consistency remain pending.

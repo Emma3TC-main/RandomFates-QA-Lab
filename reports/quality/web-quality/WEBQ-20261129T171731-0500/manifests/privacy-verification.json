@@ -1,0 +1,15 @@
+{
+  "runId": "WEBQ-20261129T171731-0500",
+  "utc": "2026-11-29T22:43:16.142179+00:00",
+  "text_files_checked": 136,
+  "credential_pattern_matches": [],
+  "native_lighthouse_json_validated": 18,
+  "native_lighthouse_html_preserved": 18,
+  "native_axe_json_validated": 10,
+  "public_png_indexed": 17,
+  "credentials_used_in_this_evaluation": false,
+  "private_profiles_and_error_logs_excluded": true,
+  "scope": "Targeted JWT, bearer, credential-bearing database URL and private-key patterns; real browser screenshots reviewed. Public contact details and static template text are not authentication secrets.",
+  "local_original_files_rechecked": 513,
+  "local_original_files_changed": 0
+}

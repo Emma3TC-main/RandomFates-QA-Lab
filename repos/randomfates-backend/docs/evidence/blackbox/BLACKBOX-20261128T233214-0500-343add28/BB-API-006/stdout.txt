@@ -1,0 +1,27 @@
+BB-API\01-Lectura\BB-API-006 (400 Bad Request) - 25 ms
+Tests
+   ✓ BB-API-006 | HTTP 400
+   ✓ BB-API-006 | JSON y sobre de respuesta
+   ✓ BB-API-006 | Error funcional estructurado
+Assertions
+   ✓ res.status: eq 400
+   ✓ res.body.success: isFalsy
+   ✓ res.body.message: isString
+
+📊 Execution Summary
+┌───────────────┬──────────────┐
+│ Metric        │    Result    │
+├───────────────┼──────────────┤
+│ Status        │    ✓ PASS    │
+├───────────────┼──────────────┤
+│ Requests      │ 1 (1 Passed) │
+├───────────────┼──────────────┤
+│ Tests         │     3/3      │
+├───────────────┼──────────────┤
+│ Assertions    │     3/3      │
+├───────────────┼──────────────┤
+│ Duration (ms) │     294      │
+└───────────────┴──────────────┘
+Wrote html results to [PRIVATE_TEMP]\BB-API-006\results.html
+Wrote json results to [PRIVATE_TEMP]\BB-API-006\results.json
+Wrote junit results to [PRIVATE_TEMP]\BB-API-006\results.xml

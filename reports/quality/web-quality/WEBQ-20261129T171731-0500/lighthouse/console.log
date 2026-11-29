@@ -1,0 +1,19 @@
+{"id":"home-desktop-r1","status":"COMPLETED","scores":{"performance":0.97,"accessibility":0.93,"best-practices":1,"seo":1}} { flush: true }
+{"id":"home-desktop-r2","status":"COMPLETED","scores":{"performance":1,"accessibility":0.93,"best-practices":1,"seo":1}} { flush: true }
+{"id":"home-desktop-r3","status":"COMPLETED","scores":{"performance":0.99,"accessibility":0.93,"best-practices":1,"seo":1}} { flush: true }
+{"id":"home-mobile-r1","status":"COMPLETED","scores":{"performance":0.48,"accessibility":0.8,"best-practices":1,"seo":1}} { flush: true }
+{"id":"home-mobile-r2","status":"COMPLETED","scores":{"performance":0.61,"accessibility":0.8,"best-practices":1,"seo":1}} { flush: true }
+{"id":"home-mobile-r3","status":"COMPLETED","scores":{"performance":0.46,"accessibility":0.8,"best-practices":1,"seo":1}} { flush: true }
+{"id":"register-desktop-r1","status":"COMPLETED","scores":{"performance":1,"accessibility":0.91,"best-practices":1}} { flush: true }
+{"id":"register-desktop-r2","status":"COMPLETED","scores":{"performance":1,"accessibility":0.91,"best-practices":1}} { flush: true }
+{"id":"register-desktop-r3","status":"COMPLETED","scores":{"performance":1,"accessibility":0.91,"best-practices":1}} { flush: true }
+{"id":"register-mobile-r1","status":"COMPLETED","scores":{"performance":0.69,"accessibility":0.82,"best-practices":1}} { flush: true }
+{"id":"register-mobile-r2","status":"COMPLETED","scores":{"performance":0.69,"accessibility":0.82,"best-practices":1}} { flush: true }
+{"id":"register-mobile-r3","status":"COMPLETED","scores":{"performance":0.65,"accessibility":0.82,"best-practices":1}} { flush: true }
+{"id":"contact-desktop-r1","status":"COMPLETED","scores":{"performance":1,"accessibility":0.89,"best-practices":1,"seo":1}} { flush: true }
+{"id":"contact-desktop-r2","status":"COMPLETED","scores":{"performance":1,"accessibility":0.89,"best-practices":1,"seo":1}} { flush: true }
+{"id":"contact-desktop-r3","status":"COMPLETED","scores":{"performance":0.82,"accessibility":0.89,"best-practices":1,"seo":1}} { flush: true }
+{"id":"contact-mobile-r1","status":"COMPLETED","scores":{"performance":0.67,"accessibility":0.74,"best-practices":1,"seo":1}} { flush: true }
+{"id":"contact-mobile-r2","status":"COMPLETED","scores":{"performance":0.65,"accessibility":0.74,"best-practices":1,"seo":1}} { flush: true }
+{"id":"contact-mobile-r3","status":"COMPLETED","scores":{"performance":0.63,"accessibility":0.74,"best-practices":1,"seo":1}} { flush: true }
+LIGHTHOUSE_BATCH_FINISHED 18

@@ -1,0 +1,28 @@
+BB-API\01-Lectura\BB-API-016 (200 OK) - 28 ms
+Tests
+   ✓ BB-API-016 | HTTP 200
+   ✓ BB-API-016 | JSON y sobre de respuesta
+   ✓ BB-API-016 | Campo data presente
+   ✓ Ausencia explícita de suscripción
+Assertions
+   ✓ res.status: eq 200
+   ✓ res.body.success: isTruthy
+   ✓ res.body.message: isString
+
+📊 Execution Summary
+┌───────────────┬──────────────┐
+│ Metric        │    Result    │
+├───────────────┼──────────────┤
+│ Status        │    ✓ PASS    │
+├───────────────┼──────────────┤
+│ Requests      │ 1 (1 Passed) │
+├───────────────┼──────────────┤
+│ Tests         │     4/4      │
+├───────────────┼──────────────┤
+│ Assertions    │     3/3      │
+├───────────────┼──────────────┤
+│ Duration (ms) │     304      │
+└───────────────┴──────────────┘
+Wrote html results to [PRIVATE_TEMP]\BB-API-016\results.html
+Wrote json results to [PRIVATE_TEMP]\BB-API-016\results.json
+Wrote junit results to [PRIVATE_TEMP]\BB-API-016\results.xml

@@ -1,0 +1,23 @@
+﻿{
+    "executable":  "bru.cmd",
+    "arguments":  [
+                      "run",
+                      "BB-API/01-Lectura/BB-API-001.yml",
+                      "--env",
+                      "BB-API - Lectura local",
+                      "--env-var",
+                      "baseUrl=http://127.0.0.1:13000/v1",
+                      "--env-var",
+                      "bbRunCase=BB-API-001",
+                      "--sandbox",
+                      "safe",
+                      "--reporter-skip-all-headers",
+                      "--reporter-skip-request-body",
+                      "--reporter-json",
+                      "QA-BB\\evidencias\\RUN-20261128T225035-0500-2a6df7f9\\BB-API-001\\results.json",
+                      "--reporter-junit",
+                      "QA-BB\\evidencias\\RUN-20261128T225035-0500-2a6df7f9\\BB-API-001\\results.xml",
+                      "--reporter-html",
+                      "QA-BB\\evidencias\\RUN-20261128T225035-0500-2a6df7f9\\BB-API-001\\results.html"
+                  ]
+}

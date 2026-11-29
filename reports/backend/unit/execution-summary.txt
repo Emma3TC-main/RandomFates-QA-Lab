@@ -1,0 +1,82 @@
+RandomFates backend — I1-A formal unit execution
+=================================================
+
+Execution timestamp: 2026-11-21T18:33:35-05:00 (America/Lima)
+Backend branch: qa/lab-server
+Backend baseline/HEAD: 78cfbd19605493a4607baebc93fba96648ec8eeb
+Working tree: uncommitted I1-A changes; no commit created
+
+Runtime and test dependencies
+-----------------------------
+Node.js: v20.20.2
+npm: 10.8.2
+TypeScript: 6.0.3
+Jest: 30.5.2
+@jest/globals: 30.5.2
+ts-jest: 29.4.15
+jest-junit: 17.0.0
+
+Commands and exit codes
+-----------------------
+npm run typecheck:test: 0
+npm exec -- tsc -p tsconfig.json --noEmit: 0
+npm run test:unit:ci -- --runInBand: 0
+
+Formal result
+-------------
+Suites: 15 passed, 0 failed, 15 total
+Concrete test cases: 57 passed, 0 failed, 0 skipped, 57 total
+Snapshots: 0
+Formal Jest time: 19.167 s
+
+Catalog identifiers executed
+----------------------------
+I1-RNG-001..I1-RNG-020
+I1-CRY-001..I1-CRY-002
+I1-OTP-001..I1-OTP-004
+I1-DTO-001..I1-DTO-002
+I1-EXC-001
+I1-ASY-001
+I1-VAL-COM-001
+I1-VAL-AUT-001
+I1-VAL-BIL-001
+I1-VAL-EXE-001
+I1-VAL-PAR-001
+I1-VAL-PRI-001
+I1-VAL-RAF-001
+I1-VAL-USR-001
+Additional harness controls: forbidden-import resolver, network fetch guard, and integrated SHA-256 consistency.
+
+Coverage universe
+-----------------
+Random Engine; tokens/OTP/async-handler; API DTO; HTTP exceptions; common validator;
+and the Auth, Billing, Executions, Participants, Prizes, Raffles, and Users Zod validators.
+Controllers, routers, Prisma services, app/server, mail, PayPal, realtime, JWT/middleware,
+frontend, I1-B, I1-C, integration, and E2E are excluded from this I1-A denominator.
+
+Coverage result
+---------------
+Statements: 519/521 = 99.61%
+Branches: 57/59 = 96.61%
+Functions: 26/26 = 100%
+Lines: 519/521 = 99.61%
+
+Uncovered branches
+------------------
+src/modules/executions/engine/random-engine.ts:44-46 — private invalid exclusiveMax guard.
+src/modules/executions/engine/random-engine.ts:52 — rejection-sampling loop retry branch.
+Both are private and impractical to force through the public API. DEC-I1-12 prohibits exporting
+internals solely for coverage; no production seam or crypto mock was introduced.
+
+Isolation controls
+------------------
+The resolver rejects app, server, prisma.client, mail, PayPal gateway, and realtime imports.
+global.fetch throws during every suite. The guard controls passed. Static import review found no
+forbidden imports. config/env was replaced by a synthetic Jest mock before importing OTP.
+No database, .env file, port, mail provider, payment provider, or external SUT was used.
+
+Interpretation limits
+---------------------
+This execution measures only the approved I1-A universe. It contributes partial evidence to CR-05
+for deterministic selection and hashes, but does not establish persistence, atomicity, timestamps,
+or absence of orphan records. It therefore must not be used alone to declare integral CR-05 compliance.

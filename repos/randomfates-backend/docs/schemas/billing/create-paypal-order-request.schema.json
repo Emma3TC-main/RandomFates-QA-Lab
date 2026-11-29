@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CreatePayPalOrderRequest",
+  "type": "object",
+  "required": ["planId"],
+  "properties": {
+    "planId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "successPath": {
+      "type": "string",
+      "default": "/billing/success"
+    },
+    "cancelPath": {
+      "type": "string",
+      "default": "/billing/cancel"
+    }
+  },
+  "additionalProperties": false
+}

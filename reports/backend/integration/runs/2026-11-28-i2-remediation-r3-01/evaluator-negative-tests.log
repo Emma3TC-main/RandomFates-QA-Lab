@@ -1,0 +1,9 @@
+evaluator_case=positive-multi-suite-and-single-suite: PASS; evaluator_exit=0
+evaluator_case=skip-without-root-skipped: PASS; evaluator_exit=1
+evaluator_case=omitted-case: PASS; evaluator_exit=1
+evaluator_case=omitted-suite: PASS; evaluator_exit=1
+evaluator_case=jest-error-element: PASS; evaluator_exit=1
+evaluator_case=malformed-junit: PASS; evaluator_exit=1
+evaluator_case=integration-fail-consolidated-pass: PASS; evaluator_exit=1
+evaluator_case=nonzero-jest-exit: PASS; evaluator_exit=1
+evaluator_case=coverage-gate-fail: PASS; evaluator_exit=1

@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<testsuites>
+  <testsuite name="BB-API-005 - Usuarios rol USER" file="BB-API\01-Lectura\BB-API-005.yml" errors="0" failures="0" skipped="0" tests="6" timestamp="2026-11-29T04:35:49.716" hostname="DESKTOP-LFBN0IP" time="0.282">
+    <testcase name="res.status eq 403" status="pass" classname="BB-API\01-Lectura\BB-API-005" time="0.047"/>
+    <testcase name="res.body.success isFalsy" status="pass" classname="BB-API\01-Lectura\BB-API-005" time="0.047"/>
+    <testcase name="res.body.message isString" status="pass" classname="BB-API\01-Lectura\BB-API-005" time="0.047"/>
+    <testcase name="BB-API-005 | HTTP 403" status="pass" classname="BB-API\01-Lectura\BB-API-005" time="0.047"/>
+    <testcase name="BB-API-005 | JSON y sobre de respuesta" status="pass" classname="BB-API\01-Lectura\BB-API-005" time="0.047"/>
+    <testcase name="BB-API-005 | Error funcional estructurado" status="pass" classname="BB-API\01-Lectura\BB-API-005" time="0.047"/>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,27 @@
+BB-API\01-Lectura\BB-API-010 (404 Not Found) - 41 ms
+Tests
+   ✓ BB-API-010 | HTTP 404
+   ✓ BB-API-010 | JSON y sobre de respuesta
+   ✓ BB-API-010 | Error funcional estructurado
+Assertions
+   ✓ res.status: eq 404
+   ✓ res.body.success: isFalsy
+   ✓ res.body.message: isString
+
+📊 Execution Summary
+┌───────────────┬──────────────┐
+│ Metric        │    Result    │
+├───────────────┼──────────────┤
+│ Status        │    ✓ PASS    │
+├───────────────┼──────────────┤
+│ Requests      │ 1 (1 Passed) │
+├───────────────┼──────────────┤
+│ Tests         │     3/3      │
+├───────────────┼──────────────┤
+│ Assertions    │     3/3      │
+├───────────────┼──────────────┤
+│ Duration (ms) │     319      │
+└───────────────┴──────────────┘
+Wrote html results to [PRIVATE_TEMP]\BB-API-010\results.html
+Wrote json results to [PRIVATE_TEMP]\BB-API-010\results.json
+Wrote junit results to [PRIVATE_TEMP]\BB-API-010\results.xml

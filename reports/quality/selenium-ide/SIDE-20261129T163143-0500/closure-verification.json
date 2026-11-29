@@ -1,0 +1,21 @@
+{
+  "runId": "SIDE-20261129T163143-0500",
+  "closedUTC": "2026-11-29T22:13:00.603866+00:00",
+  "test_execution_during_closure": false,
+  "project_format": "3.0",
+  "native_cases_confirmed": 12,
+  "final_PASS": 12,
+  "final_assertions_PASS": 38,
+  "historical_assertions_PASS": 41,
+  "SIDE010_history": [
+    "attempt1 BLOCKED, 3 prior assertions PASS",
+    "attempt2 PASS, 5 assertions PASS"
+  ],
+  "png_local": 12,
+  "original_manifest_entries_verified": 55,
+  "original_manifest_sha256": "66d45399aebf38c7d218e6b9bb47de6977b6cc89615abf238010134de2a0ff9a",
+  "privacy_text_files_checked": 46,
+  "privacy_findings": [],
+  "privacy_limitations": "Pattern scan and original privacy record; negative synthetic test strings preserved; no exhaustive OCR/secret certification",
+  "services_and_repository_state": "Historical scope-verification.json preserved; no new application requests, repository audit or service intervention"
+}

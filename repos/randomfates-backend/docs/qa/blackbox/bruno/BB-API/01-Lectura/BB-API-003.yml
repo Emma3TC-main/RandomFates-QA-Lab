@@ -1,0 +1,103 @@
+info:
+  name: BB-API-003 - Identidad token inválido
+  type: http
+  seq: 3
+  tags:
+  - BB-API
+  - Auth
+  - READ_ONLY
+http:
+  method: GET
+  url: '{{baseUrl}}/auth/me'
+  auth:
+    type: bearer
+    token: BB_API_TOKEN_INVALIDO_NO_ES_JWT
+runtime:
+  scripts:
+  - type: before-request
+    code: |-
+      function block(message) {
+        bru.runner.skipRequest();
+        throw new Error(message);
+      }
+      const caseId = "BB-API-003";
+      if (bru.getEnvVar("bbRunCase") !== caseId) {
+        block(caseId + ": NOT_EXECUTED; habilitar este ID expresamente en bbRunCase.");
+      }
+      const target = bru.interpolate("{{baseUrl}}").replace(/\/$/, "");
+      if (!/^https?:\/\/[^\s]+\/v1$/.test(target) || target.indexOf("{{") !== -1) {
+        block(caseId + ": configurar baseUrl HTTP(S) terminada en /v1.");
+      }
+  - type: tests
+    code: |-
+      test("BB-API-003 | HTTP 401", function () {
+        expect(res.getStatus()).to.equal(401);
+      });
+      const body = res.getBody();
+      test("BB-API-003 | JSON y sobre de respuesta", function () {
+        expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+        expect(body).to.be.an("object");
+        expect(body.success).to.equal(false);
+        expect(body.message).to.be.a("string");
+      });
+      test("BB-API-003 | Error funcional estructurado", function () {
+        expect(body.error).to.be.an("object");
+        expect(body.error.code).to.be.a("string").and.not.empty;
+        expect(body).not.to.have.property("stack");
+        expect(body.error).not.to.have.property("stack");
+      });
+  assertions:
+  - expression: res.status
+    operator: eq
+    value: '401'
+    description: BB-API-003 HTTP esperado
+  - expression: res.body.success
+    operator: isFalsy
+    description: BB-API-003 éxito/error; Tests exige booleano exacto
+  - expression: res.body.message
+    operator: isString
+    description: BB-API-003 mensaje estructurado
+settings:
+  encodeUrl: true
+  timeout: 15000
+  followRedirects: false
+  maxRedirects: 0
+  forwardAuthorizationHeader: false
+docs: |
+  # BB-API-003 — Identidad token inválido
+
+  Estado: NOT_EXECUTED. Fecha de diseño: 2026-11-28.
+
+  - Módulo: Auth
+  - Método y endpoint: GET /auth/me
+  - Objetivo funcional: Rechazar una credencial que no es JWT.
+  - Técnica: Partición inválida: formato de token
+  - Datos de entrada: {"auth": "invalid", "params": [], "body": null}
+  - Resultado esperado: HTTP 401; JSON; success=false; error.code no vacío.
+  - Precondiciones: Token sintético no secreto; no depende de cuentas reales.
+  - Habilitación: bbRunCase=BB-API-003. Entorno de lectura autorizado.
+  - Requisito asociado: REQ-BB-AUTH-01 (identificador de consultoría derivado/propuesto; no es un ID oficial del proyecto).
+  - Oráculo: Contrato importado: documentación funcional y códigos de ejemplo; pendiente de ratificación del responsable.
+  - Evidencia por recoger: BB-API-003_<fecha-hora>_<PASS-FAIL>_01.png; método, URL sin secretos, status, JSON anonimizado, Assertions y Tests; reporte saneado si se autoriza.
+  - Archivo: BB-API/01-Lectura/BB-API-003.yml
+
+  Aserciones declarativas: res.status eq 401; res.body.success isFalsy; message isString. Tests exige success booleano exacto, tipo JSON, sobre de respuesta, error cuando corresponde y reglas funcionales del caso. No hay aceptación de 500 ni de defectos conocidos.
+
+  ```javascript
+  test("BB-API-003 | HTTP 401", function () {
+    expect(res.getStatus()).to.equal(401);
+  });
+  const body = res.getBody();
+  test("BB-API-003 | JSON y sobre de respuesta", function () {
+    expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+    expect(body).to.be.an("object");
+    expect(body.success).to.equal(false);
+    expect(body.message).to.be.a("string");
+  });
+  test("BB-API-003 | Error funcional estructurado", function () {
+    expect(body.error).to.be.an("object");
+    expect(body.error.code).to.be.a("string").and.not.empty;
+    expect(body).not.to.have.property("stack");
+    expect(body.error).not.to.have.property("stack");
+  });
+  ```

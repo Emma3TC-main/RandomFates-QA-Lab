@@ -1,0 +1,258 @@
+{
+  "continuation_note": "Only uncompleted mobile/menu/zoom/help checks resumed. Four original axe scans and their captures preserved. Prior interruption was a Python/JavaScript selector escaping error, not a product finding.",
+  "contact_detail": {
+    "form": [
+      {
+        "name": "",
+        "type": "text",
+        "placeholder": "Tu nombre",
+        "labels": [],
+        "required": false,
+        "ariaRequired": null,
+        "ariaInvalid": null,
+        "describedBy": null,
+        "id": ""
+      },
+      {
+        "name": "",
+        "type": "email",
+        "placeholder": "correo@ejemplo.com",
+        "labels": [],
+        "required": false,
+        "ariaRequired": null,
+        "ariaInvalid": null,
+        "describedBy": null,
+        "id": ""
+      },
+      {
+        "name": "",
+        "type": "textarea",
+        "placeholder": "Escribe tu mensaje...",
+        "labels": [],
+        "required": false,
+        "ariaRequired": null,
+        "ariaInvalid": null,
+        "describedBy": null,
+        "id": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "type": "submit",
+        "disabled": false
+      },
+      {
+        "text": "Contactar soporte",
+        "type": "submit",
+        "disabled": false
+      },
+      {
+        "text": "Ver documentación",
+        "type": "submit",
+        "disabled": false
+      },
+      {
+        "text": "Enviar mensaje",
+        "type": "submit",
+        "disabled": false
+      },
+      {
+        "text": "Hablar con soporte",
+        "type": "submit",
+        "disabled": false
+      },
+      {
+        "text": "Conocer plataforma",
+        "type": "submit",
+        "disabled": false
+      },
+      {
+        "text": "Empezar ahora",
+        "type": "submit",
+        "disabled": false
+      },
+      {
+        "text": "Privacidad",
+        "type": "submit",
+        "disabled": false
+      },
+      {
+        "text": "Términos",
+        "type": "submit",
+        "disabled": false
+      },
+      {
+        "text": "Soporte",
+        "type": "submit",
+        "disabled": false
+      }
+    ],
+    "text": "RandomFates\n\nSistema operativo\n\nInicio\nAcerca\nContacto\nIngresar\nCrear cuenta\nEstamos aquí para ayudarte\nPonte en contacto con RandomFates\n\n¿Tienes dudas, sugerencias o necesitas ayuda con la plataforma? Nuestro equipo está disponible para ayudarte a crear mejores experiencias de sorteos digitales.\n\nContactar soporte\nVer documentación\nSoporte confiable\n\nTransparencia y asistencia en cada etapa.\n\nAyuda técnica y soporte\nConsultas sobre la plataforma\nFeedback y sugerencias\nColaboraciones y alianzas\n\nNuestro objetivo es mantener una comunicación cercana y ofrecer una experiencia profesional para cada usuario de la plataforma.\n\nCanales de contacto\n\nDiferentes formas de comunicarte con el equipo de RandomFates.\n\nCorreo electrónico\n\nContáctanos para soporte, dudas técnicas o colaboraciones.\n\ncontact@randomfates.com\nComunidad\n\nÚnete a nuestra comunidad y recibe novedades del proyecto.\n\nDiscord & Redes Sociales\nTiempo de respuesta\n\nRespondemos consultas lo más rápido posible para ayudarte.\n\nMenos de 24 horas\nEnvíanos un mensaje\n\nCompleta el formulario y nos pondremos en contacto contigo.\n\nNombre\nCorreo electrónico\nMensaje\nEnviar mensaje\nPreguntas frecuentes\n\nAlgunas dudas comunes sobre la plataforma.\n\n¿RandomFates es gratuito?\n\nSí, contamos con una modalidad gratuita para empezar a crear sorteos digitales.\n\n¿Puedo importar participantes?\n\nSí, puedes cargar participantes manualmente o mediante archivos CSV.\n\n¿Los resultados son verificables?\n\nLa plataforma utiliza mecanismos transparentes y auditables para garantizar confianza.\n\n¿Puedo usarlo en transmisiones en vivo?\n\nSí, RandomFates está pensado para experiencias interactivas y en tiempo real.\n\n¿Necesitas ayuda personalizada?\n\nNuestro equipo puede ayudarte con configuraciones, soporte técnico y orientación sobre cómo aprovechar mejor RandomFates.\n\nHablar con soporte\nConstruyamos mejores experiencias digitales\n\nRandomFates está diseñado para ayudar a comunidades, streamers, marcas y eventos a crear sorteos modernos y transparentes.\n\nConocer plataforma\nEmpezar ahora\nRandomFates\n\nSorteos digitales modernos\n\nPlataforma enfocada en experiencias interactivas, sorteos transparentes y dinámicas digitales modernas para comunidades, marcas y creadores de contenido.\n\nPlataforma\n\nResultados verificables\n\nSorteos diseñados para generar confianza y transparencia.\n\nExperiencias modernas\n\nInterfaces visuales dinámicas para eventos y comunidades.\n\n© 2026 RandomFates. Todos los derechos reservados.\n\nPrivacidad\nTérminos\nSoporte"
+  },
+  "final_network": [
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/static/js/bundle.js",
+      "status": 200,
+      "mimeType": "application/javascript"
+    },
+    {
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/health",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/static/media/Logo.ba6e5ee5808f1ffaf219.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/billing/plans",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/contact",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/static/js/bundle.js",
+      "status": 304,
+      "mimeType": "application/javascript"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/static/media/Logo.ba6e5ee5808f1ffaf219.png",
+      "status": 304,
+      "mimeType": "image/png"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/register",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/static/js/bundle.js",
+      "status": 200,
+      "mimeType": "application/javascript"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/static/media/Logo.ba6e5ee5808f1ffaf219.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/static/js/bundle.js",
+      "status": 200,
+      "mimeType": "application/javascript"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/static/media/Logo.ba6e5ee5808f1ffaf219.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/health",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/billing/plans",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/contact",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/static/js/bundle.js",
+      "status": 304,
+      "mimeType": "application/javascript"
+    },
+    {
+      "origin": "http://127.0.0.1:5173",
+      "path": "/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    }
+  ],
+  "blocked_requests": []
+}

@@ -1,0 +1,8 @@
+{
+  "text_files_checked": 61,
+  "embedded_html_json_checked": 4,
+  "private_artifact_or_secret_findings": [],
+  "public_png_count": 24,
+  "screenshots": "Inputs and identity fields masked at capture; selected account/admin/report images visually inspected. No OCR claim.",
+  "originals": "Retained outside repository in restricted QA workspace"
+}

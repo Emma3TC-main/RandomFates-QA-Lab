@@ -1,0 +1,79 @@
+{
+  "caseId": "I3-ATO-PAR-001",
+  "type": "AP",
+  "initial": {
+    "raffle": {
+      "id": "bca726f7-d850-40c5-8e79-0e985eb4d6e6",
+      "state": "DRAFT",
+      "metrics": {
+        "executions": 0,
+        "participants": 0
+      },
+      "publicTokenDigest": null
+    },
+    "participantsActive": 0,
+    "prizes": 0,
+    "executions": []
+  },
+  "requests": [
+    {
+      "status": 201,
+      "body": {
+        "success": true,
+        "message": "Importación de participantes completada",
+        "data": {
+          "id": "5a43917f-a694-447f-bf9d-7deca16db6a2",
+          "raffleId": "bca726f7-d850-40c5-8e79-0e985eb4d6e6",
+          "filename": "i3-race.csv",
+          "status": "COMPLETED",
+          "totalRecords": 1,
+          "processedRecords": 1,
+          "errors": [],
+          "createdAt": "2026-11-29T18:53:38.241Z"
+        }
+      }
+    },
+    {
+      "status": 500,
+      "body": {
+        "success": false,
+        "message": "\nInvalid `tx.participant.createMany()` invocation in\n/home/emma3tc/lab/randomfates/repos/randomfates-backend/src/modules/participants/services/participant.service.ts:206:28\n\n  203   },\n  204 });\n  205 \n→ 206 await tx.participant.createMany(\nUnique constraint failed on the fields: (`raffle_id`, `identifier`)",
+        "error": {
+          "code": "INTERNAL_SERVER_ERROR",
+          "details": {
+            "code": "P2002",
+            "meta": {
+              "modelName": "Participant",
+              "driverAdapterError": {
+                "name": "DriverAdapterError",
+                "cause": {
+                  "originalCode": "23505",
+                  "originalMessage": "duplicate key value violates unique constraint \"participants_raffle_id_identifier_key\"",
+                  "kind": "UniqueConstraintViolation",
+                  "constraint": {
+                    "fields": [
+                      "raffle_id",
+                      "identifier"
+                    ]
+                  }
+                }
+              }
+            },
+            "clientVersion": "7.8.0",
+            "name": "PrismaClientKnownRequestError"
+          }
+        }
+      }
+    }
+  ],
+  "final": {
+    "participantCount": 1,
+    "jobCount": 1
+  },
+  "invariants": {
+    "oneSuccessfulImport": true,
+    "oneParticipant": true,
+    "noPartialImportJob": true
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,3 @@
+integration_result=PASS
+functional_result=FAIL
+coverage_gate=PASS

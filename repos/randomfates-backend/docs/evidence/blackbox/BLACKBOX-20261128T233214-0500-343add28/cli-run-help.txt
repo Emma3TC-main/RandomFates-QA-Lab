@@ -1,0 +1,161 @@
+﻿Bru CLI 4.4.0
+bru.js run [paths...]
+
+Run one or more requests/folders
+
+Options:
+      --version                      Show version number               [boolean]
+  -h, --help                         Show help                         [boolean]
+  -r                                 Indicates a recursive run
+                                                      [boolean] [default: false]
+      --cacert                       CA certificate to verify peer against
+                                                                        [string]
+      --ignore-truststore            The specified custom CA certificate
+                                     (--cacert) will be used exclusively and the
+                                     default truststore is ignored, if this
+                                     option is specified. Evaluated in
+                                     combination with "--cacert" only.
+                                                      [boolean] [default: false]
+      --disable-cookies              Automatically save and sent cookies with
+                                     requests         [boolean] [default: false]
+      --env                          Environment variables              [string]
+      --env-file                     Path to environment file (.bru or .json) -
+                                     absolute or relative               [string]
+      --secrets-env-file             Path to a .env file with the secrets
+                                     provider config (BRUNO_* keys), used to
+                                     fetch the environment's external secrets.
+                                                                        [string]
+      --global-env                   Global environment name (requires
+                                     collection to be in a workspace)   [string]
+      --workspace-path               Path to workspace directory (auto-detected
+                                     if not provided)                   [string]
+      --env-var                      Overwrite a single environment variable,
+                                     multiple usages possible           [string]
+      --global-env-var               Overwrite a single global environment
+                                     variable, multiple usages possible [string]
+      --sandbox                      Javascript sandbox to use; available
+                                     sandboxes are "safe" (default) or
+                                     "developer"      [string] [default: "safe"]
+      --cache-modules                Share npm modules across script runs in the
+                                     developer sandbox[boolean] [default: false]
+      --experimental-cache-modules   Share npm modules across script runs in the
+                                     developer sandbox
+                    [deprecated: use --cache-modules] [boolean] [default: false]
+  -o, --output                       Path to write file results to      [string]
+  -f, --format                       Format of the file results; available
+                                     formats are "json" (default), "junit" or
+                                     "html"           [string] [default: "json"]
+      --reporter-json                Path to write json file results to [string]
+      --reporter-junit               Path to write junit file results to[string]
+      --reporter-html                Path to write html file results to [string]
+      --insecure                     Allow insecure server connections [boolean]
+      --tests-only                   Only run requests that have a test or
+                                     active assertion                  [boolean]
+      --bail                         Stop execution after a failure of a
+                                     request, test, or assertion       [boolean]
+      --parallel                     Execute CSV iterations in parallel instead
+                                     of sequentially                   [boolean]
+      --verbose                      Allow verbose output for debugging purposes
+                                                                       [boolean]
+      --csv-file-path                Path to the CSV file               [string]
+      --json-file-path               Path to the JSON data file         [string]
+      --iteration-count              Number of iterations               [string]
+      --reporter-skip-all-headers    Omit headers from the reporter output
+                                                      [boolean] [default: false]
+      --reporter-skip-headers        Skip specific headers from the reporter
+                                     output                [array] [default: []]
+      --reporter-skip-request-body   Omit request body from the reporter output
+                                                      [boolean] [default: false]
+      --reporter-skip-response-body  Omit response body from the reporter output
+                                                      [boolean] [default: false]
+      --reporter-skip-body           Omit both request and response bodies from
+                                     the reporter output
+                                                      [boolean] [default: false]
+      --client-cert-config           Path to the Client certificate config file
+                                     used for securing the connection in the
+                                     request                            [string]
+      --noproxy                      Disable all proxy settings (both
+                                     collection-defined and system proxies)
+                                                      [boolean] [default: false]
+      --cache-ssl-session            Enable SSL session caching — reuses TLS
+                                     sessions across requests for faster
+                                     handshakes       [boolean] [default: false]
+      --delay                        Delay between each requests (in
+                                     miliseconds)                       [number]
+      --tags                         Tags to include in the run, matched against
+                                     a request's own tags and its folders' tags
+                                                                        [string]
+      --exclude-tags                 Tags to exclude from the run, matched
+                                     against a request's own tags and its
+                                     folders' tags                      [string]
+
+Examples:
+  bru.js run request.bru                    Run a request
+  bru.js run request.bru --env local        Run a request with the environment
+                                            set to local
+  bru.js run request.bru --env-file         Run a request with the environment
+  env.bru                                   from env.bru file
+  bru.js run folder                         Run all requests in a folder
+  bru.js run folder -r                      Run all requests in a folder
+                                            recursively
+  bru.js run request.bru folder             Run a request and all requests in a
+                                            folder
+  bru.js run --reporter-skip-all-headers    Run all requests in a folder
+                                            recursively with omitted headers
+                                            from the reporter output
+  bru.js run --reporter-skip-request-body   Run all requests with request bodies
+                                            omitted from the reporter output
+  bru.js run --reporter-skip-response-body  Run all requests with response
+                                            bodies omitted from the reporter
+                                            output
+  bru.js run --reporter-skip-body           Run all requests with both request
+                                            and response bodies omitted from the
+                                            reporter output
+  bru.js run --reporter-skip-headers        Run all requests in a folder
+  "Authorization"                           recursively with skipped headers
+                                            from the reporter output
+  bru.js run request.bru --env local        Run a request with the environment
+  --env-var secret=xxx                      set to local and overwrite the
+                                            variable secret with value xxx
+  bru.js run request.bru --output           Run a request and write the results
+  results.json                              to results.json in the current
+                                            directory
+  bru.js run request.bru --output           Run a request and write the results
+  results.xml --format junit                to results.xml in junit format in
+                                            the current directory
+  bru.js run request.bru --output           Run a request and write the results
+  results.html --format html                to results.html in html format in
+                                            the current directory
+  bru.js run request.bru --reporter-junit   Run a request and write the results
+  results.xml --reporter-html results.html  to results.html in html format and
+                                            results.xml in junit format in the
+                                            current directory
+  bru.js run request.bru --tests-only       Run all requests that have a test
+  bru.js run request.bru --cacert           Use a custom CA certificate in
+  myCustomCA.pem                            combination with the default
+                                            truststore when validating the peer
+                                            of this request.
+  bru.js run folder --cacert                Use a custom CA certificate
+  myCustomCA.pem --ignore-truststore        exclusively when validating the
+                                            peers of the requests in the
+                                            specified folder.
+  bru.js run --client-cert-config           Run a request with Client
+  client-cert-config.json                   certificate configurations
+  bru.js run folder --delay delayInMs       Run a folder with given miliseconds
+                                            delay between each requests.
+  bru.js run --noproxy                      Run requests with system proxy
+                                            disabled
+  bru.js run folder --tags=hello,world      Run only requests with tags "hello"
+  --exclude-tags=skip                       or "world" and exclude any request
+                                            with tag "skip".
+  bru.js run folder --csv-file-path         Run all requests in a folder with
+  data.csv --parallel                       CSV data in parallel instead of
+                                            sequentially.
+  bru.js run request.bru --global-env       Run a request with the global
+  production                                environment set to production
+  bru.js run request.bru --global-env       Run a request with a global
+  production --workspace-path               environment from the specified
+  /path/to/workspace                        workspace
+  bru.js run request.bru --global-env       Run a request, overriding a global
+  production --global-env-var TOKEN=xxx     environment variable for this run
+                                            only

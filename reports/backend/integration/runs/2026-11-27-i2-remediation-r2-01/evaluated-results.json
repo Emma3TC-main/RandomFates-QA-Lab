@@ -1,0 +1,49 @@
+{
+  "integration": {
+    "tests": 38,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "consolidated": {
+    "tests": 122,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "coverage": {
+    "lines": {
+      "total": 1149,
+      "covered": 1129,
+      "skipped": 0,
+      "pct": 98.25
+    },
+    "statements": {
+      "total": 1210,
+      "covered": 1169,
+      "skipped": 0,
+      "pct": 96.61
+    },
+    "functions": {
+      "total": 189,
+      "covered": 185,
+      "skipped": 0,
+      "pct": 97.88
+    },
+    "branches": {
+      "total": 492,
+      "covered": 399,
+      "skipped": 0,
+      "pct": 81.09
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": 100
+    }
+  },
+  "integrationFunctional": true,
+  "functional": true,
+  "coverageGate": true
+}

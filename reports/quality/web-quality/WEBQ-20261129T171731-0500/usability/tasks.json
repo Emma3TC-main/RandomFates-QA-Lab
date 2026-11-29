@@ -1,0 +1,42 @@
+[
+  {
+    "ID": "TASK-01",
+    "Tarea": "Localizar registro desde enlace público",
+    "Interacciones": 1,
+    "Ruta_inicial": "/",
+    "Ruta_final": "/register",
+    "Tiempo_instrumentado_ms": null,
+    "Resultado_observado": "Formulario alcanzado; acción completada antes de interrupción del auxiliar; tiempo no persistido",
+    "Tipo_tiempo": "No disponible; no se inventa duración"
+  },
+  {
+    "ID": "TASK-02",
+    "Tarea": "Comprender feedback de registro vacío",
+    "Interacciones": 1,
+    "Ruta_inicial": "/register",
+    "Ruta_final": "/register",
+    "Tiempo_instrumentado_ms": null,
+    "Resultado_observado": "Completa correo, contraseña y confirmación.",
+    "Tipo_tiempo": "No disponible tras interrupción; evidencia JSON y PNG preservada"
+  },
+  {
+    "ID": "TASK-03",
+    "Tarea": "Localizar Contacto desde menú móvil usando teclado y puntero",
+    "Interacciones": 2,
+    "Ruta_inicial": "/",
+    "Ruta_final": "/contact",
+    "Tiempo_instrumentado_ms": 24,
+    "Resultado_observado": "Contacto accesible; menú se cierra",
+    "Tipo_tiempo": "Recorrido automatizado del evaluador; no participantes humanos"
+  },
+  {
+    "ID": "TASK-04",
+    "Tarea": "Localizar ayuda mediante Soporte",
+    "Interacciones": 1,
+    "Ruta_inicial": "/",
+    "Ruta_final": "/",
+    "Tiempo_instrumentado_ms": 9,
+    "Resultado_observado": "{\"before_url\": \"http://127.0.0.1:5173/\", \"after_url\": \"http://127.0.0.1:5173/\", \"visible_text_changed\": false, \"dialogs_before\": 0, \"dialogs_after\": 0, \"observation_duration_ms\": 9, \"limitation\": \"Bounded immediate observation; no assumption about a delayed external service\"}",
+    "Tipo_tiempo": "Recorrido instrumentado del evaluador; observación inmediata, no participantes"
+  }
+]

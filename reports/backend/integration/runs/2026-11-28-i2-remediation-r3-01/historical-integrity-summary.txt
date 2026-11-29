@@ -1,0 +1,8 @@
+historical_integrity_result=PASS
+r2_03_artifacts=295/295 PASS
+i1a_original_artifacts=6/6 PASS
+i1a_remediation_artifacts=8/8 PASS
+i1b_artifacts=42/42 PASS
+r2_historical_inputs_vs_current_r3_exit=1
+r2_historical_inputs_vs_current_r3=INFORMATIONAL_EXPECTED_DIVERGENCE
+interpretation=R2 input hashes describe its historical execution inputs; R3 changed authorized QA/docs inputs and seals its own before/after manifest.

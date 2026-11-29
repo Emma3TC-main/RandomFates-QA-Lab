@@ -1,0 +1,41 @@
+services:
+  postgres-blackbox:
+    image: postgres:16-alpine
+    container_name: randomfates-blackbox-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${BLACKBOX_DB_NAME}
+      POSTGRES_USER: ${BLACKBOX_DB_USER}
+      POSTGRES_PASSWORD: ${BLACKBOX_DB_PASSWORD}
+    ports:
+      - "127.0.0.1:${BLACKBOX_DB_PORT}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    labels:
+      randomfates.qa.scope: blackbox
+      randomfates.qa.owner: academic-qa
+      randomfates.qa.disposable: "true"
+    volumes:
+      - blackbox_pgdata:/var/lib/postgresql/data
+    networks:
+      - blackbox_net
+
+volumes:
+  blackbox_pgdata:
+    name: randomfates_blackbox_pgdata
+    labels:
+      randomfates.qa.scope: blackbox
+      randomfates.qa.owner: academic-qa
+      randomfates.qa.disposable: "true"
+
+networks:
+  blackbox_net:
+    name: randomfates-blackbox_net
+    labels:
+      randomfates.qa.scope: blackbox
+      randomfates.qa.owner: academic-qa
+      randomfates.qa.disposable: "true"
+

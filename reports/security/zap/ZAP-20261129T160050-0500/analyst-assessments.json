@@ -1,0 +1,16 @@
+[
+  {
+    "pluginId": "10096",
+    "evidence": "1836589329",
+    "context": "React Router comment links to GitHub issuecomment-1836589329",
+    "assessment": "False positive for timestamp disclosure: identifier in a comment URL",
+    "native_alert_modified": false
+  },
+  {
+    "pluginId": "10096",
+    "evidence": "2080374784",
+    "context": "lanes & 2080374784 ? \"Idle\" : \"Other\"",
+    "assessment": "False positive for timestamp disclosure: JavaScript bitmask constant",
+    "native_alert_modified": false
+  }
+]

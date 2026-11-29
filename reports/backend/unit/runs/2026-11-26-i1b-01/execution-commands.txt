@@ -1,0 +1,19 @@
+Working directory: /home/emma3tc/lab/randomfates/repos/randomfates-backend
+
+./node_modules/.bin/tsc -p tsconfig.json --noEmit
+Exit code: 0
+
+./node_modules/.bin/tsc -p tsconfig.test.json --noEmit
+Exit code: 0
+
+./node_modules/.bin/jest --config jest.unit.i1b.config.cjs --runInBand --coverage=false --reporters=default
+Exit code: 0
+Diagnostic result: 3 suites PASS; 25 tests PASS.
+
+./node_modules/.bin/jest --config jest.unit.i1b.config.cjs --listTests
+Exit code: 0
+Discovered: exactly the three specs under tests/i1b/unit.
+
+./node_modules/.bin/jest --config jest.unit.i1b.config.cjs --ci --coverage --runInBand
+Exit code: 0
+Formal result: 3 suites PASS; 25 tests PASS; 0 skipped.

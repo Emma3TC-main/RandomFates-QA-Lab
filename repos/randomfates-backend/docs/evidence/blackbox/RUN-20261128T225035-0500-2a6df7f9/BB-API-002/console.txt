@@ -1,0 +1,35 @@
+﻿toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+BB-API\01-Lectura\BB-API-002 (401 Unauthorized) - 25 ms
+Tests
+   ✓ BB-API-002 | HTTP 401
+   ✓ BB-API-002 | JSON y sobre de respuesta
+   ✓ BB-API-002 | Error funcional estructurado
+Assertions
+   ✓ res.status: eq 401
+   ✓ res.body.success: isFalsy
+   ✓ res.body.message: isString
+
+📊 Execution Summary
+┌───────────────┬──────────────┐
+│ Metric        │    Result    │
+├───────────────┼──────────────┤
+│ Status        │    ✓ PASS    │
+├───────────────┼──────────────┤
+│ Requests      │ 1 (1 Passed) │
+├───────────────┼──────────────┤
+│ Tests         │     3/3      │
+├───────────────┼──────────────┤
+│ Assertions    │     3/3      │
+├───────────────┼──────────────┤
+│ Duration (ms) │     297      │
+└───────────────┴──────────────┘
+Wrote html results to QA-BB\evidencias\RUN-20261128T225035-0500-2a6df7f9\BB-API-002\results.html
+Wrote json results to QA-BB\evidencias\RUN-20261128T225035-0500-2a6df7f9\BB-API-002\results.json
+Wrote junit results to QA-BB\evidencias\RUN-20261128T225035-0500-2a6df7f9\BB-API-002\results.xml

@@ -1,0 +1,8 @@
+{
+  "text_files_checked": 42,
+  "findings": [],
+  "authentication": "None. No Blackbox credential, OTP or token was fetched.",
+  "synthetic_literals": "side.consultoria@example.invalid, Negativa8A/Negativa8B and 7-character strings are deliberately invalid registration test data, never credentials of a created account. Preserved for repeatability.",
+  "screenshots": "Actual GUI captures; representative images visually reviewed. Login fields were cleared before final screenshots. No exhaustive OCR claim.",
+  "private_artifacts": "Source references, complete app state and intermediate observations retained under restricted LOCALAPPDATA directory."
+}

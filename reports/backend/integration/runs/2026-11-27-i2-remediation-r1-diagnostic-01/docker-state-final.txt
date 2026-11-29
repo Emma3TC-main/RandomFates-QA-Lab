@@ -1,0 +1,6 @@
+randomfates-i2-postgres|postgres:16-alpine|Up About an hour (healthy)|127.0.0.1:55432->5432/tcp|randomfates-i2|postgres-i2
+randomfates-adminer|adminer:latest|Up 50 minutes|127.0.0.1:8080->8080/tcp|infra|adminer
+randomfates-postgres|postgres:16-alpine|Up 50 minutes (healthy)|127.0.0.1:5432->5432/tcp|infra|postgres
+randomfates-mailpit|axllent/mailpit:latest|Up 50 minutes (healthy)|127.0.0.1:1025->1025/tcp, 127.0.0.1:8025->8025/tcp, 1110/tcp|infra|mailpit
+infra_randomfates_pgdata|local|infra|randomfates_pgdata|
+randomfates_i2_pgdata|local|randomfates-i2|randomfates_i2_pgdata|i2

@@ -1,0 +1,13 @@
+{
+  "independent_post_run_check": true,
+  "local_private_directories_remaining_for_this_run": 0,
+  "lab_private_file_modes": {
+    ".env.blackbox": "0600",
+    "runtime/fixture-manifest.private.json": "0600",
+    "runtime/bruno-vars.local.env": "0600",
+    "runtime/api.private.log": "0600"
+  },
+  "remote_private_otp_log_empty": true,
+  "raw_sensitive_artifacts_archived": false,
+  "note": "Independent post-run filesystem/SSH check; no secret values read or emitted in that check."
+}

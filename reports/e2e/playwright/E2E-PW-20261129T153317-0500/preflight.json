@@ -1,0 +1,109 @@
+{
+  "playwright": "1.55.1",
+  "node": "v22.23.2",
+  "browser": "158.0.8127.88",
+  "channel": "chrome",
+  "headed": true,
+  "frontStatus": 200,
+  "healthStatus": 200,
+  "network": [
+    {
+      "method": "GET",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/health",
+      "status": 200
+    }
+  ],
+  "headings": [
+    "RandomFates",
+    "Sorteos digitales en tiempo real",
+    "Todo lo que necesitas para sortear",
+    "Participantes",
+    "Transparencia",
+    "Escalable",
+    "Múltiples Premios",
+    "Animaciones en Vivo",
+    "Acceso Compartido",
+    "2.4M+",
+    "98K+",
+    "99.9%",
+    "120+",
+    "Monitoreo en tiempo real",
+    "Roulette #2041",
+    "Slots #883",
+    "Random Draw #712",
+    "Comunidades que confían en RandomFates",
+    "Carlos",
+    "Lucía",
+    "Matías",
+    "Valeria R.",
+    "Andrés G.",
+    "Sofía M.",
+    "Del Excel manual a una plataforma transparente",
+    "Problemas comunes",
+    "Qué ofrece RandomFates",
+    "Cuatro pasos hasta tu próximo ganador",
+    "Crea tu sorteo",
+    "Carga participantes",
+    "Ejecuta en vivo",
+    "Comparte resultados",
+    "El frontend no decide el ganador",
+    "Confianza por diseño",
+    "¿Cómo se valida el resultado?",
+    "¿Qué se almacena?",
+    "¿Puedo exportarlo?",
+    "Planes simples para empezar y escalar",
+    "Free",
+    "Premium Mensual",
+    "Premium Anual",
+    "¿Listo para tu próximo sorteo?",
+    "RandomFates",
+    "Plataforma"
+  ],
+  "links": [
+    {
+      "text": "RandomFates\n\nSistema operativo",
+      "href": "/"
+    },
+    {
+      "text": "Inicio",
+      "href": "/"
+    },
+    {
+      "text": "Acerca",
+      "href": "/about"
+    },
+    {
+      "text": "Contacto",
+      "href": "/contact"
+    },
+    {
+      "text": "Ingresar",
+      "href": "/login"
+    },
+    {
+      "text": "Crear cuenta",
+      "href": "/register"
+    },
+    {
+      "text": "Mi cuenta",
+      "href": "/account"
+    },
+    {
+      "text": "RandomFates\n\nSorteos digitales modernos",
+      "href": "/"
+    }
+  ],
+  "buttons": [
+    "Empezar ahora",
+    "Ver juegos →",
+    "Empezar gratis",
+    "Pagar con PayPal Sandbox",
+    "Pagar con PayPal Sandbox",
+    "Crear cuenta",
+    "Privacidad",
+    "Términos",
+    "Soporte"
+  ],
+  "compatibility": "Windows10 documented in Playwright1.55.1; installed Chrome158 successfully launched and exercised, beyond release-tested Chrome140"
+}

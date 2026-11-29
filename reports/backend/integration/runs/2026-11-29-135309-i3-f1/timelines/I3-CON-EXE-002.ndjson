@@ -1,0 +1,2 @@
+{"caseId":"I3-CON-EXE-002","phase":"cancel-validated","monotonicNs":"4089785979024","wallClock":"2026-11-29T18:53:35.948Z","details":{"state":"ACTIVE"}}
+{"caseId":"I3-CON-EXE-002","phase":"execution-completed","monotonicNs":"4089845691638","wallClock":"2026-11-29T18:53:36.007Z","details":{"status":201}}

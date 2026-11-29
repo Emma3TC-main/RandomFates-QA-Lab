@@ -1,0 +1,16 @@
+{
+  "payload_files_verified": 155,
+  "archive_sha256": "26a464d761647298682d20d3a256003b17d56489388c4e951a0dca8cd558523a",
+  "remote_root": "/home/emma3tc/lab/randomfates/reports/quality/web-quality/WEBQ-20261129T171731-0500",
+  "remote_preserved_scope_baselines": [
+    "scope-before.json",
+    "scope-after.json"
+  ],
+  "payload_hashes_match": true,
+  "runId": "WEBQ-20261129T171731-0500",
+  "utc": "2026-11-29T22:43:52.495468+00:00",
+  "transport": "SSH/SCP public ZIP; removed after extraction",
+  "private_files_transferred": false,
+  "expected_final_public_files": 156,
+  "final_manifest": "SHA256SUMS.txt contains this receipt; receipt and final manifest receive a separate final remote hash check"
+}

@@ -1,0 +1,230 @@
+{
+  "caseId": "I3-CON-PAR-001-DELETE",
+  "parentCase": "I3-CON-PAR-001",
+  "type": "AP",
+  "initial": {
+    "raffle": {
+      "id": "37b30e04-d57d-49b3-be18-6ce821d658c4",
+      "state": "ACTIVE",
+      "metrics": {
+        "prizes": 2,
+        "participants": 3
+      },
+      "publicTokenDigest": "<redacted:sha256:af0c189397c4fbffda4eae7e4d107f062cbe9128bfaeb709de311f019b1bbe84>"
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": []
+  },
+  "requests": {
+    "mutation": {
+      "status": 200,
+      "body": {
+        "success": true,
+        "message": "Participante eliminado lógicamente",
+        "data": {
+          "id": "d2ec3465-817f-4e58-a2db-6cc8ac4c8f29",
+          "raffleId": "37b30e04-d57d-49b3-be18-6ce821d658c4",
+          "fullName": "I3 participant-delete-p-1",
+          "identifier": "PARTICIPANT-DELETE-P-1",
+          "email": null,
+          "source": "MANUAL",
+          "metadata": {},
+          "createdAt": "2026-11-29T18:53:36.350Z",
+          "updatedAt": "2026-11-29T18:53:36.462Z",
+          "deletedAt": "2026-11-29T18:53:36.461Z"
+        }
+      }
+    },
+    "execution": {
+      "status": 201,
+      "body": {
+        "success": true,
+        "message": "Sorteo ejecutado correctamente",
+        "data": {
+          "id": "9706fa80-f7c3-454b-9cef-107ae8f80c6a",
+          "raffleId": "37b30e04-d57d-49b3-be18-6ce821d658c4",
+          "status": "SUCCESS",
+          "seedHash": "af724e27aa0cb74db256330a0f0cad94fb48e4a8095526e42b29a748047e4d8c",
+          "durationMs": 50,
+          "startedAt": "2026-11-29T18:53:36.456Z",
+          "finishedAt": "2026-11-29T18:53:36.493Z",
+          "raffle": {
+            "id": "37b30e04-d57d-49b3-be18-6ce821d658c4",
+            "userId": "4783ff7d-2429-45ed-9c99-a6d362889546",
+            "title": "I3 participant-delete",
+            "description": null,
+            "type": "RANDOM_PICKER",
+            "state": "FINISHED",
+            "configuration": {},
+            "metrics": {
+              "prizes": 2,
+              "winners": 2,
+              "seedHash": "af724e27aa0cb74db256330a0f0cad94fb48e4a8095526e42b29a748047e4d8c",
+              "participants": 3,
+              "fairnessPolicy": {
+                "recentWinnerWindow": 0,
+                "excludeRecentWinners": false
+              },
+              "lastExecutionId": "9706fa80-f7c3-454b-9cef-107ae8f80c6a",
+              "randomEngineVersion": "UNIFORM_CRYPTO_SHUFFLE_V2"
+            },
+            "publicToken": "<redacted:sha256:dced5d41400b828e592a23382edb01d18f67db547ff035611f29797a3d58dea2>",
+            "isPublic": true,
+            "createdAt": "2026-11-29T18:53:36.329Z",
+            "updatedAt": "2026-11-29T18:53:36.488Z",
+            "deletedAt": null
+          },
+          "result": {
+            "id": "cd1babfa-e346-44ea-8eb0-1f86d379800e",
+            "executionId": "9706fa80-f7c3-454b-9cef-107ae8f80c6a",
+            "verificationHash": "00466528911e06600f6c3f8181c1d59f16e57df46b2acaba4091523b81507bb6",
+            "createdAt": "2026-11-29T18:53:36.478Z",
+            "winners": [
+              {
+                "id": "1a929893-5c8e-4494-a402-07a7ca673be4",
+                "resultId": "cd1babfa-e346-44ea-8eb0-1f86d379800e",
+                "participantId": "d2ec3465-817f-4e58-a2db-6cc8ac4c8f29",
+                "prizeId": "9cea4f51-9201-4b58-9fae-e93f51084309",
+                "position": 1,
+                "createdAt": "2026-11-29T18:53:36.478Z",
+                "participant": {
+                  "id": "d2ec3465-817f-4e58-a2db-6cc8ac4c8f29",
+                  "raffleId": "37b30e04-d57d-49b3-be18-6ce821d658c4",
+                  "fullName": "I3 participant-delete-p-1",
+                  "identifier": "PARTICIPANT-DELETE-P-1",
+                  "email": null,
+                  "source": "MANUAL",
+                  "metadata": {},
+                  "createdAt": "2026-11-29T18:53:36.350Z",
+                  "updatedAt": "2026-11-29T18:53:36.462Z",
+                  "deletedAt": "2026-11-29T18:53:36.461Z"
+                },
+                "prize": {
+                  "id": "9cea4f51-9201-4b58-9fae-e93f51084309",
+                  "raffleId": "37b30e04-d57d-49b3-be18-6ce821d658c4",
+                  "name": "participant-delete-prize-1",
+                  "description": null,
+                  "quantity": 1,
+                  "createdAt": "2026-11-29T18:53:36.393Z"
+                }
+              },
+              {
+                "id": "8289189b-627d-4ed5-83ed-4e1f8e66e837",
+                "resultId": "cd1babfa-e346-44ea-8eb0-1f86d379800e",
+                "participantId": "547afa82-f385-4be2-9dac-b1f714b9c0f1",
+                "prizeId": "8b4a10f3-90c0-42c1-bb74-19459f08bdb9",
+                "position": 2,
+                "createdAt": "2026-11-29T18:53:36.478Z",
+                "participant": {
+                  "id": "547afa82-f385-4be2-9dac-b1f714b9c0f1",
+                  "raffleId": "37b30e04-d57d-49b3-be18-6ce821d658c4",
+                  "fullName": "I3 participant-delete-p-3",
+                  "identifier": "PARTICIPANT-DELETE-P-3",
+                  "email": null,
+                  "source": "MANUAL",
+                  "metadata": {},
+                  "createdAt": "2026-11-29T18:53:36.383Z",
+                  "updatedAt": "2026-11-29T18:53:36.383Z",
+                  "deletedAt": null
+                },
+                "prize": {
+                  "id": "8b4a10f3-90c0-42c1-bb74-19459f08bdb9",
+                  "raffleId": "37b30e04-d57d-49b3-be18-6ce821d658c4",
+                  "name": "participant-delete-prize-2",
+                  "description": null,
+                  "quantity": 1,
+                  "createdAt": "2026-11-29T18:53:36.403Z"
+                }
+              }
+            ]
+          },
+          "events": [
+            {
+              "id": "764aabfa-1a0e-47a2-acd2-f59669d98284",
+              "executionId": "9706fa80-f7c3-454b-9cef-107ae8f80c6a",
+              "eventType": "ExecutionFinished",
+              "payload": {
+                "status": "SUCCESS"
+              },
+              "createdAt": "2026-11-29T18:53:36.496Z"
+            },
+            {
+              "id": "8d751f24-14e9-4589-94ae-f68979d8cf90",
+              "executionId": "9706fa80-f7c3-454b-9cef-107ae8f80c6a",
+              "eventType": "ExecutionStarted",
+              "payload": {
+                "status": "VALIDATING",
+                "raffleId": "37b30e04-d57d-49b3-be18-6ce821d658c4"
+              },
+              "createdAt": "2026-11-29T18:53:36.470Z"
+            },
+            {
+              "id": "9efa6011-7ab5-444b-910c-9613612bf184",
+              "executionId": "9706fa80-f7c3-454b-9cef-107ae8f80c6a",
+              "eventType": "ResultGenerated",
+              "payload": {
+                "resultId": "cd1babfa-e346-44ea-8eb0-1f86d379800e",
+                "verificationHash": "00466528911e06600f6c3f8181c1d59f16e57df46b2acaba4091523b81507bb6"
+              },
+              "createdAt": "2026-11-29T18:53:36.491Z"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "final": {
+    "raffle": {
+      "id": "37b30e04-d57d-49b3-be18-6ce821d658c4",
+      "state": "FINISHED",
+      "metrics": {
+        "prizes": 2,
+        "winners": 2,
+        "seedHash": "af724e27aa0cb74db256330a0f0cad94fb48e4a8095526e42b29a748047e4d8c",
+        "participants": 3,
+        "fairnessPolicy": {
+          "recentWinnerWindow": 0,
+          "excludeRecentWinners": false
+        },
+        "lastExecutionId": "9706fa80-f7c3-454b-9cef-107ae8f80c6a",
+        "randomEngineVersion": "UNIFORM_CRYPTO_SHUFFLE_V2"
+      },
+      "publicTokenDigest": "<redacted:sha256:af0c189397c4fbffda4eae7e4d107f062cbe9128bfaeb709de311f019b1bbe84>"
+    },
+    "participantsActive": 2,
+    "prizes": 2,
+    "executions": [
+      {
+        "id": "9706fa80-f7c3-454b-9cef-107ae8f80c6a",
+        "status": "SUCCESS",
+        "seedHash": "af724e27aa0cb74db256330a0f0cad94fb48e4a8095526e42b29a748047e4d8c",
+        "finishedAt": {},
+        "durationMs": 50,
+        "resultId": "cd1babfa-e346-44ea-8eb0-1f86d379800e",
+        "verificationHash": "00466528911e06600f6c3f8181c1d59f16e57df46b2acaba4091523b81507bb6",
+        "winners": [
+          {
+            "participantId": "d2ec3465-817f-4e58-a2db-6cc8ac4c8f29",
+            "prizeId": "9cea4f51-9201-4b58-9fae-e93f51084309",
+            "position": 1
+          },
+          {
+            "participantId": "547afa82-f385-4be2-9dac-b1f714b9c0f1",
+            "prizeId": "8b4a10f3-90c0-42c1-bb74-19459f08bdb9",
+            "position": 2
+          }
+        ],
+        "events": [
+          "ExecutionFinished",
+          "ExecutionStarted",
+          "ResultGenerated"
+        ]
+      }
+    ]
+  },
+  "invariants": {
+    "mutationRejectedAfterExecutionSnapshot": false
+  },
+  "verdict": "FAIL"
+}

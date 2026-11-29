@@ -1,0 +1,36 @@
+{
+  "runId": "SIDE-20261129T163143-0500",
+  "planned": 12,
+  "executed_unique": 12,
+  "native_play_invocations": 13,
+  "final_results": {
+    "PASS": 12,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT_APPLICABLE": 0,
+    "NOT_EXECUTED": 0
+  },
+  "history_results": {
+    "PASS": 12,
+    "BLOCKED": 1,
+    "FAIL": 0
+  },
+  "final_commands_passed": 133,
+  "final_assertions_passed": 38,
+  "all_attempt_assertions_executed": 41,
+  "all_attempt_assertions_passed": 41,
+  "native_lifecycle": {
+    "prep": 13,
+    "finished": 12,
+    "stopped": 1
+  },
+  "confirmed_functional_defects": [],
+  "tool_script_issues": [
+    "SIDE-010 type empty cleared DOM without the expected React validation transition; use actual Backspace keys",
+    "Empty wait timeout was unbounded in installed runtime; explicit 10000 ms added",
+    "Repeat observer initially read prior skipped state; reconciled same invocation using new prep/finished events, without another run"
+  ],
+  "standalone_side_runner_test_execution": false,
+  "junit_generated": false,
+  "public_png": 12
+}

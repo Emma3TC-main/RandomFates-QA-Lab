@@ -1,0 +1,120 @@
+info:
+  name: BB-API-004 - Identidad válida
+  type: http
+  seq: 4
+  tags:
+  - BB-API
+  - Auth
+  - READ_ONLY
+http:
+  method: GET
+  url: '{{baseUrl}}/auth/me'
+  auth:
+    type: bearer
+    token: '{{bbTokenUser}}'
+runtime:
+  scripts:
+  - type: before-request
+    code: |-
+      function block(message) {
+        bru.runner.skipRequest();
+        throw new Error(message);
+      }
+      const caseId = "BB-API-004";
+      if (bru.getEnvVar("bbRunCase") !== caseId) {
+        block(caseId + ": NOT_EXECUTED; habilitar este ID expresamente en bbRunCase.");
+      }
+      const target = bru.interpolate("{{baseUrl}}").replace(/\/$/, "");
+      if (!/^https?:\/\/[^\s]+\/v1$/.test(target) || target.indexOf("{{") !== -1) {
+        block(caseId + ": configurar baseUrl HTTP(S) terminada en /v1.");
+      }
+      const required = ["bbUserId", "bbTokenUser"];
+      required.forEach(function (name) {
+        const value = bru.getEnvVar(name);
+        if (typeof value !== "string" || !value.trim() || value.indexOf("{{") !== -1) {
+          block(caseId + ": falta variable " + name + "; NOT_EXECUTED.");
+        }
+      });
+  - type: tests
+    code: |-
+      test("BB-API-004 | HTTP 200", function () {
+        expect(res.getStatus()).to.equal(200);
+      });
+      const body = res.getBody();
+      test("BB-API-004 | JSON y sobre de respuesta", function () {
+        expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+        expect(body).to.be.an("object");
+        expect(body.success).to.equal(true);
+        expect(body.message).to.be.a("string");
+      });
+      test("BB-API-004 | Campo data presente", function () {
+        expect(body).to.have.property("data");
+      });
+      test("Identidad corresponde al usuario y no expone contraseña", function () {
+        expect(body.data).to.be.an("object");
+        expect(body.data.id).to.equal(bru.getEnvVar("bbUserId"));
+        expect(body.data.email).to.be.a("string");
+        expect(body.data.role).to.equal("USER");
+        expect(body.data.isActive).to.equal(true);
+        ["password", "passwordHash", "refreshToken"].forEach(function (key) { expect(body.data).not.to.have.property(key); });
+      });
+  assertions:
+  - expression: res.status
+    operator: eq
+    value: '200'
+    description: BB-API-004 HTTP esperado
+  - expression: res.body.success
+    operator: isTruthy
+    description: BB-API-004 éxito/error; Tests exige booleano exacto
+  - expression: res.body.message
+    operator: isString
+    description: BB-API-004 mensaje estructurado
+settings:
+  encodeUrl: true
+  timeout: 15000
+  followRedirects: false
+  maxRedirects: 0
+  forwardAuthorizationHeader: false
+docs: |
+  # BB-API-004 — Identidad válida
+
+  Estado: NOT_EXECUTED. Fecha de diseño: 2026-11-28.
+
+  - Módulo: Auth
+  - Método y endpoint: GET /auth/me
+  - Objetivo funcional: Devolver la identidad de la cuenta autenticada sin secretos.
+  - Técnica: Partición válida
+  - Datos de entrada: {"auth": "user", "params": [], "body": null}
+  - Resultado esperado: HTTP 200; JSON; success=true; data presente. Comprobaciones funcionales adicionales en Tests.
+  - Precondiciones: Cuenta QA USER activa; bbTokenUser vigente; bbUserId corresponde a ese token.
+  - Habilitación: bbRunCase=BB-API-004. Entorno de lectura autorizado.
+  - Requisito asociado: REQ-BB-AUTH-02 (identificador de consultoría derivado/propuesto; no es un ID oficial del proyecto).
+  - Oráculo: Contrato importado: documentación funcional y códigos de ejemplo; pendiente de ratificación del responsable.
+  - Evidencia por recoger: BB-API-004_<fecha-hora>_<PASS-FAIL>_01.png; método, URL sin secretos, status, JSON anonimizado, Assertions y Tests; reporte saneado si se autoriza.
+  - Archivo: BB-API/01-Lectura/BB-API-004.yml
+
+  Aserciones declarativas: res.status eq 200; res.body.success isTruthy; message isString. Tests exige success booleano exacto, tipo JSON, sobre de respuesta, error cuando corresponde y reglas funcionales del caso. No hay aceptación de 500 ni de defectos conocidos.
+
+  ```javascript
+  test("BB-API-004 | HTTP 200", function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+  const body = res.getBody();
+  test("BB-API-004 | JSON y sobre de respuesta", function () {
+    expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+    expect(body).to.be.an("object");
+    expect(body.success).to.equal(true);
+    expect(body.message).to.be.a("string");
+  });
+  test("BB-API-004 | Campo data presente", function () {
+    expect(body).to.have.property("data");
+  });
+  test("Identidad corresponde al usuario y no expone contraseña", function () {
+    expect(body.data).to.be.an("object");
+    expect(body.data.id).to.equal(bru.getEnvVar("bbUserId"));
+    expect(body.data.email).to.be.a("string");
+    expect(body.data.role).to.equal("USER");
+    expect(body.data.isActive).to.equal(true);
+    ["password", "passwordHash", "refreshToken"].forEach(function (key) { expect(body.data).not.to.have.property(key); });
+  });
+  ```

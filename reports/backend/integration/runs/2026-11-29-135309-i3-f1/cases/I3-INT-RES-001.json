@@ -1,0 +1,214 @@
+{
+  "caseId": "I3-INT-RES-001",
+  "type": "AP",
+  "initial": {
+    "raffle": {
+      "id": "a413ef58-28ab-4e46-ba3e-53558a6a1e09",
+      "state": "ACTIVE",
+      "metrics": {
+        "prizes": 2,
+        "participants": 3
+      },
+      "publicTokenDigest": "<redacted:sha256:f4cb410ff5d3ea18f884cabeeb403e00f0145ca12457bad9352ddd69aa7e74a9>"
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": []
+  },
+  "requests": [
+    {
+      "status": 201,
+      "body": {
+        "success": true,
+        "message": "Sorteo ejecutado correctamente",
+        "data": {
+          "id": "68765c06-ad3e-435a-871a-47f5196514a0",
+          "raffleId": "a413ef58-28ab-4e46-ba3e-53558a6a1e09",
+          "status": "SUCCESS",
+          "seedHash": "b6c434238ebc274eef63ab405685395939550bac812662ace4583e993dc5843d",
+          "durationMs": 36,
+          "startedAt": "2026-11-29T18:53:38.513Z",
+          "finishedAt": "2026-11-29T18:53:38.541Z",
+          "raffle": {
+            "id": "a413ef58-28ab-4e46-ba3e-53558a6a1e09",
+            "userId": "8d70907f-1ab1-4f3a-958c-389689e5b9d9",
+            "title": "I3 healthy-integrity",
+            "description": null,
+            "type": "RANDOM_PICKER",
+            "state": "FINISHED",
+            "configuration": {},
+            "metrics": {
+              "prizes": 2,
+              "winners": 2,
+              "seedHash": "b6c434238ebc274eef63ab405685395939550bac812662ace4583e993dc5843d",
+              "participants": 3,
+              "fairnessPolicy": {
+                "recentWinnerWindow": 0,
+                "excludeRecentWinners": false
+              },
+              "lastExecutionId": "68765c06-ad3e-435a-871a-47f5196514a0",
+              "randomEngineVersion": "UNIFORM_CRYPTO_SHUFFLE_V2"
+            },
+            "publicToken": "<redacted:sha256:7d8598e08b6efae8258dfcfca9eacde439863ead5cb760c836ac82f793f3d7d0>",
+            "isPublic": true,
+            "createdAt": "2026-11-29T18:53:38.399Z",
+            "updatedAt": "2026-11-29T18:53:38.535Z",
+            "deletedAt": null
+          },
+          "result": {
+            "id": "dbe06dbd-3798-4d6e-8384-7744538516fe",
+            "executionId": "68765c06-ad3e-435a-871a-47f5196514a0",
+            "verificationHash": "a1ee52abd1aae1acf7e50559990d6dab936203bddbf634d336de405e7c215d70",
+            "createdAt": "2026-11-29T18:53:38.525Z",
+            "winners": [
+              {
+                "id": "9cd4af72-a05c-4a87-b003-c44e9527dc16",
+                "resultId": "dbe06dbd-3798-4d6e-8384-7744538516fe",
+                "participantId": "dadca8ef-305a-4d94-ae36-6facfc1e916e",
+                "prizeId": "b7e55c9e-6e7f-4985-b2c3-4841a5fc7d3c",
+                "position": 1,
+                "createdAt": "2026-11-29T18:53:38.525Z",
+                "participant": {
+                  "id": "dadca8ef-305a-4d94-ae36-6facfc1e916e",
+                  "raffleId": "a413ef58-28ab-4e46-ba3e-53558a6a1e09",
+                  "fullName": "I3 healthy-integrity-p-2",
+                  "identifier": "HEALTHY-INTEGRITY-P-2",
+                  "email": null,
+                  "source": "MANUAL",
+                  "metadata": {},
+                  "createdAt": "2026-11-29T18:53:38.438Z",
+                  "updatedAt": "2026-11-29T18:53:38.438Z",
+                  "deletedAt": null
+                },
+                "prize": {
+                  "id": "b7e55c9e-6e7f-4985-b2c3-4841a5fc7d3c",
+                  "raffleId": "a413ef58-28ab-4e46-ba3e-53558a6a1e09",
+                  "name": "healthy-integrity-prize-1",
+                  "description": null,
+                  "quantity": 1,
+                  "createdAt": "2026-11-29T18:53:38.464Z"
+                }
+              },
+              {
+                "id": "68093a13-1a89-41fd-bed0-c5cec47389ae",
+                "resultId": "dbe06dbd-3798-4d6e-8384-7744538516fe",
+                "participantId": "c28c5166-8e8d-4997-be84-fb231e7527e8",
+                "prizeId": "5faa3668-6dfb-4226-8fba-82c27091f3e6",
+                "position": 2,
+                "createdAt": "2026-11-29T18:53:38.525Z",
+                "participant": {
+                  "id": "c28c5166-8e8d-4997-be84-fb231e7527e8",
+                  "raffleId": "a413ef58-28ab-4e46-ba3e-53558a6a1e09",
+                  "fullName": "I3 healthy-integrity-p-1",
+                  "identifier": "HEALTHY-INTEGRITY-P-1",
+                  "email": null,
+                  "source": "MANUAL",
+                  "metadata": {},
+                  "createdAt": "2026-11-29T18:53:38.420Z",
+                  "updatedAt": "2026-11-29T18:53:38.420Z",
+                  "deletedAt": null
+                },
+                "prize": {
+                  "id": "5faa3668-6dfb-4226-8fba-82c27091f3e6",
+                  "raffleId": "a413ef58-28ab-4e46-ba3e-53558a6a1e09",
+                  "name": "healthy-integrity-prize-2",
+                  "description": null,
+                  "quantity": 1,
+                  "createdAt": "2026-11-29T18:53:38.473Z"
+                }
+              }
+            ]
+          },
+          "events": [
+            {
+              "id": "92d92379-9fc1-4bc9-bdf3-311ff22d81ee",
+              "executionId": "68765c06-ad3e-435a-871a-47f5196514a0",
+              "eventType": "ExecutionFinished",
+              "payload": {
+                "status": "SUCCESS"
+              },
+              "createdAt": "2026-11-29T18:53:38.544Z"
+            },
+            {
+              "id": "d3f45485-34ed-4a82-a95c-c49b30aa221a",
+              "executionId": "68765c06-ad3e-435a-871a-47f5196514a0",
+              "eventType": "ExecutionStarted",
+              "payload": {
+                "status": "VALIDATING",
+                "raffleId": "a413ef58-28ab-4e46-ba3e-53558a6a1e09"
+              },
+              "createdAt": "2026-11-29T18:53:38.517Z"
+            },
+            {
+              "id": "967b0340-1ddc-40b1-9511-e2a2ca03c708",
+              "executionId": "68765c06-ad3e-435a-871a-47f5196514a0",
+              "eventType": "ResultGenerated",
+              "payload": {
+                "resultId": "dbe06dbd-3798-4d6e-8384-7744538516fe",
+                "verificationHash": "a1ee52abd1aae1acf7e50559990d6dab936203bddbf634d336de405e7c215d70"
+              },
+              "createdAt": "2026-11-29T18:53:38.538Z"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "final": {
+    "raffle": {
+      "id": "a413ef58-28ab-4e46-ba3e-53558a6a1e09",
+      "state": "FINISHED",
+      "metrics": {
+        "prizes": 2,
+        "winners": 2,
+        "seedHash": "b6c434238ebc274eef63ab405685395939550bac812662ace4583e993dc5843d",
+        "participants": 3,
+        "fairnessPolicy": {
+          "recentWinnerWindow": 0,
+          "excludeRecentWinners": false
+        },
+        "lastExecutionId": "68765c06-ad3e-435a-871a-47f5196514a0",
+        "randomEngineVersion": "UNIFORM_CRYPTO_SHUFFLE_V2"
+      },
+      "publicTokenDigest": "<redacted:sha256:f4cb410ff5d3ea18f884cabeeb403e00f0145ca12457bad9352ddd69aa7e74a9>"
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": [
+      {
+        "id": "68765c06-ad3e-435a-871a-47f5196514a0",
+        "status": "SUCCESS",
+        "seedHash": "b6c434238ebc274eef63ab405685395939550bac812662ace4583e993dc5843d",
+        "finishedAt": {},
+        "durationMs": 36,
+        "resultId": "dbe06dbd-3798-4d6e-8384-7744538516fe",
+        "verificationHash": "a1ee52abd1aae1acf7e50559990d6dab936203bddbf634d336de405e7c215d70",
+        "winners": [
+          {
+            "participantId": "dadca8ef-305a-4d94-ae36-6facfc1e916e",
+            "prizeId": "b7e55c9e-6e7f-4985-b2c3-4841a5fc7d3c",
+            "position": 1
+          },
+          {
+            "participantId": "c28c5166-8e8d-4997-be84-fb231e7527e8",
+            "prizeId": "5faa3668-6dfb-4226-8fba-82c27091f3e6",
+            "position": 2
+          }
+        ],
+        "events": [
+          "ExecutionFinished",
+          "ExecutionStarted",
+          "ResultGenerated"
+        ]
+      }
+    ]
+  },
+  "invariants": {
+    "successHasResult": true,
+    "raffleFinished": true,
+    "requiredEvents": true,
+    "uniqueParticipants": true,
+    "contiguousPositions": true
+  },
+  "verdict": "PASS"
+}

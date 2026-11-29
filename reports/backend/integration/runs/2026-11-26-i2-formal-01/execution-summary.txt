@@ -1,0 +1,23 @@
+Run ID: 2026-11-26-i2-formal-01
+Local date: 2026-11-26 America/Lima
+Backend baseline HEAD: e020cd6082a4bcf7d8f57766e15e7b324c860394
+Branch: qa/lab-server
+Node: v20.20.2
+npm: 10.8.2
+Prisma CLI/client: 7.8.0 / 7.8.0
+PostgreSQL: 16.15
+Docker image ID: sha256:81bd698b4594e751a3269e4dcd3e03a4a0ec0daf7b72e7aa1abd43cce9887542
+Database: randomfates_i2_test
+Database user: randomfates_i2
+Compose project: randomfates-i2
+Suites: 3 PASS, 0 FAIL
+Tests: 18 PASS, 0 FAIL, 0 SKIP
+JUnit time: 12.079 s
+Coverage statements: 564/856 (65.88%)
+Coverage branches: 162/368 (44.02%)
+Coverage functions: 94/143 (65.73%)
+Coverage lines: 555/813 (68.26%)
+External network: not used
+PayPal: mock
+Result: PASS for the 18 executed cases; no global CR-01/CR-02/CR-05/CR-06 claim
+

@@ -1,0 +1,1 @@
+MATCH: tree-manifest-before.sha256 == tree-manifest-after.sha256

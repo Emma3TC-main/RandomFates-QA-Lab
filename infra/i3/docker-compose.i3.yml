@@ -1,0 +1,31 @@
+name: randomfates-i3
+
+services:
+  postgres-i3:
+    image: postgres:16-alpine
+    container_name: randomfates-i3-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${I3_POSTGRES_USER:?I3_POSTGRES_USER is required}
+      POSTGRES_PASSWORD: ${I3_POSTGRES_PASSWORD:?I3_POSTGRES_PASSWORD is required}
+      POSTGRES_DB: ${I3_POSTGRES_DB:?I3_POSTGRES_DB is required}
+    ports:
+      - "127.0.0.1:${I3_POSTGRES_PORT:-55433}:5432"
+    volumes:
+      - randomfates_i3_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+    labels:
+      randomfates.qa.scope: i3
+      randomfates.qa.disposable: "true"
+
+volumes:
+  randomfates_i3_pgdata:
+    name: randomfates_i3_pgdata
+    labels:
+      randomfates.qa.scope: i3
+      randomfates.qa.disposable: "true"

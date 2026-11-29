@@ -1,0 +1,61 @@
+PASS tests/i2/integration/raffle-execution.integration.spec.ts (8.775 s)
+PASS tests/i2/integration/billing-admin.integration.spec.ts
+PASS tests/i2/integration/health-auth.integration.spec.ts
+--------------------------------------|---------|----------|---------|---------|-------------------------------------------------
+File                                  | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s                               
+--------------------------------------|---------|----------|---------|---------|-------------------------------------------------
+All files                             |   65.88 |    44.02 |   65.73 |   68.26 |                                                 
+ src                                  |     100 |       50 |     100 |     100 |                                                 
+  app.ts                              |     100 |       50 |     100 |     100 | 28                                              
+ src/modules/audit/controllers        |      70 |      100 |      50 |      70 |                                                 
+  audit.controller.ts                 |      70 |      100 |      50 |      70 | 14-16                                           
+ src/modules/audit/services           |   55.55 |       50 |   66.66 |   55.55 |                                                 
+  audit.service.ts                    |   55.55 |       50 |   66.66 |   55.55 | 27-38                                           
+ src/modules/auth/controllers         |   68.96 |    16.66 |   71.42 |   74.07 |                                                 
+  auth.controller.ts                  |   68.96 |    16.66 |   71.42 |   74.07 | 36-39,55-57                                     
+ src/modules/auth/services            |   70.23 |    57.14 |      70 |   70.23 |                                                 
+  auth.service.ts                     |   73.75 |    57.14 |   77.77 |   73.75 | 146,152,182,188,196,204,210-217,245-275,311-327 
+  otp-cleanup.service.ts              |       0 |      100 |       0 |       0 | 1-7                                             
+ src/modules/billing/controllers      |   56.81 |       50 |   54.54 |   58.13 |                                                 
+  billing.controller.ts               |   56.81 |       50 |   54.54 |   58.13 | 21-38,47-58,68-70,94-111                        
+ src/modules/billing/services         |   76.02 |     57.3 |   85.71 |   79.87 |                                                 
+  billing.service.ts                  |   70.29 |    46.15 |   78.94 |   72.63 | 129,146-159,216,223,282,286,296-303,365,387-433 
+  entitlements.service.ts             |   84.28 |       66 |     100 |   90.62 | 163,187,196,210,235,258                         
+ src/modules/executions/controllers   |      60 |       50 |      50 |   63.15 |                                                 
+  execution.controller.ts             |      60 |       50 |      50 |   63.15 | 30-52                                           
+ src/modules/executions/services      |   65.75 |    40.47 |      60 |   68.57 |                                                 
+  execution.service.ts                |   65.75 |    40.47 |      60 |   68.57 | 42,52,54,60,95-96,227-297                       
+ src/modules/health/controllers       |     100 |      100 |     100 |     100 |                                                 
+  health.controller.ts                |     100 |      100 |     100 |     100 |                                                 
+ src/modules/participants/controllers |   70.83 |       50 |      80 |   73.91 |                                                 
+  participant.controller.ts           |   70.83 |       50 |      80 |   73.91 | 30-38,54,67                                     
+ src/modules/participants/services    |      40 |    35.29 |   44.44 |    42.1 |                                                 
+  participant.service.ts              |      40 |    35.29 |   44.44 |    42.1 | 26,45,92-137,165-228,238-242                    
+ src/modules/prizes/controllers       |      60 |       50 |      50 |   63.15 |                                                 
+  prize.controller.ts                 |      60 |       50 |      50 |   63.15 | 29-52                                           
+ src/modules/prizes/services          |   42.85 |    38.88 |      50 |      48 |                                                 
+  prize.service.ts                    |   42.85 |    38.88 |      50 |      48 | 20,25,49-87                                     
+ src/modules/raffles/controllers      |   48.57 |       50 |   44.44 |      50 |                                                 
+  raffle.controller.ts                |   48.57 |       50 |   44.44 |      50 | 25-28,42-59,73-89                               
+ src/modules/raffles/services         |   48.97 |    29.16 |   44.44 |   52.17 |                                                 
+  raffle.service.ts                   |   48.97 |    29.16 |   44.44 |   52.17 | 63-80,102-149,167,177,196-215                   
+ src/modules/results/controllers      |      60 |        0 |      50 |   64.28 |                                                 
+  result.controller.ts                |      60 |        0 |      50 |   64.28 | 7-8,13-19                                       
+ src/modules/results/services         |    61.9 |    35.71 |      75 |      65 |                                                 
+  result.service.ts                   |    61.9 |    35.71 |      75 |      65 | 19-27,36,71                                     
+ src/modules/users/controllers        |   59.25 |        0 |      40 |   61.53 |                                                 
+  user.controller.ts                  |   59.25 |        0 |      40 |   61.53 | 15-16,31-55                                     
+ src/modules/users/services           |   47.05 |     9.09 |      75 |   51.61 |                                                 
+  user.service.ts                     |   47.05 |     9.09 |      75 |   51.61 | 74-106                                          
+ src/shared/middlewares               |   91.66 |    66.66 |     100 |   90.74 |                                                 
+  admin-security.middleware.ts        |   81.25 |    55.55 |     100 |      80 | 10,24,30                                        
+  auth.middleware.ts                  |    91.3 |       75 |     100 |   90.47 | 22,43                                           
+  error.middleware.ts                 |     100 |       70 |     100 |     100 | 44-51                                           
+  request-context.middleware.ts       |     100 |      100 |     100 |     100 |                                                 
+--------------------------------------|---------|----------|---------|---------|-------------------------------------------------
+
+Test Suites: 3 passed, 3 total
+Tests:       18 passed, 18 total
+Snapshots:   0 total
+Time:        12.161 s
+Ran all test suites.

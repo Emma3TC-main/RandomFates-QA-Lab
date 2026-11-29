@@ -1,0 +1,457 @@
+{
+  "case": "SIDE-001",
+  "attempt": "attempt1",
+  "test_id": "86e1f09b-1110-5b2f-9c62-176970976236",
+  "test_name": "SIDE-001 | Registro vacío: validación propia",
+  "startUTC": "2026-11-29T21:46:35.811917+00:00",
+  "endUTC": "2026-11-29T21:46:37.384818+00:00",
+  "wall_time_ms": 1573,
+  "native": {
+    "status": "idle",
+    "result": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assert",
+        "target": "observedPath",
+        "value": "/register",
+        "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c"
+      }
+    },
+    "playback": {
+      "commands": {
+        "a52436f4-7810-5e90-b961-1a5e394ace36": {
+          "id": "a52436f4-7810-5e90-b961-1a5e394ace36",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/register",
+            "value": "",
+            "id": "a52436f4-7810-5e90-b961-1a5e394ace36"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "f7f7acff-f5b4-5512-af60-6132437fc28d": {
+          "id": "f7f7acff-f5b4-5512-af60-6132437fc28d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[name=\"email\"]",
+            "value": "",
+            "id": "f7f7acff-f5b4-5512-af60-6132437fc28d"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "e9701697-d512-5f84-9f46-f76af70d1aef": {
+          "id": "e9701697-d512-5f84-9f46-f76af70d1aef",
+          "callstackIndex": 0,
+          "command": {
+            "command": "click",
+            "target": "css=form button",
+            "value": "",
+            "id": "e9701697-d512-5f84-9f46-f76af70d1aef"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "411aa2f7-d84b-5406-ab43-ac7c15eac5b5": {
+          "id": "411aa2f7-d84b-5406-ab43-ac7c15eac5b5",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+            "value": "",
+            "id": "411aa2f7-d84b-5406-ab43-ac7c15eac5b5"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "8b8137a3-28ac-58f5-9e78-7ba5776b5c48": {
+          "id": "8b8137a3-28ac-58f5-9e78-7ba5776b5c48",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertText",
+            "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+            "value": "Completa correo, contraseña y confirmación.",
+            "id": "8b8137a3-28ac-58f5-9e78-7ba5776b5c48"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "9835094e-5012-56b0-93a5-e39eb0772c1f": {
+          "id": "9835094e-5012-56b0-93a5-e39eb0772c1f",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "9835094e-5012-56b0-93a5-e39eb0772c1f"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c": {
+          "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/register",
+            "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      },
+      "currentIndex": -1,
+      "currentTestIndex": 0,
+      "stopIndex": -1,
+      "tests": [],
+      "testResults": {
+        "86e1f09b-1110-5b2f-9c62-176970976236": {
+          "state": "passed",
+          "lastCommand": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/register",
+            "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c"
+          }
+        }
+      }
+    },
+    "activeTest": "86e1f09b-1110-5b2f-9c62-176970976236"
+  },
+  "native_events": [
+    {
+      "kind": "onPlayUpdate",
+      "timeUTC": "2026-11-29T21:46:36.719Z",
+      "args": [
+        {
+          "state": "prep",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236",
+          "intermediate": false
+        }
+      ]
+    },
+    {
+      "kind": "onPlayUpdate",
+      "timeUTC": "2026-11-29T21:46:36.767Z",
+      "args": [
+        {
+          "state": "playing",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236",
+          "intermediate": false
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:36.776Z",
+      "args": [
+        {
+          "id": "a52436f4-7810-5e90-b961-1a5e394ace36",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/register",
+            "value": "",
+            "id": "a52436f4-7810-5e90-b961-1a5e394ace36"
+          },
+          "state": "executing",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:36.899Z",
+      "args": [
+        {
+          "id": "a52436f4-7810-5e90-b961-1a5e394ace36",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/register",
+            "value": "",
+            "id": "a52436f4-7810-5e90-b961-1a5e394ace36"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:36.909Z",
+      "args": [
+        {
+          "id": "f7f7acff-f5b4-5512-af60-6132437fc28d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[name=\"email\"]",
+            "value": "",
+            "id": "f7f7acff-f5b4-5512-af60-6132437fc28d"
+          },
+          "state": "executing",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:36.940Z",
+      "args": [
+        {
+          "id": "f7f7acff-f5b4-5512-af60-6132437fc28d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[name=\"email\"]",
+            "value": "",
+            "id": "f7f7acff-f5b4-5512-af60-6132437fc28d"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:36.949Z",
+      "args": [
+        {
+          "id": "e9701697-d512-5f84-9f46-f76af70d1aef",
+          "callstackIndex": 0,
+          "command": {
+            "command": "click",
+            "target": "css=form button",
+            "value": "",
+            "id": "e9701697-d512-5f84-9f46-f76af70d1aef"
+          },
+          "state": "executing",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:36.980Z",
+      "args": [
+        {
+          "id": "e9701697-d512-5f84-9f46-f76af70d1aef",
+          "callstackIndex": 0,
+          "command": {
+            "command": "click",
+            "target": "css=form button",
+            "value": "",
+            "id": "e9701697-d512-5f84-9f46-f76af70d1aef"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:36.988Z",
+      "args": [
+        {
+          "id": "411aa2f7-d84b-5406-ab43-ac7c15eac5b5",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+            "value": "",
+            "id": "411aa2f7-d84b-5406-ab43-ac7c15eac5b5"
+          },
+          "state": "executing",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:37.012Z",
+      "args": [
+        {
+          "id": "411aa2f7-d84b-5406-ab43-ac7c15eac5b5",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+            "value": "",
+            "id": "411aa2f7-d84b-5406-ab43-ac7c15eac5b5"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:37.019Z",
+      "args": [
+        {
+          "id": "8b8137a3-28ac-58f5-9e78-7ba5776b5c48",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertText",
+            "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+            "value": "Completa correo, contraseña y confirmación.",
+            "id": "8b8137a3-28ac-58f5-9e78-7ba5776b5c48"
+          },
+          "state": "executing",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:37.047Z",
+      "args": [
+        {
+          "id": "8b8137a3-28ac-58f5-9e78-7ba5776b5c48",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertText",
+            "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+            "value": "Completa correo, contraseña y confirmación.",
+            "id": "8b8137a3-28ac-58f5-9e78-7ba5776b5c48"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:37.058Z",
+      "args": [
+        {
+          "id": "9835094e-5012-56b0-93a5-e39eb0772c1f",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "9835094e-5012-56b0-93a5-e39eb0772c1f"
+          },
+          "state": "executing",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:37.089Z",
+      "args": [
+        {
+          "id": "9835094e-5012-56b0-93a5-e39eb0772c1f",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "9835094e-5012-56b0-93a5-e39eb0772c1f"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:37.096Z",
+      "args": [
+        {
+          "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/register",
+            "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c"
+          },
+          "state": "executing",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:46:37.103Z",
+      "args": [
+        {
+          "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/register",
+            "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        }
+      ]
+    },
+    {
+      "kind": "onPlayUpdate",
+      "timeUTC": "2026-11-29T21:46:37.120Z",
+      "args": [
+        {
+          "state": "finished",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236",
+          "intermediate": false
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "command": "open",
+      "target": "/register",
+      "value": "",
+      "id": "a52436f4-7810-5e90-b961-1a5e394ace36"
+    },
+    {
+      "command": "waitForElementVisible",
+      "target": "css=input[name=\"email\"]",
+      "value": "",
+      "id": "f7f7acff-f5b4-5512-af60-6132437fc28d"
+    },
+    {
+      "command": "click",
+      "target": "css=form button",
+      "value": "",
+      "id": "e9701697-d512-5f84-9f46-f76af70d1aef"
+    },
+    {
+      "command": "waitForElementVisible",
+      "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+      "value": "",
+      "id": "411aa2f7-d84b-5406-ab43-ac7c15eac5b5"
+    },
+    {
+      "command": "assertText",
+      "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+      "value": "Completa correo, contraseña y confirmación.",
+      "id": "8b8137a3-28ac-58f5-9e78-7ba5776b5c48"
+    },
+    {
+      "command": "executeScript",
+      "target": "return location.pathname;",
+      "value": "observedPath",
+      "id": "9835094e-5012-56b0-93a5-e39eb0772c1f"
+    },
+    {
+      "command": "assert",
+      "target": "observedPath",
+      "value": "/register",
+      "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c"
+    }
+  ],
+  "execution": "Actual Selenium IDE GUI PLAY button; native state and native playback events observed, never overwritten"
+}

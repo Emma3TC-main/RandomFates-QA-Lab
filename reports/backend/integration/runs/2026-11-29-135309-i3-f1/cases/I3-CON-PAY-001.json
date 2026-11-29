@@ -1,0 +1,183 @@
+{
+  "caseId": "I3-CON-PAY-001",
+  "type": "AP",
+  "initial": {
+    "audit_logs": 0,
+    "auth_otp_challenges": 0,
+    "executions": 0,
+    "import_jobs": 0,
+    "participants": 0,
+    "payments": 1,
+    "plans": 4,
+    "prizes": 0,
+    "raffles": 0,
+    "realtime_events": 0,
+    "result_winners": 0,
+    "results": 0,
+    "sessions": 0,
+    "subscriptions": 1,
+    "usage_metrics": 0,
+    "users": 1
+  },
+  "requests": [
+    {
+      "status": 200,
+      "body": {
+        "success": true,
+        "message": "Pago PayPal capturado",
+        "data": {
+          "payment": {
+            "id": "1ae79edd-14b3-41f7-bd0b-4973982c2fa6",
+            "subscriptionId": "0a0e5484-a047-449b-bc26-4d37e216ef14",
+            "transactionReference": "MOCK-1795978416866",
+            "amount": "9",
+            "currency": "USD",
+            "status": "SUCCESS",
+            "gatewayResponse": {
+              "id": "MOCK-1795978416866",
+              "status": "COMPLETED",
+              "purchase_units": [
+                {
+                  "payments": {
+                    "captures": [
+                      {
+                        "id": "MOCK-1795978416866-CAPTURE",
+                        "status": "COMPLETED"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "createdAt": "2026-11-29T18:53:36.867Z"
+          },
+          "subscription": {
+            "id": "0a0e5484-a047-449b-bc26-4d37e216ef14",
+            "userId": "6e2d6e10-d7f4-4b70-a066-35cf667ee227",
+            "planId": "68952e12-da07-4818-9ba8-971ac91150db",
+            "startsAt": "2026-11-29T18:53:36.856Z",
+            "endsAt": "2026-12-29T18:53:36.856Z",
+            "isActive": true,
+            "createdAt": "2026-11-29T18:53:36.860Z",
+            "plan": {
+              "id": "68952e12-da07-4818-9ba8-971ac91150db",
+              "name": "Premium Mensual",
+              "price": "9",
+              "features": {
+                "tier": "PREMIUM",
+                "badge": "RECOMENDADO",
+                "offer": "Sandbox PayPal",
+                "maxRaffles": -1,
+                "advancedAudit": true,
+                "exportResults": true,
+                "allowApiImport": true,
+                "allowCsvImport": true,
+                "billingPeriodMonths": 1,
+                "maxBulkParticipants": 1000,
+                "maxExecutionsPerMonth": -1,
+                "maxParticipantsPerRaffle": 1000
+              },
+              "createdAt": "2026-11-29T18:53:36.820Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "success": true,
+        "message": "Pago PayPal capturado",
+        "data": {
+          "payment": {
+            "id": "1ae79edd-14b3-41f7-bd0b-4973982c2fa6",
+            "subscriptionId": "0a0e5484-a047-449b-bc26-4d37e216ef14",
+            "transactionReference": "MOCK-1795978416866",
+            "amount": "9",
+            "currency": "USD",
+            "status": "SUCCESS",
+            "gatewayResponse": {
+              "id": "MOCK-1795978416866",
+              "status": "COMPLETED",
+              "purchase_units": [
+                {
+                  "payments": {
+                    "captures": [
+                      {
+                        "id": "MOCK-1795978416866-CAPTURE",
+                        "status": "COMPLETED"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "createdAt": "2026-11-29T18:53:36.867Z"
+          },
+          "subscription": {
+            "id": "0a0e5484-a047-449b-bc26-4d37e216ef14",
+            "userId": "6e2d6e10-d7f4-4b70-a066-35cf667ee227",
+            "planId": "68952e12-da07-4818-9ba8-971ac91150db",
+            "startsAt": "2026-11-29T18:53:36.856Z",
+            "endsAt": "2026-12-29T18:53:36.856Z",
+            "isActive": true,
+            "createdAt": "2026-11-29T18:53:36.860Z",
+            "plan": {
+              "id": "68952e12-da07-4818-9ba8-971ac91150db",
+              "name": "Premium Mensual",
+              "price": "9",
+              "features": {
+                "tier": "PREMIUM",
+                "badge": "RECOMENDADO",
+                "offer": "Sandbox PayPal",
+                "maxRaffles": -1,
+                "advancedAudit": true,
+                "exportResults": true,
+                "allowApiImport": true,
+                "allowCsvImport": true,
+                "billingPeriodMonths": 1,
+                "maxBulkParticipants": 1000,
+                "maxExecutionsPerMonth": -1,
+                "maxParticipantsPerRaffle": 1000
+              },
+              "createdAt": "2026-11-29T18:53:36.820Z"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "final": {
+    "counts": {
+      "audit_logs": 2,
+      "auth_otp_challenges": 0,
+      "executions": 0,
+      "import_jobs": 0,
+      "participants": 0,
+      "payments": 1,
+      "plans": 4,
+      "prizes": 0,
+      "raffles": 0,
+      "realtime_events": 0,
+      "result_winners": 0,
+      "results": 0,
+      "sessions": 0,
+      "subscriptions": 1,
+      "usage_metrics": 0,
+      "users": 1
+    },
+    "audits": 2,
+    "activeSubscriptions": 1,
+    "paymentStatus": "SUCCESS",
+    "user": {
+      "role": "PREMIUM",
+      "subscriptionStatus": "ACTIVE"
+    }
+  },
+  "invariants": {
+    "oneApprovalAudit": false,
+    "oneActiveSubscription": true,
+    "oneRequestReportedAlreadyCaptured": false
+  },
+  "verdict": "FAIL"
+}

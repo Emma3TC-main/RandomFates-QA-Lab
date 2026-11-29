@@ -1,0 +1,16 @@
+{
+  "existing_source_files_checked": 127,
+  "yaml_files_unchanged": 88,
+  "changed_existing_files": [
+    "QA-BB/matriz-caja-negra.csv"
+  ],
+  "old_run_evidence_unchanged": true,
+  "cases_001_003_not_repeated": true,
+  "cases_018_025_unchanged": true,
+  "sanitized_reports": 27,
+  "matrix_counts": {
+    "PASS": 12,
+    "BLOCKED": 5,
+    "NOT_EXECUTED": 8
+  }
+}

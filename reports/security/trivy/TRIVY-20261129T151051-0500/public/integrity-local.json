@@ -1,0 +1,33 @@
+{
+  "existing_local_files_checked": 229,
+  "modified_or_removed_existing_local_files": [],
+  "local_bruno_yaml_preserved": 88,
+  "historical_QA_evidence_unchanged": true,
+  "remote_repository_checks": {
+    "backend": {
+      "commit": "48bf31ee32752bf9d6b7505928738b0c0cafc8aa",
+      "branch": "qa/lab-server",
+      "tracked_files_checked": 2242,
+      "changed_tracked_files": [],
+      "status_before": "",
+      "status_after": "",
+      "working_tree_clean": true
+    },
+    "frontend": {
+      "commit": "bd6e7931b03004384ae14fd6116dabe46f766d80",
+      "branch": "main",
+      "tracked_files_checked": 147,
+      "changed_tracked_files": [],
+      "status_before": "",
+      "status_after": "",
+      "working_tree_clean": true
+    }
+  },
+  "native_vulnerability_reports": 4,
+  "config_reports": 1,
+  "official_HTML_reports": 5,
+  "real_PNG": 8,
+  "CSV_rows": 388,
+  "active_API_scans": 0,
+  "product_files_modified": 0
+}

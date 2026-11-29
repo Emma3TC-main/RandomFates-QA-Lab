@@ -1,0 +1,196 @@
+{
+  "runId": "ZAP-20261129T160050-0500",
+  "zap_version": "2.16.0",
+  "raw_history_records": 48,
+  "virtual_tree_nodes_excluded": 12,
+  "automatic_out_of_context_requests_excluded": 1,
+  "history_requests": 35,
+  "http_methods": {
+    "GET": 31,
+    "OPTIONS": 4
+  },
+  "http_statuses": {
+    "200": 13,
+    "101": 6,
+    "304": 10,
+    "204": 4,
+    "401": 1,
+    "404": 1
+  },
+  "status_categories": {
+    "2xx": 17,
+    "1xx": 6,
+    "3xx": 10,
+    "4xx": 2
+  },
+  "origins": [
+    "http://127.0.0.1:13001",
+    "http://127.0.0.1:5173"
+  ],
+  "alerts_instances": 74,
+  "rule_variants": 8,
+  "alerts_by_risk": {
+    "Medium": 21,
+    "Informational": 33,
+    "Low": 20
+  },
+  "alerts_by_confidence": {
+    "Medium": 51,
+    "High": 6,
+    "Low": 17
+  },
+  "rules_by_risk": {
+    "Medium": 3,
+    "Low": 3,
+    "Informational": 2
+  },
+  "risk_confidence_instances": {
+    "('Medium', 'Medium')": 15,
+    "('Medium', 'High')": 6,
+    "('Informational', 'Medium')": 18,
+    "('Low', 'Medium')": 18,
+    "('Informational', 'Low')": 15,
+    "('Low', 'Low')": 2
+  },
+  "cors_records": 16,
+  "preflight_requests": 4,
+  "set_cookie_responses": 0,
+  "passive_queue_observations": [
+    {
+      "timeUTC": "2026-11-29T21:12:07.985574+00:00",
+      "recordsToScan": 0
+    }
+  ],
+  "state": {
+    "mode": {
+      "mode": "safe"
+    },
+    "active_scans": {
+      "scans": []
+    },
+    "spider_scans": {
+      "scans": []
+    },
+    "ajax_spider": {
+      "status": "stopped"
+    },
+    "passive_queue_final": {
+      "recordsToScan": "0"
+    }
+  },
+  "rules": [
+    {
+      "plugin_id": "10020",
+      "alert_ref": "10020-1",
+      "alert": "Falta de cabecera Anti-Clickjacking",
+      "risk": "Medium",
+      "confidence": "Medium",
+      "instances": 6,
+      "sites": "127.0.0.1:5173",
+      "example_url": "http://127.0.0.1:5173/",
+      "example_history_id": "5",
+      "example_evidence": "",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options",
+      "assessment": "Passive observation; exploitability not demonstrated"
+    },
+    {
+      "plugin_id": "10021",
+      "alert_ref": "10021",
+      "alert": "Falta encabezado X-Content-Type-Options",
+      "risk": "Low",
+      "confidence": "Medium",
+      "instances": 9,
+      "sites": "127.0.0.1:5173",
+      "example_url": "http://127.0.0.1:5173/",
+      "example_history_id": "5",
+      "example_evidence": "",
+      "reference": "https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)\nhttps://owasp.org/www-community/Security_Headers",
+      "assessment": "Passive observation; exploitability not demonstrated"
+    },
+    {
+      "plugin_id": "10027",
+      "alert_ref": "10027",
+      "alert": "Divulgación de información - Comentarios sospechosos",
+      "risk": "Informational",
+      "confidence": "Low,Medium",
+      "instances": 27,
+      "sites": "127.0.0.1:5173",
+      "example_url": "http://127.0.0.1:5173/",
+      "example_history_id": "5",
+      "example_evidence": "user",
+      "reference": "",
+      "assessment": "Passive observation; exploitability not demonstrated"
+    },
+    {
+      "plugin_id": "10037",
+      "alert_ref": "10037",
+      "alert": "El servidor divulga información mediante un campo(s) de encabezado de respuesta HTTP ''''X-Powered-By''''",
+      "risk": "Low",
+      "confidence": "Medium",
+      "instances": 9,
+      "sites": "127.0.0.1:5173",
+      "example_url": "http://127.0.0.1:5173/",
+      "example_history_id": "5",
+      "example_evidence": "X-Powered-By: Express",
+      "reference": "https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework\nhttps://www.troyhunt.com/2012/02/shhh-dont-let-your-response-headers.html",
+      "assessment": "Passive observation; exploitability not demonstrated"
+    },
+    {
+      "plugin_id": "10038",
+      "alert_ref": "10038-1",
+      "alert": "Cabecera Content Security Policy (CSP) no configurada",
+      "risk": "Medium",
+      "confidence": "High",
+      "instances": 6,
+      "sites": "127.0.0.1:5173",
+      "example_url": "http://127.0.0.1:5173/",
+      "example_history_id": "5",
+      "example_evidence": "",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/Security/CSP/Introducing_Content_Security_Policy\nhttps://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html\nhttps://www.w3.org/TR/CSP/\nhttps://w3c.github.io/webappsec-csp/\nhttps://web.dev/articles/csp\nhttps://caniuse.com/#feat=contentsecuritypolicy\nhttps://content-security-policy.com/",
+      "assessment": "Passive observation; exploitability not demonstrated"
+    },
+    {
+      "plugin_id": "10096",
+      "alert_ref": "10096",
+      "alert": "Divulgación de Marcas de Tiempo - Unix",
+      "risk": "Low",
+      "confidence": "Low",
+      "instances": 2,
+      "sites": "127.0.0.1:5173",
+      "example_url": "http://127.0.0.1:5173/static/js/bundle.js",
+      "example_history_id": "8",
+      "example_evidence": "1836589329",
+      "reference": "https://cwe.mitre.org/data/definitions/200.html",
+      "assessment": "Passive observation; exploitability not demonstrated"
+    },
+    {
+      "plugin_id": "10098",
+      "alert_ref": "10098",
+      "alert": "Configuración Incorrecta Cross-Domain",
+      "risk": "Medium",
+      "confidence": "Medium",
+      "instances": 9,
+      "sites": "127.0.0.1:5173",
+      "example_url": "http://127.0.0.1:5173/",
+      "example_history_id": "5",
+      "example_evidence": "Access-Control-Allow-Origin: *",
+      "reference": "https://vulncat.fortify.com/en/detail?id=desc.config.dotnet.html5_overly_permissive_cors_policy",
+      "assessment": "Passive observation; exploitability not demonstrated"
+    },
+    {
+      "plugin_id": "10109",
+      "alert_ref": "10109",
+      "alert": "Aplicación Web Moderna",
+      "risk": "Informational",
+      "confidence": "Medium",
+      "instances": 6,
+      "sites": "127.0.0.1:5173",
+      "example_url": "http://127.0.0.1:5173/",
+      "example_history_id": "5",
+      "example_evidence": "<script defer src=\"/static/js/bundle.js\"></script>",
+      "reference": "",
+      "assessment": "Passive observation; exploitability not demonstrated"
+    }
+  ],
+  "interpretation": "Alerts are passive observations. No vulnerability exploit was attempted or confirmed."
+}

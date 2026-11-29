@@ -1,0 +1,279 @@
+﻿run,audit,title,score,numericValue,displayValue,overallSavingsMs,overallSavingsBytes,metricSavings,details_file
+home-desktop-r1,speed-index,Speed Index,0.99,868.0447479998531,"0,9 s",,,{},lighthouse/home-desktop-r1/report.json
+home-desktop-r1,total-blocking-time,Total Blocking Time,0.91,143.99999999999997,140 ms,,,{},lighthouse/home-desktop-r1/report.json
+home-desktop-r1,max-potential-fid,Latencia potencial máxima de la primera interacción,0.72,183.99999999999997,180 ms,,,{},lighthouse/home-desktop-r1/report.json
+home-desktop-r1,interactive,Tiempo necesario para interactuar,0.84,2774.0672000000004,"2,8 s",,,{},lighthouse/home-desktop-r1/report.json
+home-desktop-r1,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/home-desktop-r1/report.json
+home-desktop-r1,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/home-desktop-r1/report.json
+home-desktop-r1,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3732101,Tamaño total: 3645 KiB,,,{},lighthouse/home-desktop-r1/report.json
+home-desktop-r1,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r1/report.json
+home-desktop-r1,unminified-javascript,Minifica los recursos JavaScript,0.5,0,Ahorro estimado de 690 KiB,0,706224,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r1/report.json
+home-desktop-r1,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 70 KiB,0,71512,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r1/report.json
+home-desktop-r1,unused-javascript,Reduce el contenido JavaScript que no se use,0.5,0,Ahorro estimado de 1327 KiB,0,1358570,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r1/report.json
+home-desktop-r1,cache-insight,Usar tiempos de vida de caché eficientes,0.5,3719054,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r1/report.json
+home-desktop-r1,image-delivery-insight,Mejorar la entrega de imágenes,0.5,677079,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r1/report.json
+home-desktop-r1,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/home-desktop-r1/report.json
+home-desktop-r2,speed-index,Speed Index,0.99,780.586470916179,"0,8 s",,,{},lighthouse/home-desktop-r2/report.json
+home-desktop-r2,max-potential-fid,Latencia potencial máxima de la primera interacción,0.99,73,70 ms,,,{},lighthouse/home-desktop-r2/report.json
+home-desktop-r2,interactive,Tiempo necesario para interactuar,0.84,2794.8157,"2,8 s",,,{},lighthouse/home-desktop-r2/report.json
+home-desktop-r2,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/home-desktop-r2/report.json
+home-desktop-r2,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/home-desktop-r2/report.json
+home-desktop-r2,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3732101,Tamaño total: 3645 KiB,,,{},lighthouse/home-desktop-r2/report.json
+home-desktop-r2,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r2/report.json
+home-desktop-r2,unminified-javascript,Minifica los recursos JavaScript,0.5,0,Ahorro estimado de 690 KiB,0,706224,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r2/report.json
+home-desktop-r2,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 70 KiB,0,71512,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r2/report.json
+home-desktop-r2,unused-javascript,Reduce el contenido JavaScript que no se use,0.5,0,Ahorro estimado de 1327 KiB,0,1358570,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r2/report.json
+home-desktop-r2,cache-insight,Usar tiempos de vida de caché eficientes,0.5,3719054,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r2/report.json
+home-desktop-r2,image-delivery-insight,Mejorar la entrega de imágenes,0.5,677079,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r2/report.json
+home-desktop-r2,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/home-desktop-r2/report.json
+home-desktop-r3,speed-index,Speed Index,0.94,1162.898032598794,"1,2 s",,,{},lighthouse/home-desktop-r3/report.json
+home-desktop-r3,max-potential-fid,Latencia potencial máxima de la primera interacción,0.99,70,70 ms,,,{},lighthouse/home-desktop-r3/report.json
+home-desktop-r3,interactive,Tiempo necesario para interactuar,0.84,2791.2066000000004,"2,8 s",,,{},lighthouse/home-desktop-r3/report.json
+home-desktop-r3,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/home-desktop-r3/report.json
+home-desktop-r3,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/home-desktop-r3/report.json
+home-desktop-r3,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3732109,Tamaño total: 3645 KiB,,,{},lighthouse/home-desktop-r3/report.json
+home-desktop-r3,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r3/report.json
+home-desktop-r3,unminified-javascript,Minifica los recursos JavaScript,0.5,0,Ahorro estimado de 690 KiB,0,706226,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r3/report.json
+home-desktop-r3,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 70 KiB,0,71512,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r3/report.json
+home-desktop-r3,unused-javascript,Reduce el contenido JavaScript que no se use,0.5,0,Ahorro estimado de 1327 KiB,0,1358574,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r3/report.json
+home-desktop-r3,cache-insight,Usar tiempos de vida de caché eficientes,0.5,3719062,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r3/report.json
+home-desktop-r3,image-delivery-insight,Mejorar la entrega de imágenes,0.5,677079,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-desktop-r3/report.json
+home-desktop-r3,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/home-desktop-r3/report.json
+home-mobile-r1,first-contentful-paint,First Contentful Paint,0,15675.8903,"15,7 s",,,{},lighthouse/home-mobile-r1/report.json
+home-mobile-r1,largest-contentful-paint,Renderizado del mayor elemento con contenido,0,19721.83545,"19,7 s",,,{},lighthouse/home-mobile-r1/report.json
+home-mobile-r1,speed-index,Speed Index,0,15675.8903,"15,7 s",,,{},lighthouse/home-mobile-r1/report.json
+home-mobile-r1,total-blocking-time,Total Blocking Time,0.75,336,340 ms,,,{},lighthouse/home-mobile-r1/report.json
+home-mobile-r1,max-potential-fid,Latencia potencial máxima de la primera interacción,0.37,293,290 ms,,,{},lighthouse/home-mobile-r1/report.json
+home-mobile-r1,interactive,Tiempo necesario para interactuar,0.02,19721.83545,"19,7 s",,,{},lighthouse/home-mobile-r1/report.json
+home-mobile-r1,mainthread-work-breakdown,Minimiza el trabajo del hilo principal,0,2810.064000000001,"2,8 s",,,"{""TBT"": 350}",lighthouse/home-mobile-r1/report.json
+home-mobile-r1,bootup-time,Reduce el tiempo de ejecución de JavaScript,0,1791.891999999993,"1,8 s",,,"{""TBT"": 350}",lighthouse/home-mobile-r1/report.json
+home-mobile-r1,button-name,Los botones no tienen nombres accesibles,0,,,,,{},lighthouse/home-mobile-r1/report.json
+home-mobile-r1,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/home-mobile-r1/report.json
+home-mobile-r1,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/home-mobile-r1/report.json
+home-mobile-r1,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3732136,Tamaño total: 3645 KiB,,,{},lighthouse/home-mobile-r1/report.json
+home-mobile-r1,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-mobile-r1/report.json
+home-mobile-r1,unminified-javascript,Minifica los recursos JavaScript,0,3450,Ahorro estimado de 690 KiB,3450,706233,"{""FCP"": 3450, ""LCP"": 3450}",lighthouse/home-mobile-r1/report.json
+home-mobile-r1,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 70 KiB,0,71770,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-mobile-r1/report.json
+home-mobile-r1,unused-javascript,Reduce el contenido JavaScript que no se use,0,6600,Ahorro estimado de 1327 KiB,6600,1358586,"{""FCP"": 6600, ""LCP"": 6600}",lighthouse/home-mobile-r1/report.json
+home-mobile-r1,cache-insight,Usar tiempos de vida de caché eficientes,0,3719089,Ahorro estimado de 3632 KiB,,,"{""FCP"": 14850, ""LCP"": 18750}",lighthouse/home-mobile-r1/report.json
+home-mobile-r1,image-delivery-insight,Mejorar la entrega de imágenes,0,676019,Ahorro estimado de 660 KiB,,,"{""FCP"": 0, ""LCP"": 3600}",lighthouse/home-mobile-r1/report.json
+home-mobile-r1,lcp-discovery-insight,Descubrimiento de solicitudes de LCP,0,0,,,,"{""LCP"": 0}",lighthouse/home-mobile-r1/report.json
+home-mobile-r1,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/home-mobile-r1/report.json
+home-mobile-r2,largest-contentful-paint,Renderizado del mayor elemento con contenido,0,19597.2087,"19,6 s",,,{},lighthouse/home-mobile-r2/report.json
+home-mobile-r2,speed-index,Speed Index,0.99,1997.9237780011586,"2,0 s",,,{},lighthouse/home-mobile-r2/report.json
+home-mobile-r2,total-blocking-time,Total Blocking Time,0.52,564.0000000000018,560 ms,,,{},lighthouse/home-mobile-r2/report.json
+home-mobile-r2,max-potential-fid,Latencia potencial máxima de la primera interacción,0.35,302,300 ms,,,{},lighthouse/home-mobile-r2/report.json
+home-mobile-r2,interactive,Tiempo necesario para interactuar,0.02,19597.2087,"19,6 s",,,{},lighthouse/home-mobile-r2/report.json
+home-mobile-r2,mainthread-work-breakdown,Minimiza el trabajo del hilo principal,0,2989.883999999993,"3,0 s",,,"{""TBT"": 550}",lighthouse/home-mobile-r2/report.json
+home-mobile-r2,bootup-time,Reduce el tiempo de ejecución de JavaScript,0,1802.1279999999886,"1,8 s",,,"{""TBT"": 350}",lighthouse/home-mobile-r2/report.json
+home-mobile-r2,button-name,Los botones no tienen nombres accesibles,0,,,,,{},lighthouse/home-mobile-r2/report.json
+home-mobile-r2,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/home-mobile-r2/report.json
+home-mobile-r2,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/home-mobile-r2/report.json
+home-mobile-r2,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3732101,Tamaño total: 3645 KiB,,,{},lighthouse/home-mobile-r2/report.json
+home-mobile-r2,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-mobile-r2/report.json
+home-mobile-r2,unminified-javascript,Minifica los recursos JavaScript,0,3450,Ahorro estimado de 690 KiB,3450,706224,"{""FCP"": 0, ""LCP"": 3450}",lighthouse/home-mobile-r2/report.json
+home-mobile-r2,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 70 KiB,0,71770,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-mobile-r2/report.json
+home-mobile-r2,unused-javascript,Reduce el contenido JavaScript que no se use,0,6600,Ahorro estimado de 1326 KiB,6600,1358280,"{""FCP"": 0, ""LCP"": 6600}",lighthouse/home-mobile-r2/report.json
+home-mobile-r2,cache-insight,Usar tiempos de vida de caché eficientes,0,3719054,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 18750}",lighthouse/home-mobile-r2/report.json
+home-mobile-r2,image-delivery-insight,Mejorar la entrega de imágenes,0,676019,Ahorro estimado de 660 KiB,,,"{""FCP"": 0, ""LCP"": 3600}",lighthouse/home-mobile-r2/report.json
+home-mobile-r2,lcp-discovery-insight,Descubrimiento de solicitudes de LCP,0,0,,,,"{""LCP"": 0}",lighthouse/home-mobile-r2/report.json
+home-mobile-r2,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/home-mobile-r2/report.json
+home-mobile-r3,first-contentful-paint,First Contentful Paint,0,15717.437300000001,"15,7 s",,,{},lighthouse/home-mobile-r3/report.json
+home-mobile-r3,largest-contentful-paint,Renderizado del mayor elemento con contenido,0,19626.65595,"19,6 s",,,{},lighthouse/home-mobile-r3/report.json
+home-mobile-r3,speed-index,Speed Index,0,15717.437300000001,"15,7 s",,,{},lighthouse/home-mobile-r3/report.json
+home-mobile-r3,total-blocking-time,Total Blocking Time,0.69,388.9999999999982,390 ms,,,{},lighthouse/home-mobile-r3/report.json
+home-mobile-r3,max-potential-fid,Latencia potencial máxima de la primera interacción,0.31,318,320 ms,,,{},lighthouse/home-mobile-r3/report.json
+home-mobile-r3,interactive,Tiempo necesario para interactuar,0.02,19626.65595,"19,6 s",,,{},lighthouse/home-mobile-r3/report.json
+home-mobile-r3,mainthread-work-breakdown,Minimiza el trabajo del hilo principal,0,2865.9759999999983,"2,9 s",,,"{""TBT"": 400}",lighthouse/home-mobile-r3/report.json
+home-mobile-r3,bootup-time,Reduce el tiempo de ejecución de JavaScript,0,1864.0879999999877,"1,9 s",,,"{""TBT"": 400}",lighthouse/home-mobile-r3/report.json
+home-mobile-r3,button-name,Los botones no tienen nombres accesibles,0,,,,,{},lighthouse/home-mobile-r3/report.json
+home-mobile-r3,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/home-mobile-r3/report.json
+home-mobile-r3,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/home-mobile-r3/report.json
+home-mobile-r3,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3732109,Tamaño total: 3645 KiB,,,{},lighthouse/home-mobile-r3/report.json
+home-mobile-r3,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-mobile-r3/report.json
+home-mobile-r3,unminified-javascript,Minifica los recursos JavaScript,0,3450,Ahorro estimado de 690 KiB,3450,706226,"{""FCP"": 3450, ""LCP"": 3450}",lighthouse/home-mobile-r3/report.json
+home-mobile-r3,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 70 KiB,0,71770,"{""FCP"": 0, ""LCP"": 0}",lighthouse/home-mobile-r3/report.json
+home-mobile-r3,unused-javascript,Reduce el contenido JavaScript que no se use,0,6600,Ahorro estimado de 1327 KiB,6600,1358574,"{""FCP"": 6600, ""LCP"": 6600}",lighthouse/home-mobile-r3/report.json
+home-mobile-r3,cache-insight,Usar tiempos de vida de caché eficientes,0,3719062,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 18750}",lighthouse/home-mobile-r3/report.json
+home-mobile-r3,image-delivery-insight,Mejorar la entrega de imágenes,0,676019,Ahorro estimado de 660 KiB,,,"{""FCP"": 0, ""LCP"": 3600}",lighthouse/home-mobile-r3/report.json
+home-mobile-r3,lcp-discovery-insight,Descubrimiento de solicitudes de LCP,0,0,,,,"{""LCP"": 0}",lighthouse/home-mobile-r3/report.json
+home-mobile-r3,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/home-mobile-r3/report.json
+register-desktop-r1,max-potential-fid,Latencia potencial máxima de la primera interacción,0.99,71,70 ms,,,{},lighthouse/register-desktop-r1/report.json
+register-desktop-r1,interactive,Tiempo necesario para interactuar,0.83,2832.5143,"2,8 s",,,{},lighthouse/register-desktop-r1/report.json
+register-desktop-r1,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/register-desktop-r1/report.json
+register-desktop-r1,landmark-one-main,El documento no tiene un punto de referencia principal.,0,,,,,{},lighthouse/register-desktop-r1/report.json
+register-desktop-r1,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728238,Tamaño total: 3641 KiB,,,{},lighthouse/register-desktop-r1/report.json
+register-desktop-r1,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r1/report.json
+register-desktop-r1,unminified-javascript,Minifica los recursos JavaScript,0.5,0,Ahorro estimado de 690 KiB,0,706223,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r1/report.json
+register-desktop-r1,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 71 KiB,0,73108,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r1/report.json
+register-desktop-r1,unused-javascript,Reduce el contenido JavaScript que no se use,0.5,0,Ahorro estimado de 1436 KiB,0,1470716,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r1/report.json
+register-desktop-r1,cache-insight,Usar tiempos de vida de caché eficientes,0.5,3719047,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r1/report.json
+register-desktop-r1,image-delivery-insight,Mejorar la entrega de imágenes,0.5,677334,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r1/report.json
+register-desktop-r1,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/register-desktop-r1/report.json
+register-desktop-r2,max-potential-fid,Latencia potencial máxima de la primera interacción,0.99,76,80 ms,,,{},lighthouse/register-desktop-r2/report.json
+register-desktop-r2,interactive,Tiempo necesario para interactuar,0.83,2851.9814,"2,9 s",,,{},lighthouse/register-desktop-r2/report.json
+register-desktop-r2,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/register-desktop-r2/report.json
+register-desktop-r2,landmark-one-main,El documento no tiene un punto de referencia principal.,0,,,,,{},lighthouse/register-desktop-r2/report.json
+register-desktop-r2,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728237,Tamaño total: 3641 KiB,,,{},lighthouse/register-desktop-r2/report.json
+register-desktop-r2,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r2/report.json
+register-desktop-r2,unminified-javascript,Minifica los recursos JavaScript,0.5,0,Ahorro estimado de 690 KiB,0,706223,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r2/report.json
+register-desktop-r2,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 71 KiB,0,73108,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r2/report.json
+register-desktop-r2,unused-javascript,Reduce el contenido JavaScript que no se use,0.5,0,Ahorro estimado de 1436 KiB,0,1470715,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r2/report.json
+register-desktop-r2,cache-insight,Usar tiempos de vida de caché eficientes,0.5,3719046,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r2/report.json
+register-desktop-r2,image-delivery-insight,Mejorar la entrega de imágenes,0.5,677334,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r2/report.json
+register-desktop-r2,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/register-desktop-r2/report.json
+register-desktop-r3,max-potential-fid,Latencia potencial máxima de la primera interacción,0.99,70,70 ms,,,{},lighthouse/register-desktop-r3/report.json
+register-desktop-r3,interactive,Tiempo necesario para interactuar,0.84,2776.1121000000003,"2,8 s",,,{},lighthouse/register-desktop-r3/report.json
+register-desktop-r3,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/register-desktop-r3/report.json
+register-desktop-r3,landmark-one-main,El documento no tiene un punto de referencia principal.,0,,,,,{},lighthouse/register-desktop-r3/report.json
+register-desktop-r3,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728228,Tamaño total: 3641 KiB,,,{},lighthouse/register-desktop-r3/report.json
+register-desktop-r3,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r3/report.json
+register-desktop-r3,unminified-javascript,Minifica los recursos JavaScript,0.5,0,Ahorro estimado de 690 KiB,0,706220,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r3/report.json
+register-desktop-r3,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 71 KiB,0,73108,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r3/report.json
+register-desktop-r3,unused-javascript,Reduce el contenido JavaScript que no se use,0.5,0,Ahorro estimado de 1436 KiB,0,1470711,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r3/report.json
+register-desktop-r3,cache-insight,Usar tiempos de vida de caché eficientes,0.5,3719037,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r3/report.json
+register-desktop-r3,image-delivery-insight,Mejorar la entrega de imágenes,0.5,677334,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-desktop-r3/report.json
+register-desktop-r3,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/register-desktop-r3/report.json
+register-mobile-r1,largest-contentful-paint,Renderizado del mayor elemento con contenido,0,19571.0124,"19,6 s",,,{},lighthouse/register-mobile-r1/report.json
+register-mobile-r1,total-blocking-time,Total Blocking Time,0.81,281,280 ms,,,{},lighthouse/register-mobile-r1/report.json
+register-mobile-r1,max-potential-fid,Latencia potencial máxima de la primera interacción,0.39,288,290 ms,,,{},lighthouse/register-mobile-r1/report.json
+register-mobile-r1,interactive,Tiempo necesario para interactuar,0.02,19571.0124,"19,6 s",,,{},lighthouse/register-mobile-r1/report.json
+register-mobile-r1,button-name,Los botones no tienen nombres accesibles,0,,,,,{},lighthouse/register-mobile-r1/report.json
+register-mobile-r1,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/register-mobile-r1/report.json
+register-mobile-r1,landmark-one-main,El documento no tiene un punto de referencia principal.,0,,,,,{},lighthouse/register-mobile-r1/report.json
+register-mobile-r1,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728246,Tamaño total: 3641 KiB,,,{},lighthouse/register-mobile-r1/report.json
+register-mobile-r1,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-mobile-r1/report.json
+register-mobile-r1,unminified-javascript,Minifica los recursos JavaScript,0,3450,Ahorro estimado de 690 KiB,3450,706225,"{""FCP"": 0, ""LCP"": 3450}",lighthouse/register-mobile-r1/report.json
+register-mobile-r1,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 72 KiB,0,73685,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-mobile-r1/report.json
+register-mobile-r1,unused-javascript,Reduce el contenido JavaScript que no se use,0,7200,Ahorro estimado de 1436 KiB,7200,1470719,"{""FCP"": 0, ""LCP"": 7200}",lighthouse/register-mobile-r1/report.json
+register-mobile-r1,cache-insight,Usar tiempos de vida de caché eficientes,0,3719055,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 18750}",lighthouse/register-mobile-r1/report.json
+register-mobile-r1,image-delivery-insight,Mejorar la entrega de imágenes,0,676801,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 3600}",lighthouse/register-mobile-r1/report.json
+register-mobile-r1,lcp-discovery-insight,Descubrimiento de solicitudes de LCP,0,0,,,,"{""LCP"": 0}",lighthouse/register-mobile-r1/report.json
+register-mobile-r1,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/register-mobile-r1/report.json
+register-mobile-r2,largest-contentful-paint,Renderizado del mayor elemento con contenido,0,19491.78285,"19,5 s",,,{},lighthouse/register-mobile-r2/report.json
+register-mobile-r2,total-blocking-time,Total Blocking Time,0.81,276,280 ms,,,{},lighthouse/register-mobile-r2/report.json
+register-mobile-r2,max-potential-fid,Latencia potencial máxima de la primera interacción,0.36,298,300 ms,,,{},lighthouse/register-mobile-r2/report.json
+register-mobile-r2,interactive,Tiempo necesario para interactuar,0.02,19491.782850000003,"19,5 s",,,{},lighthouse/register-mobile-r2/report.json
+register-mobile-r2,button-name,Los botones no tienen nombres accesibles,0,,,,,{},lighthouse/register-mobile-r2/report.json
+register-mobile-r2,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/register-mobile-r2/report.json
+register-mobile-r2,landmark-one-main,El documento no tiene un punto de referencia principal.,0,,,,,{},lighthouse/register-mobile-r2/report.json
+register-mobile-r2,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728239,Tamaño total: 3641 KiB,,,{},lighthouse/register-mobile-r2/report.json
+register-mobile-r2,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-mobile-r2/report.json
+register-mobile-r2,unminified-javascript,Minifica los recursos JavaScript,0,3450,Ahorro estimado de 690 KiB,3450,706223,"{""FCP"": 0, ""LCP"": 3450}",lighthouse/register-mobile-r2/report.json
+register-mobile-r2,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 72 KiB,0,73685,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-mobile-r2/report.json
+register-mobile-r2,unused-javascript,Reduce el contenido JavaScript que no se use,0,7200,Ahorro estimado de 1436 KiB,7200,1470716,"{""FCP"": 0, ""LCP"": 7200}",lighthouse/register-mobile-r2/report.json
+register-mobile-r2,cache-insight,Usar tiempos de vida de caché eficientes,0,3719048,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 18750}",lighthouse/register-mobile-r2/report.json
+register-mobile-r2,image-delivery-insight,Mejorar la entrega de imágenes,0,676801,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 3600}",lighthouse/register-mobile-r2/report.json
+register-mobile-r2,lcp-discovery-insight,Descubrimiento de solicitudes de LCP,0,0,,,,"{""LCP"": 0}",lighthouse/register-mobile-r2/report.json
+register-mobile-r2,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/register-mobile-r2/report.json
+register-mobile-r3,largest-contentful-paint,Renderizado del mayor elemento con contenido,0,19484.77965,"19,5 s",,,{},lighthouse/register-mobile-r3/report.json
+register-mobile-r3,total-blocking-time,Total Blocking Time,0.68,394,390 ms,,,{},lighthouse/register-mobile-r3/report.json
+register-mobile-r3,max-potential-fid,Latencia potencial máxima de la primera interacción,0.36,297,300 ms,,,{},lighthouse/register-mobile-r3/report.json
+register-mobile-r3,interactive,Tiempo necesario para interactuar,0.02,19484.779650000004,"19,5 s",,,{},lighthouse/register-mobile-r3/report.json
+register-mobile-r3,button-name,Los botones no tienen nombres accesibles,0,,,,,{},lighthouse/register-mobile-r3/report.json
+register-mobile-r3,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/register-mobile-r3/report.json
+register-mobile-r3,landmark-one-main,El documento no tiene un punto de referencia principal.,0,,,,,{},lighthouse/register-mobile-r3/report.json
+register-mobile-r3,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728255,Tamaño total: 3641 KiB,,,{},lighthouse/register-mobile-r3/report.json
+register-mobile-r3,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-mobile-r3/report.json
+register-mobile-r3,unminified-javascript,Minifica los recursos JavaScript,0,3450,Ahorro estimado de 690 KiB,3450,706227,"{""FCP"": 0, ""LCP"": 3450}",lighthouse/register-mobile-r3/report.json
+register-mobile-r3,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 72 KiB,0,73685,"{""FCP"": 0, ""LCP"": 0}",lighthouse/register-mobile-r3/report.json
+register-mobile-r3,unused-javascript,Reduce el contenido JavaScript que no se use,0,7200,Ahorro estimado de 1436 KiB,7200,1470724,"{""FCP"": 0, ""LCP"": 7200}",lighthouse/register-mobile-r3/report.json
+register-mobile-r3,cache-insight,Usar tiempos de vida de caché eficientes,0,3719064,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 18750}",lighthouse/register-mobile-r3/report.json
+register-mobile-r3,image-delivery-insight,Mejorar la entrega de imágenes,0,676801,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 3600}",lighthouse/register-mobile-r3/report.json
+register-mobile-r3,lcp-discovery-insight,Descubrimiento de solicitudes de LCP,0,0,,,,"{""LCP"": 0}",lighthouse/register-mobile-r3/report.json
+register-mobile-r3,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/register-mobile-r3/report.json
+contact-desktop-r1,speed-index,Speed Index,0.99,804.3088461666252,"0,8 s",,,{},lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,max-potential-fid,Latencia potencial máxima de la primera interacción,0.99,72,70 ms,,,{},lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,interactive,Tiempo necesario para interactuar,0.84,2811.002,"2,8 s",,,{},lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,target-size,Las áreas táctiles no tienen un tamaño o un espaciado suficientes.,0,,,,,{},lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728238,Tamaño total: 3641 KiB,,,{},lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,unminified-javascript,Minifica los recursos JavaScript,0.5,0,Ahorro estimado de 690 KiB,0,706223,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 71 KiB,0,72759,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,unused-javascript,Reduce el contenido JavaScript que no se use,0.5,0,Ahorro estimado de 1418 KiB,0,1452429,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,cache-insight,Usar tiempos de vida de caché eficientes,0.5,3719047,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,image-delivery-insight,Mejorar la entrega de imágenes,0.5,677334,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r1/report.json
+contact-desktop-r1,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/contact-desktop-r1/report.json
+contact-desktop-r2,speed-index,Speed Index,0.99,842.8129748336535,"0,8 s",,,{},lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,max-potential-fid,Latencia potencial máxima de la primera interacción,0.99,76,80 ms,,,{},lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,interactive,Tiempo necesario para interactuar,0.83,2834.6585000000005,"2,8 s",,,{},lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,target-size,Las áreas táctiles no tienen un tamaño o un espaciado suficientes.,0,,,,,{},lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728261,Tamaño total: 3641 KiB,,,{},lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,unminified-javascript,Minifica los recursos JavaScript,0.5,0,Ahorro estimado de 690 KiB,0,706228,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 71 KiB,0,72759,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,unused-javascript,Reduce el contenido JavaScript que no se use,0.5,0,Ahorro estimado de 1418 KiB,0,1452440,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,cache-insight,Usar tiempos de vida de caché eficientes,0.5,3719070,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,image-delivery-insight,Mejorar la entrega de imágenes,0.5,677334,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r2/report.json
+contact-desktop-r2,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/contact-desktop-r2/report.json
+contact-desktop-r3,largest-contentful-paint,Renderizado del mayor elemento con contenido,0.27,3302.8938,"3,3 s",,,{},lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,speed-index,Speed Index,0.99,813.7071692499983,"0,8 s",,,{},lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,max-potential-fid,Latencia potencial máxima de la primera interacción,0.99,71,70 ms,,,{},lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,interactive,Tiempo necesario para interactuar,0.74,3302.8938,"3,3 s",,,{},lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,target-size,Las áreas táctiles no tienen un tamaño o un espaciado suficientes.,0,,,,,{},lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728280,Tamaño total: 3641 KiB,,,{},lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,unminified-javascript,Minifica los recursos JavaScript,0,560,Ahorro estimado de 690 KiB,560,706233,"{""FCP"": 0, ""LCP"": 550}",lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 71 KiB,0,72759,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,unused-javascript,Reduce el contenido JavaScript que no se use,0,1160,Ahorro estimado de 1418 KiB,1160,1452449,"{""FCP"": 0, ""LCP"": 1150}",lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,cache-insight,Usar tiempos de vida de caché eficientes,0,3719089,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 3000}",lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,image-delivery-insight,Mejorar la entrega de imágenes,0,677334,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 550}",lighthouse/contact-desktop-r3/report.json
+contact-desktop-r3,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/contact-desktop-r3/report.json
+contact-mobile-r1,largest-contentful-paint,Renderizado del mayor elemento con contenido,0,19504.3281,"19,5 s",,,{},lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,total-blocking-time,Total Blocking Time,0.72,363,360 ms,,,{},lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,max-potential-fid,Latencia potencial máxima de la primera interacción,0.27,338,340 ms,,,{},lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,interactive,Tiempo necesario para interactuar,0.02,19504.3281,"19,5 s",,,{},lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,button-name,Los botones no tienen nombres accesibles,0,,,,,{},lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,target-size,Las áreas táctiles no tienen un tamaño o un espaciado suficientes.,0,,,,,{},lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728253,Tamaño total: 3641 KiB,,,{},lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,unminified-javascript,Minifica los recursos JavaScript,0,3450,Ahorro estimado de 690 KiB,3450,706226,"{""FCP"": 0, ""LCP"": 3450}",lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 71 KiB,0,72967,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,unused-javascript,Reduce el contenido JavaScript que no se use,0,7050,Ahorro estimado de 1418 KiB,7050,1452436,"{""FCP"": 0, ""LCP"": 7050}",lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,cache-insight,Usar tiempos de vida de caché eficientes,0,3719062,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 18750}",lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,image-delivery-insight,Mejorar la entrega de imágenes,0,676801,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 3600}",lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,lcp-discovery-insight,Descubrimiento de solicitudes de LCP,0,0,,,,"{""LCP"": 0}",lighthouse/contact-mobile-r1/report.json
+contact-mobile-r1,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/contact-mobile-r1/report.json
+contact-mobile-r2,largest-contentful-paint,Renderizado del mayor elemento con contenido,0,19427.4873,"19,4 s",,,{},lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,total-blocking-time,Total Blocking Time,0.66,413.9999999999983,410 ms,,,{},lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,max-potential-fid,Latencia potencial máxima de la primera interacción,0.39,285,290 ms,,,{},lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,interactive,Tiempo necesario para interactuar,0.02,19427.4873,"19,4 s",,,{},lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,button-name,Los botones no tienen nombres accesibles,0,,,,,{},lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,target-size,Las áreas táctiles no tienen un tamaño o un espaciado suficientes.,0,,,,,{},lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728230,Tamaño total: 3641 KiB,,,{},lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,unminified-javascript,Minifica los recursos JavaScript,0,3450,Ahorro estimado de 690 KiB,3450,706221,"{""FCP"": 0, ""LCP"": 3450}",lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 71 KiB,0,72967,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,unused-javascript,Reduce el contenido JavaScript que no se use,0,7050,Ahorro estimado de 1418 KiB,7050,1452425,"{""FCP"": 0, ""LCP"": 7050}",lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,cache-insight,Usar tiempos de vida de caché eficientes,0,3719039,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 18750}",lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,image-delivery-insight,Mejorar la entrega de imágenes,0,676801,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 3600}",lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,lcp-discovery-insight,Descubrimiento de solicitudes de LCP,0,0,,,,"{""LCP"": 0}",lighthouse/contact-mobile-r2/report.json
+contact-mobile-r2,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/contact-mobile-r2/report.json
+contact-mobile-r3,largest-contentful-paint,Renderizado del mayor elemento con contenido,0,19426.786650000002,"19,4 s",,,{},lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,speed-index,Speed Index,0.99,2011.314907998954,"2,0 s",,,{},lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,total-blocking-time,Total Blocking Time,0.61,468,470 ms,,,{},lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,max-potential-fid,Latencia potencial máxima de la primera interacción,0.3,323,320 ms,,,{},lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,interactive,Tiempo necesario para interactuar,0.02,19426.786650000002,"19,4 s",,,{},lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,button-name,Los botones no tienen nombres accesibles,0,,,,,{},lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,color-contrast,Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.,0,,,,,{},lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,heading-order,Los elementos de encabezado no aparecen en orden secuencial descendente,0,,,,,{},lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,target-size,Las áreas táctiles no tienen un tamaño o un espaciado suficientes.,0,,,,,{},lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,total-byte-weight,Evita cargas útiles de red de gran tamaño,0.5,3728228,Tamaño total: 3641 KiB,,,{},lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,unminified-css,Minifica los archivos CSS,0.5,0,Ahorro estimado de 47 KiB,0,48287,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,unminified-javascript,Minifica los recursos JavaScript,0,3450,Ahorro estimado de 690 KiB,3450,706220,"{""FCP"": 0, ""LCP"": 3450}",lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,unused-css-rules,Reduce el contenido CSS que no se use,0.5,0,Ahorro estimado de 71 KiB,0,72967,"{""FCP"": 0, ""LCP"": 0}",lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,unused-javascript,Reduce el contenido JavaScript que no se use,0,7050,Ahorro estimado de 1418 KiB,7050,1452425,"{""FCP"": 0, ""LCP"": 7050}",lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,cache-insight,Usar tiempos de vida de caché eficientes,0,3719037,Ahorro estimado de 3632 KiB,,,"{""FCP"": 0, ""LCP"": 18750}",lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,image-delivery-insight,Mejorar la entrega de imágenes,0,676801,Ahorro estimado de 661 KiB,,,"{""FCP"": 0, ""LCP"": 3600}",lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,lcp-discovery-insight,Descubrimiento de solicitudes de LCP,0,0,,,,"{""LCP"": 0}",lighthouse/contact-mobile-r3/report.json
+contact-mobile-r3,network-dependency-tree-insight,Árbol de dependencia de red,0,,,,,"{""LCP"": 0}",lighthouse/contact-mobile-r3/report.json

@@ -1,0 +1,32 @@
+{
+  "repositories": {
+    "backend": {
+      "branch": "qa/lab-server",
+      "commit": "48bf31ee32752bf9d6b7505928738b0c0cafc8aa",
+      "status": "",
+      "files_verified": 2242
+    },
+    "frontend": {
+      "branch": "main",
+      "commit": "bd6e7931b03004384ae14fd6116dabe46f766d80",
+      "status": "",
+      "files_verified": 147
+    }
+  },
+  "services": {
+    "3001": {
+      "pid": 188046,
+      "port": 3001,
+      "database": "127.0.0.1:55434/randomfates_blackbox"
+    },
+    "5173": {
+      "pid": 184265,
+      "port": 5173,
+      "api_url": "http://127.0.0.1:13001/v1"
+    }
+  },
+  "unchanged": true,
+  "direct_database_access": false,
+  "local_original_files_verified": 513,
+  "local_original_changes": []
+}

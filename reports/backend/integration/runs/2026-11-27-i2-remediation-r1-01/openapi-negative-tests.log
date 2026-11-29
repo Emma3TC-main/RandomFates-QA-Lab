@@ -1,0 +1,6 @@
+negative=missing-path-parameter: PASS
+negative=missing-request-body: PASS
+negative=wrong-success-status: PASS
+negative=wrong-security: PASS
+negative=broken-schema-ref: PASS
+negative=missing-prefix-metadata: PASS

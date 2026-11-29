@@ -1,0 +1,129 @@
+info:
+  name: BB-API-024 - Publicar sorteo preparado
+  type: http
+  seq: 24
+  tags:
+  - BB-API
+  - Raffles
+  - QA_ISOLATED
+http:
+  method: POST
+  url: '{{baseUrl}}/raffles/:id/publish'
+  auth:
+    type: bearer
+    token: '{{bbTokenUser}}'
+  params:
+  - name: id
+    value: '{{bbPublishRaffleId}}'
+    type: path
+runtime:
+  scripts:
+  - type: before-request
+    code: |-
+      function block(message) {
+        bru.runner.skipRequest();
+        throw new Error(message);
+      }
+      const caseId = "BB-API-024";
+      if (bru.getEnvVar("bbRunCase") !== caseId) {
+        block(caseId + ": NOT_EXECUTED; habilitar este ID expresamente en bbRunCase.");
+      }
+      const target = bru.interpolate("{{baseUrl}}").replace(/\/$/, "");
+      if (!/^https?:\/\/[^\s]+\/v1$/.test(target) || target.indexOf("{{") !== -1) {
+        block(caseId + ": configurar baseUrl HTTP(S) terminada en /v1.");
+      }
+      const approvedQaUrl = String(bru.getEnvVar("bbQaBaseUrl") || "").replace(/\/$/, "");
+      if (bru.getEnvVar("bbTargetClass") !== "QA_ISOLATED" ||
+          bru.getEnvVar("bbAllowWrites") !== "AUTHORIZED_QA_ONLY" ||
+          !approvedQaUrl || approvedQaUrl !== target ||
+          /^https?:\/\/(127\.0\.0\.1|localhost|\[::1\]):13000(?:\/|$)/i.test(target)) {
+        block(caseId + ": bloqueado; requiere QA aislado autorizado fuera del túnel actual.");
+      }
+      const required = ["bbPublishRaffleId", "bbTokenUser"];
+      required.forEach(function (name) {
+        const value = bru.getEnvVar(name);
+        if (typeof value !== "string" || !value.trim() || value.indexOf("{{") !== -1) {
+          block(caseId + ": falta variable " + name + "; NOT_EXECUTED.");
+        }
+      });
+  - type: tests
+    code: |-
+      test("BB-API-024 | HTTP 200", function () {
+        expect(res.getStatus()).to.equal(200);
+      });
+      const body = res.getBody();
+      test("BB-API-024 | JSON y sobre de respuesta", function () {
+        expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+        expect(body).to.be.an("object");
+        expect(body.success).to.equal(true);
+        expect(body.message).to.be.a("string");
+      });
+      test("BB-API-024 | Campo data presente", function () {
+        expect(body).to.have.property("data");
+      });
+      test("Estado publicado observable", function () {
+        expect(body.data).to.be.an("object");
+        expect(body.data.id).to.equal(bru.getEnvVar("bbPublishRaffleId"));
+        expect(body.data.state).to.equal("ACTIVE");
+        expect(body.data.isPublic).to.equal(true);
+        expect(body.data.publicToken).to.be.a("string").and.not.empty;
+      });
+  assertions:
+  - expression: res.status
+    operator: eq
+    value: '200'
+    description: BB-API-024 HTTP esperado
+  - expression: res.body.success
+    operator: isTruthy
+    description: BB-API-024 éxito/error; Tests exige booleano exacto
+  - expression: res.body.message
+    operator: isString
+    description: BB-API-024 mensaje estructurado
+settings:
+  encodeUrl: true
+  timeout: 15000
+  followRedirects: false
+  maxRedirects: 0
+  forwardAuthorizationHeader: false
+docs: |
+  # BB-API-024 — Publicar sorteo preparado
+
+  Estado: NOT_EXECUTED. Fecha de diseño: 2026-11-28.
+
+  - Módulo: Raffles
+  - Método y endpoint: POST /raffles/:id/publish
+  - Objetivo funcional: Realizar transición DRAFT a ACTIVE y habilitar exposición pública.
+  - Técnica: Transiciones de estado: DRAFT -> ACTIVE
+  - Datos de entrada: {"auth": "user", "params": [{"name": "id", "value": "{{bbPublishRaffleId}}", "type": "path"}], "body": null}
+  - Resultado esperado: HTTP 200; JSON; success=true; data presente. Comprobaciones funcionales adicionales en Tests.
+  - Precondiciones: QA aislado; bbPublishRaffleId propio DRAFT con >=1 participante y >=1 premio, configuración y entitlement válidos. Custodio confirma DRAFT mediante GET antes; después ejecutar BB-API-025.
+  - Habilitación: bbRunCase=BB-API-024. Además QA_ISOLATED, bbQaBaseUrl coincidente y bbAllowWrites=AUTHORIZED_QA_ONLY.
+  - Requisito asociado: REQ-BB-RAFFLES-03 (identificador de consultoría derivado/propuesto; no es un ID oficial del proyecto).
+  - Oráculo: Contrato importado: documentación funcional y códigos de ejemplo; pendiente de ratificación del responsable.
+  - Evidencia por recoger: BB-API-024_<fecha-hora>_<PASS-FAIL>_01.png; método, URL sin secretos, status, JSON anonimizado, Assertions y Tests; reporte saneado si se autoriza.
+  - Archivo: BB-API/02-QA-aislado/BB-API-024.yml
+
+  Aserciones declarativas: res.status eq 200; res.body.success isTruthy; message isString. Tests exige success booleano exacto, tipo JSON, sobre de respuesta, error cuando corresponde y reglas funcionales del caso. No hay aceptación de 500 ni de defectos conocidos.
+
+  ```javascript
+  test("BB-API-024 | HTTP 200", function () {
+    expect(res.getStatus()).to.equal(200);
+  });
+  const body = res.getBody();
+  test("BB-API-024 | JSON y sobre de respuesta", function () {
+    expect(String(res.getHeader("content-type") || "").toLowerCase()).to.include("application/json");
+    expect(body).to.be.an("object");
+    expect(body.success).to.equal(true);
+    expect(body.message).to.be.a("string");
+  });
+  test("BB-API-024 | Campo data presente", function () {
+    expect(body).to.have.property("data");
+  });
+  test("Estado publicado observable", function () {
+    expect(body.data).to.be.an("object");
+    expect(body.data.id).to.equal(bru.getEnvVar("bbPublishRaffleId"));
+    expect(body.data.state).to.equal("ACTIVE");
+    expect(body.data.isPublic).to.equal(true);
+    expect(body.data.publicToken).to.be.a("string").and.not.empty;
+  });
+  ```

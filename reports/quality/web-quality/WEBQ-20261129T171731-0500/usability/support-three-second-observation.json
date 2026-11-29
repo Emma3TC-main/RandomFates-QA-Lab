@@ -1,0 +1,9 @@
+{
+  "action": "Click Soporte in footer",
+  "observation_ms": 3086,
+  "changes": [],
+  "url_before": "http://127.0.0.1:5173/",
+  "url_after": "http://127.0.0.1:5173/",
+  "new_page_targets": "Not instrumented; no claim about hidden windows",
+  "classification": "Heuristic lack of feedback in bounded observation, not proof of missing implementation or a user study"
+}

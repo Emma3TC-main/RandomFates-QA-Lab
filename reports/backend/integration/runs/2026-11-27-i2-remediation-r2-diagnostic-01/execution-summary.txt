@@ -1,0 +1,13 @@
+run_id=2026-11-27-i2-remediation-r2-diagnostic-01
+runner_exit=123
+integration_jest_exit=not_run
+formal_jest_exit=not_run
+openapi_exit=not_run
+negative_checker_exit=not_run
+preparation_result=FAIL
+integration_result=NOT_RUN
+functional_result=NOT_RUN
+coverage_gate=NOT_RUN
+cleanup_result=NOT_RUN
+input_integrity_result=PASS
+pipeline_result=FAIL

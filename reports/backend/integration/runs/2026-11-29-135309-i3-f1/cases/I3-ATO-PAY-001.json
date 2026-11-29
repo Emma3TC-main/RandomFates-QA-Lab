@@ -1,0 +1,46 @@
+{
+  "caseId": "I3-ATO-PAY-001",
+  "type": "CAR",
+  "initial": {
+    "audit_logs": 0,
+    "auth_otp_challenges": 0,
+    "executions": 0,
+    "import_jobs": 0,
+    "participants": 0,
+    "payments": 0,
+    "plans": 4,
+    "prizes": 0,
+    "raffles": 0,
+    "realtime_events": 0,
+    "result_winners": 0,
+    "results": 0,
+    "sessions": 0,
+    "subscriptions": 0,
+    "usage_metrics": 0,
+    "users": 1
+  },
+  "faultInjection": {
+    "point": "after subscription creation, before payment creation"
+  },
+  "requests": [
+    {
+      "status": 500,
+      "body": {
+        "success": false,
+        "message": "I3 controlled gateway failure",
+        "error": {
+          "code": "INTERNAL_SERVER_ERROR",
+          "details": {}
+        }
+      }
+    }
+  ],
+  "final": {
+    "subscriptions": 1,
+    "orphanCount": 1
+  },
+  "invariants": {
+    "noUntrackedOrphanSubscription": false
+  },
+  "verdict": "CHARACTERIZED_ORPHAN"
+}

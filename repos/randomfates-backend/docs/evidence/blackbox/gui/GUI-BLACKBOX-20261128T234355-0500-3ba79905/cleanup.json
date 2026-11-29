@@ -1,0 +1,16 @@
+{
+  "temporary_bruno_pid": 18404,
+  "temporary_bruno_closed": true,
+  "private_profile_collection_credentials_tokens_raw_png_removed": true,
+  "generated_sample_collection_removed": true,
+  "sample_creation_verified_within_temporary_profile_setup": true,
+  "original_sample_collection_untouched": true,
+  "private_copy_source_yaml_count": 29,
+  "private_copy_matches_source": true,
+  "new_python_caches_removed": [
+    "QA-BB/evidencias/BLACKBOX-20261128T233214-0500-343add28/__pycache__",
+    "QA-BB/evidencias/gui/GUI-BLACKBOX-20261128T234355-0500-3ba79905/__pycache__"
+  ],
+  "original_bruno_pid_preserved": 18124,
+  "completed_at": "2026-11-29T00:07:46.042856-05:00"
+}

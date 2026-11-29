@@ -1,0 +1,38 @@
+[
+  {
+    "ID": "TOOL-01",
+    "Issue": "Health proof checked before response event arrived",
+    "Resolution": "Wait for actual API response; no completed audit lost",
+    "Product_defect": false
+  },
+  {
+    "ID": "TOOL-02",
+    "Issue": "Python/JS selector quoting in menu wait",
+    "Resolution": "Correct CSS selector; resume pending portion only, preserve four axe originals",
+    "Product_defect": false
+  },
+  {
+    "ID": "TOOL-03",
+    "Issue": "Enter/Space CDP messages lacked text payload",
+    "Resolution": "Send complete key sequence; menu then responds normally",
+    "Product_defect": false
+  },
+  {
+    "ID": "MEASURE-01",
+    "Issue": "Initial contrast observations during entry opacity animations",
+    "Resolution": "Preserve four original JSON; one recheck after finite animations and fonts. Do not alter animation or colors. Use six settled states in final count.",
+    "Product_defect": false
+  },
+  {
+    "ID": "TOOL-04",
+    "Issue": "DevTools DOM/Overlay order and stale node ID while capturing",
+    "Resolution": "Use current DOM node; finish captures without repeating Lighthouse or axe",
+    "Product_defect": false
+  },
+  {
+    "ID": "TOOL-05",
+    "Issue": "Archive helper initially decoded a PowerShell UTF-16 console log as UTF-8",
+    "Resolution": "Detect BOM and transcode only the public console log to UTF-8; preserve all native audit outputs and existing capture indexes. No audit repeated.",
+    "Product_defect": false
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "file": "captures/07-native-report.png",
+  "pid": 7096,
+  "hwnd": 3409836,
+  "source": "Actual Chrome window displaying the native ZAP HTML export; no generated/reconstructed report content",
+  "url_type": "local file",
+  "network": "HTTP/S blocked in viewer; no application navigation",
+  "bounds": [
+    0,
+    0,
+    1920,
+    1048
+  ]
+}

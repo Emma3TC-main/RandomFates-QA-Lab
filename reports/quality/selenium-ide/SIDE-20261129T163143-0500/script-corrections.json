@@ -1,0 +1,152 @@
+[
+  {
+    "test": "SIDE-001",
+    "step": "f7f7acff-f5b4-5512-af60-6132437fc28d",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-001",
+    "step": "411aa2f7-d84b-5406-ab43-ac7c15eac5b5",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-002",
+    "step": "45ba3879-a7df-525b-bd14-e36508e8519f",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-003",
+    "step": "79d0c89e-7003-55f6-8ef5-438f7e00befe",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-003",
+    "step": "ec9f6a12-8b2d-5fa7-9484-9c84c99f5166",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-004",
+    "step": "136f0ce0-4a53-5351-97bc-b4c0860c349d",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-004",
+    "step": "25842d50-91ea-5425-91ca-fa39f5f12bc3",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-005",
+    "step": "233a3436-89dc-5440-af3e-685e49928c92",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-005",
+    "step": "16cf7e14-9d91-5e7c-9bc8-40b2243db16c",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-005",
+    "step": "b067c9a7-9190-55f5-b884-1a7bf0cc77af",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-005",
+    "step": "70ef4eb6-1f41-5d7a-bcc2-02914898a5cb",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-006",
+    "step": "49f3f11f-cf89-5c2b-a038-bd729f23a7e4",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-006",
+    "step": "c608bff9-1a5d-58aa-8246-f9da1ac1a646",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-007",
+    "step": "6f366c2b-643a-59d1-b9d0-fb41de2df091",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-007",
+    "step": "ba5ea690-2ddf-5fab-8a5b-93aecece69b8",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-007",
+    "step": "9bfcbd0d-b216-57d3-9926-a56d64e08cd0",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-008",
+    "step": "888c1820-ab54-58ce-b777-66c90fab8615",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-008",
+    "step": "2bc7f366-6ff3-51ba-98f6-1cf687e4ba8d",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-008",
+    "step": "23497557-d8f6-5432-a5bb-78edd0471680",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-009",
+    "step": "875a3feb-dabc-522a-8216-117199172cc1",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-009",
+    "step": "2f9bb8c6-83b2-5292-994e-959bf2155dbf",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-010",
+    "step": "ac26b95b-7924-5a3c-8ec3-6aab58b009a7",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-010",
+    "step": "940535ae-1112-53e8-89ea-e34aa11d0093",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-010",
+    "step": "0f385789-b73e-556d-a690-6561e6356d0c",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-010",
+    "step": "5fc66fe3-aa30-51f6-bee7-11aa88180264",
+    "change": "Use actual Backspace keystrokes to update controlled React field"
+  },
+  {
+    "test": "SIDE-010",
+    "step": "7d898e8b-1816-597c-8bb1-f2088ced50ad",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-011",
+    "step": "e5e4e0e1-caef-56c8-8c75-dd22dc321b1c",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-011",
+    "step": "48d77da9-245d-5cb5-a1fa-b129c52181be",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-011",
+    "step": "f47e9fd5-e610-5010-ae5f-c1ea3252eca5",
+    "change": "Explicit 10000 ms wait timeout"
+  },
+  {
+    "test": "SIDE-012",
+    "step": "a102512a-ea5f-56c4-8dbd-8adda94ffd77",
+    "change": "Explicit 10000 ms wait timeout"
+  }
+]

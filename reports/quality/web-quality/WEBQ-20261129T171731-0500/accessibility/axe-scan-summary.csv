@@ -1,0 +1,11 @@
+﻿state,used_for_final_analysis,version,url,violations,passes,incomplete,inapplicable,violation_nodes
+contact-320,True,4.14.1,http://127.0.0.1:5173/contact,5,28,1,63,32
+contact-desktop-settled,True,4.14.1,http://127.0.0.1:5173/contact,4,33,1,58,31
+contact-desktop,False,4.14.1,http://127.0.0.1:5173/contact,4,33,1,58,53
+home-desktop-settled,True,4.14.1,http://127.0.0.1:5173/,3,31,1,60,106
+home-desktop,False,4.14.1,http://127.0.0.1:5173/,3,31,2,60,147
+home-mobile-menu,True,4.14.1,http://127.0.0.1:5173/,4,31,1,60,107
+register-desktop-settled,True,4.14.1,http://127.0.0.1:5173/register,3,28,1,62,19
+register-desktop,False,4.14.1,http://127.0.0.1:5173/register,3,28,1,62,27
+register-error-settled,True,4.14.1,http://127.0.0.1:5173/register,3,28,1,62,20
+register-error,False,4.14.1,http://127.0.0.1:5173/register,3,28,1,62,28

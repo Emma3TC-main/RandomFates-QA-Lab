@@ -1,0 +1,4 @@
+2026-11-29T15:12:36-05:00	INFO	[misconfig] Misconfiguration scanning is enabled
+2026-11-29T15:12:36-05:00	INFO	[checks-client] Need to update the checks bundle
+2026-11-29T15:12:36-05:00	INFO	[checks-client] Downloading the checks bundle...
+234.57 KiB / 234.57 KiB [--------------------------------------------------------->] 100.00% ? p/s ?234.57 KiB / 234.57 KiB [----------------------------------------------] 100.00% 23.48 MiB p/s 200ms2026-11-29T15:12:41-05:00	INFO	Detected config files	num=1

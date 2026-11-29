@@ -1,0 +1,8 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="5.675918">
+<testsuite name="randomfates.spec.cjs" timestamp="2026-11-29T20:44:03.013Z" hostname="" tests="2" failures="0" skipped="0" time="4.334" errors="0">
+<testcase name="E2E-003 | Control principal Empezar ahora" classname="randomfates.spec.cjs" time="2.657">
+</testcase>
+<testcase name="E2E-017 | KPI del dashboard representa respuesta API" classname="randomfates.spec.cjs" time="1.677">
+</testcase>
+</testsuite>
+</testsuites>

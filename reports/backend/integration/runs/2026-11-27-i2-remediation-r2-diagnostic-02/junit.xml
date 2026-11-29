@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="RandomFates I2-R2 consolidated" tests="128" failures="1" errors="0" time="24.699">
+  <testsuite name="I2-R2 functional branch remediation" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:11" time="9.635" tests="8">
+    <testcase classname="I2-R2 functional branch remediation I2-R2-RAF-003 enforces publish prerequisites and terminal raffle restrictions" name="I2-R2 functional branch remediation I2-R2-RAF-003 enforces publish prerequisites and terminal raffle restrictions" time="0.717" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/r2-functional-gaps.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 functional branch remediation I2-R2-EXE-003 rejects missing, foreign and already-running executions" name="I2-R2 functional branch remediation I2-R2-EXE-003 rejects missing, foreign and already-running executions" time="0.222" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/r2-functional-gaps.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 functional branch remediation I2-R2-RES-002 returns not found for absent private and public results" name="I2-R2 functional branch remediation I2-R2-RES-002 returns not found for absent private and public results" time="0.081" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/r2-functional-gaps.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 functional branch remediation I2-R2-RESOURCES-001 enforces missing and cancelled participant/prize restrictions" name="I2-R2 functional branch remediation I2-R2-RESOURCES-001 enforces missing and cancelled participant/prize restrictions" time="0.15" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/r2-functional-gaps.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 functional branch remediation I2-R2-ENT-001 enforces Free raffle, participant, source and execution limits" name="I2-R2 functional branch remediation I2-R2-ENT-001 enforces Free raffle, participant, source and execution limits" time="0.161" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/r2-functional-gaps.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 functional branch remediation I2-R2-BILL-005 enforces missing, duplicate and idempotent billing paths" name="I2-R2 functional branch remediation I2-R2-BILL-005 enforces missing, duplicate and idempotent billing paths" time="0.241" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/r2-functional-gaps.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 functional branch remediation I2-R2-AUTH-008 rejects invalid account, OTP and refresh lifecycle states" name="I2-R2 functional branch remediation I2-R2-AUTH-008 rejects invalid account, OTP and refresh lifecycle states" time="0.134" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/r2-functional-gaps.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 functional branch remediation I2-R2-USER-002 covers searches, absent users and no-op profile updates" name="I2-R2 functional branch remediation I2-R2-USER-002 covers searches, absent users and no-op profile updates" time="0.081" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/r2-functional-gaps.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="Random Engine — I1-RNG" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:20" time="0.553" tests="21">
+    <testcase classname="Random Engine — I1-RNG I1-RNG-001 [PA/P0] genera una semilla criptográfica coherente" name="Random Engine — I1-RNG I1-RNG-001 [PA/P0] genera una semilla criptográfica coherente" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-002 [PA/P0] usa exactamente 32 bytes y produce el vector controlado" name="Random Engine — I1-RNG I1-RNG-002 [PA/P0] usa exactamente 32 bytes y produce el vector controlado" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-003 [PA/P0] repite ganadores, premios, posiciones y proofs" name="Random Engine — I1-RNG I1-RNG-003 [PA/P0] repite ganadores, premios, posiciones y proofs" time="0.013" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-004 [PA/P0] canonicaliza el orden de participantes" name="Random Engine — I1-RNG I1-RNG-004 [PA/P0] canonicaliza el orden de participantes" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-005 [PA/P0] entrega la cardinalidad solicitada por premios" name="Random Engine — I1-RNG I1-RNG-005 [PA/P0] entrega la cardinalidad solicitada por premios" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-006 [PA/P0] limita ganadores al pool disponible" name="Random Engine — I1-RNG I1-RNG-006 [PA/P0] limita ganadores al pool disponible" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-007 [PA/P0] devuelve vacío para participantes vacíos" name="Random Engine — I1-RNG I1-RNG-007 [PA/P0] devuelve vacío para participantes vacíos" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-008 [PM/P1] conserva los fallbacks omitido, dos y cero" name="Random Engine — I1-RNG I1-RNG-008 [PM/P1] conserva los fallbacks omitido, dos y cero" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-009 [PA/P0] excluye un ganador reciente cuando hay elegibles" name="Random Engine — I1-RNG I1-RNG-009 [PA/P0] excluye un ganador reciente cuando hay elegibles" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-010 [PC/P0] caracteriza el fallback actual al pool total" name="Random Engine — I1-RNG I1-RNG-010 [PC/P0] caracteriza el fallback actual al pool total" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-011 [PA/P0] asigna slots Z1, Z1, Z2 y posiciones consecutivas" name="Random Engine — I1-RNG I1-RNG-011 [PA/P0] asigna slots Z1, Z1, Z2 y posiciones consecutivas" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-012 [PA/P0] no muta entradas congeladas ni repite IDs únicos" name="Random Engine — I1-RNG I1-RNG-012 [PA/P0] no muta entradas congeladas ni repite IDs únicos" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-013 [PA/P0] deriva el mismo proof con seedHash omitido o explícito" name="Random Engine — I1-RNG I1-RNG-013 [PA/P0] deriva el mismo proof con seedHash omitido o explícito" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-014 [PA/P0] calcula un proof SHA-256 independiente de 64 hex" name="Random Engine — I1-RNG I1-RNG-014 [PA/P0] calcula un proof SHA-256 independiente de 64 hex" time="0" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-015 [PA/P0] canonicaliza IDs de participantes en verification hash" name="Random Engine — I1-RNG I1-RNG-015 [PA/P0] canonicaliza IDs de participantes en verification hash" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-016 [PA/P0] conserva como significativo el orden de winners" name="Random Engine — I1-RNG I1-RNG-016 [PA/P0] conserva como significativo el orden de winners" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-017 [PA/P0] cambia el hash al variar cada campo del snapshot" name="Random Engine — I1-RNG I1-RNG-017 [PA/P0] cambia el hash al variar cada campo del snapshot" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-018 [PM/P1] estabiliza defaults y sensibiliza valores explícitos" name="Random Engine — I1-RNG I1-RNG-018 [PM/P1] estabiliza defaults y sensibiliza valores explícitos" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-019 [PC/PD/P1] caracteriza cantidades no válidas sin aprobarlas" name="Random Engine — I1-RNG I1-RNG-019 [PC/PD/P1] caracteriza cantidades no válidas sin aprobarlas" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="Random Engine — I1-RNG I1-RNG-020 [PC/PD/P1] caracteriza IDs duplicados como ganadores repetidos" name="Random Engine — I1-RNG I1-RNG-020 [PC/PD/P1] caracteriza IDs duplicados como ganadores repetidos" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+    <testcase classname="SHA-256 integrado al motor mantiene la misma función SHA-256 pública usada por el motor" name="SHA-256 integrado al motor mantiene la misma función SHA-256 pública usada por el motor" time="0" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/random-engine.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 remediation: resource lifecycle, history and result access" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:21" time="2.093" tests="5">
+    <testcase classname="I2 remediation: resource lifecycle, history and result access I2-RAF-002 lists, modifies, cancels and soft-deletes with ownership controls" name="I2 remediation: resource lifecycle, history and result access I2-RAF-002 lists, modifies, cancels and soft-deletes with ownership controls" time="0.25" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/resource-lifecycle.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: resource lifecycle, history and result access I2-PAR-002 filters and deletes participants while enforcing ownership and active-execution locks" name="I2 remediation: resource lifecycle, history and result access I2-PAR-002 filters and deletes participants while enforcing ownership and active-execution locks" time="0.292" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/resource-lifecycle.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: resource lifecycle, history and result access I2-PRI-001 lists and removes prizes with ownership and persistence assertions" name="I2 remediation: resource lifecycle, history and result access I2-PRI-001 lists and removes prizes with ownership and persistence assertions" time="0.115" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/resource-lifecycle.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: resource lifecycle, history and result access I2-EXE-002 enforces preconditions and protects execution history" name="I2 remediation: resource lifecycle, history and result access I2-EXE-002 enforces preconditions and protects execution history" time="0.279" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/resource-lifecycle.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: resource lifecycle, history and result access I2-RES-001 separates private result detail while preserving public verify characterization" name="I2 remediation: resource lifecycle, history and result access I2-RES-001 separates private result detail while preserving public verify characterization" time="0.227" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/resource-lifecycle.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 integration: raffle ownership, persistence and result integrity" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:23" time="1.76" tests="5">
+    <testcase classname="I2 integration: raffle ownership, persistence and result integrity I2-RAF-001 enforces validation, ownership and publish preconditions" name="I2 integration: raffle ownership, persistence and result integrity I2-RAF-001 enforces validation, ownership and publish preconditions" time="0.184" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/raffle-execution.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: raffle ownership, persistence and result integrity I2-PAR-001 enforces unique identifiers and Free import restrictions" name="I2 integration: raffle ownership, persistence and result integrity I2-PAR-001 enforces unique identifiers and Free import restrictions" time="0.167" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/raffle-execution.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: raffle ownership, persistence and result integrity I2-EXE-001 persists a complete execution/result/event graph" name="I2 integration: raffle ownership, persistence and result integrity I2-EXE-001 persists a complete execution/result/event graph" time="0.326" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/raffle-execution.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: raffle ownership, persistence and result integrity I2-PC-RAF-005 characterizes execution directly from DRAFT" name="I2 integration: raffle ownership, persistence and result integrity I2-PC-RAF-005 characterizes execution directly from DRAFT" time="0.18" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/raffle-execution.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: raffle ownership, persistence and result integrity I2-PC-API-002 characterizes malformed UUID as internal error" name="I2 integration: raffle ownership, persistence and result integrity I2-PC-API-002 characterizes malformed UUID as internal error" time="0.059" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/raffle-execution.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 remediation: subscriptions, payments, plans and audit filters" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:25" time="1.33" tests="3">
+    <testcase classname="I2 remediation: subscriptions, payments, plans and audit filters I2-BILL-003 activates a pending subscription through authorized mock approval" name="I2 remediation: subscriptions, payments, plans and audit filters I2-BILL-003 activates a pending subscription through authorized mock approval" time="0.284" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-audit-remediation.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: subscriptions, payments, plans and audit filters I2-BILL-004 enforces plan administration, free-plan and cross-account payment permissions" name="I2 remediation: subscriptions, payments, plans and audit filters I2-BILL-004 enforces plan administration, free-plan and cross-account payment permissions" time="0.181" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-audit-remediation.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: subscriptions, payments, plans and audit filters I2-ADM-003 filters audit logs and rejects wrong role, stale MFA and invalid pagination" name="I2 remediation: subscriptions, payments, plans and audit filters I2-ADM-003 filters audit logs and rejects wrong role, stale MFA and invalid pagination" time="0.081" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-audit-remediation.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="authenticate" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:26" time="0.411" tests="11">
+    <testcase classname="authenticate I1-MID-003.a [PA/P1] rechaza Authorization ausente" name="authenticate I1-MID-003.a [PA/P1] rechaza Authorization ausente" time="0.005" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+    <testcase classname="authenticate I1-MID-003.b [PA/P1] rechaza un esquema diferente de Bearer" name="authenticate I1-MID-003.b [PA/P1] rechaza un esquema diferente de Bearer" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+    <testcase classname="authenticate I1-MID-003.c [PA/P1] rechaza Bearer sin token efectivo" name="authenticate I1-MID-003.c [PA/P1] rechaza Bearer sin token efectivo" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+    <testcase classname="authenticate I1-MID-003.d [PA/P1] adapta exactamente los claims y llama next una vez" name="authenticate I1-MID-003.d [PA/P1] adapta exactamente los claims y llama next una vez" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+    <testcase classname="authenticate I1-MID-003.e [PA/P1] normaliza errores del verificador como 401" name="authenticate I1-MID-003.e [PA/P1] normaliza errores del verificador como 401" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.a [PA/P1] rechaza cuando no existe authUser" name="authorize I1-MID-001.a [PA/P1] rechaza cuando no existe authUser" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.b [PA/P1] rechaza USER en una operación ADMIN" name="authorize I1-MID-001.b [PA/P1] rechaza USER en una operación ADMIN" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.c [PA/P1] rechaza PREMIUM en una operación ADMIN" name="authorize I1-MID-001.c [PA/P1] rechaza PREMIUM en una operación ADMIN" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.d [PA/P1] autoriza el rol USER" name="authorize I1-MID-001.d [PA/P1] autoriza el rol USER" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.e [PA/P1] autoriza PREMIUM entre varios roles admitidos" name="authorize I1-MID-001.e [PA/P1] autoriza PREMIUM entre varios roles admitidos" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+    <testcase classname="authorize I1-MID-001.f [PA/P1] autoriza el rol ADMIN" name="authorize I1-MID-001.f [PA/P1] autoriza el rol ADMIN" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/auth.middleware.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 remediation: sessions, OTP lifecycle, profile and cleanup" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:27" time="1.213" tests="4">
+    <testcase classname="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-AUTH-006 logout revokes one selected session or all active sessions" name="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-AUTH-006 logout revokes one selected session or all active sessions" time="0.135" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/auth-profile-cleanup.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-AUTH-007 resends by rotation and rejects expired or max-attempt OTP challenges" name="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-AUTH-007 resends by rotation and rejects expired or max-attempt OTP challenges" time="0.115" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/auth-profile-cleanup.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-USER-001 updates the own profile and preserves conflict/password controls" name="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-USER-001 updates the own profile and preserves conflict/password controls" time="0.079" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/auth-profile-cleanup.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-OTP-CLEANUP-001 removes only challenges expired for more than 24 hours" name="I2 remediation: sessions, OTP lifecycle, profile and cleanup I2-OTP-CLEANUP-001 removes only challenges expired for more than 24 hours" time="0.039" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/auth-profile-cleanup.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2-R2 configuration normalization" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:28" time="0.317" tests="8">
+    <testcase classname="I2-R2 configuration normalization I2-R2-UNIT-001 applies numeric, boolean and path normalization" name="I2-R2 configuration normalization I2-R2-UNIT-001 applies numeric, boolean and path normalization" time="0.007" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/unit/config-gateways.r2.unit.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 configuration normalization I2-R2-UNIT-002 rejects unsafe production CORS and admin paths" name="I2-R2 configuration normalization I2-R2-UNIT-002 rejects unsafe production CORS and admin paths" time="0.014" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/unit/config-gateways.r2.unit.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 PayPal gateway with local fetch doubles I2-R2-UNIT-003 supports the mock order and capture paths" name="I2-R2 PayPal gateway with local fetch doubles I2-R2-UNIT-003 supports the mock order and capture paths" time="0.006" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/unit/config-gateways.r2.unit.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 PayPal gateway with local fetch doubles I2-R2-UNIT-004 fails closed when real credentials are absent" name="I2-R2 PayPal gateway with local fetch doubles I2-R2-UNIT-004 fails closed when real credentials are absent" time="0.011" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/unit/config-gateways.r2.unit.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 PayPal gateway with local fetch doubles I2-R2-UNIT-005 diagnoses OAuth and operation failures without external I/O" name="I2-R2 PayPal gateway with local fetch doubles I2-R2-UNIT-005 diagnoses OAuth and operation failures without external I/O" time="0.006" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/unit/config-gateways.r2.unit.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 PayPal gateway with local fetch doubles I2-R2-UNIT-006 maps successful live-mode requests and headers" name="I2-R2 PayPal gateway with local fetch doubles I2-R2-UNIT-006 maps successful live-mode requests and headers" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/unit/config-gateways.r2.unit.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 mail adapter with a local Resend double I2-R2-UNIT-007 uses the development sink when real mail is disabled" name="I2-R2 mail adapter with a local Resend double I2-R2-UNIT-007 uses the development sink when real mail is disabled" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/unit/config-gateways.r2.unit.spec.ts">
+    </testcase>
+    <testcase classname="I2-R2 mail adapter with a local Resend double I2-R2-UNIT-008 maps local Resend success and failure" name="I2-R2 mail adapter with a local Resend double I2-R2-UNIT-008 maps local Resend success and failure" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/unit/config-gateways.r2.unit.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 integration: billing mock, entitlements and administrative RBAC" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:28" time="1.493" tests="6">
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-BILL-001 creates default plans idempotently" name="I2 integration: billing mock, entitlements and administrative RBAC I2-BILL-001 creates default plans idempotently" time="0.215" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-BILL-002 completes PayPal mock activation and cancellation" name="I2 integration: billing mock, entitlements and administrative RBAC I2-BILL-002 completes PayPal mock activation and cancellation" time="0.206" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-ADM-001 requires ADMIN role and recent MFA" name="I2 integration: billing mock, entitlements and administrative RBAC I2-ADM-001 requires ADMIN role and recent MFA" time="0.09" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-ADM-002 lists users and updates status with the real /ops contract" name="I2 integration: billing mock, entitlements and administrative RBAC I2-ADM-002 lists users and updates status with the real /ops contract" time="0.086" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-PC-SEC-005 characterizes access token after account deactivation" name="I2 integration: billing mock, entitlements and administrative RBAC I2-PC-SEC-005 characterizes access token after account deactivation" time="0.075" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: billing mock, entitlements and administrative RBAC I2-PC-BILL-005 characterizes expired PREMIUM role entitlements" name="I2 integration: billing mock, entitlements and administrative RBAC I2-PC-BILL-005 characterizes expired PREMIUM role entitlements" time="0.054" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/billing-admin.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="I2 integration: health, errors and authentication" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:30" time="1.182" tests="7">
+    <testcase classname="I2 integration: health, errors and authentication I2-HEALTH-001 returns process and database health" name="I2 integration: health, errors and authentication I2-HEALTH-001 returns process and database health" time="0.079" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-API-001 returns the documented not-found envelope" name="I2 integration: health, errors and authentication I2-API-001 returns the documented not-found envelope" time="0.029" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-AUTH-001 registers, persists a session and exposes /me" name="I2 integration: health, errors and authentication I2-AUTH-001 registers, persists a session and exposes /me" time="0.095" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-AUTH-002 rejects duplicate registration and invalid payloads" name="I2 integration: health, errors and authentication I2-AUTH-002 rejects duplicate registration and invalid payloads" time="0.048" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-AUTH-003 completes OTP, consumes it and issues MFA tokens" name="I2 integration: health, errors and authentication I2-AUTH-003 completes OTP, consumes it and issues MFA tokens" time="0.088" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-AUTH-004 rotates refresh tokens and rejects the old token" name="I2 integration: health, errors and authentication I2-AUTH-004 rotates refresh tokens and rejects the old token" time="0.06" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+    <testcase classname="I2 integration: health, errors and authentication I2-AUTH-005 rejects absent and invalid access tokens" name="I2 integration: health, errors and authentication I2-AUTH-005 rejects absent and invalid access tokens" time="0.028" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i2/integration/health-auth.integration.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="requireRecentMfa" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:31" time="0.256" tests="7">
+    <testcase classname="requireRecentMfa I1-MID-002.a [PA/P1] rechaza cuando no existe authUser" name="requireRecentMfa I1-MID-002.a [PA/P1] rechaza cuando no existe authUser" time="0.007" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/admin-security.middleware.spec.ts">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.b [PA/P1] rechaza cuando falta el timestamp MFA" name="requireRecentMfa I1-MID-002.b [PA/P1] rechaza cuando falta el timestamp MFA" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/admin-security.middleware.spec.ts">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.c [PA/P1] rechaza un timestamp no parseable" name="requireRecentMfa I1-MID-002.c [PA/P1] rechaza un timestamp no parseable" time="0.008" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/admin-security.middleware.spec.ts">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.d.1 [PA/P1] admite MFA vigente" name="requireRecentMfa I1-MID-002.d.1 [PA/P1] admite MFA vigente" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/admin-security.middleware.spec.ts">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.d.2 [PA/PC/P1] admite el límite exacto de 15 minutos" name="requireRecentMfa I1-MID-002.d.2 [PA/PC/P1] admite el límite exacto de 15 minutos" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/admin-security.middleware.spec.ts">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.e [PA/P1] rechaza una expiración de 15 minutos y 1 ms" name="requireRecentMfa I1-MID-002.e [PA/P1] rechaza una expiración de 15 minutos y 1 ms" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/admin-security.middleware.spec.ts">
+    </testcase>
+    <testcase classname="requireRecentMfa I1-MID-002.f [PC/PD/P1] caracteriza que un timestamp futuro es aceptado" name="requireRecentMfa I1-MID-002.f [PC/PD/P1] caracteriza que un timestamp futuro es aceptado" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/shared/admin-security.middleware.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Participants" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:31" time="0.524" tests="4">
+    <testcase classname="validadores Participants I1-VAL-PAR-001 [PA/P1] transforma campos y aplica defaults" name="validadores Participants I1-VAL-PAR-001 [PA/P1] transforma campos y aplica defaults" time="0.007" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/participants/participant.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Participants I1-VAL-PAR-001 [PA/P1] rechaza límites y tipos inválidos del participante" name="validadores Participants I1-VAL-PAR-001 [PA/P1] rechaza límites y tipos inválidos del participante" time="0.005" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/participants/participant.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Participants I1-VAL-PAR-001 [PA/P1] limita lote a 1..5000 y aplica defaults" name="validadores Participants I1-VAL-PAR-001 [PA/P1] limita lote a 1..5000 y aplica defaults" time="0.13" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/participants/participant.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Participants I1-VAL-PAR-001 [PA/P1] coerciona, limita y limpia query de listado" name="validadores Participants I1-VAL-PAR-001 [PA/P1] coerciona, limita y limpia query de listado" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/participants/participant.schemas.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="servicio JWT aislado con configuración sintética" errors="0" failures="1" skipped="0" timestamp="2026-11-28T04:30:32" time="0.283" tests="7">
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-001.a [PA/P1] conserva claims completos y TTL configurado" name="servicio JWT aislado con configuración sintética I1-JWT-001.a [PA/P1] conserva claims completos y TTL configurado" time="0.009" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/infrastructure/security/jwt.service.spec.ts">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-001.b [PA/P1] admite claims válidos sin MFA opcional" name="servicio JWT aislado con configuración sintética I1-JWT-001.b [PA/P1] admite claims válidos sin MFA opcional" time="0.005" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/infrastructure/security/jwt.service.spec.ts">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-002.a [PA/P1] rechaza una firma manipulada" name="servicio JWT aislado con configuración sintética I1-JWT-002.a [PA/P1] rechaza una firma manipulada" time="0.007" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/infrastructure/security/jwt.service.spec.ts">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-002.b [PA/P1] rechaza un token firmado con otro secreto" name="servicio JWT aislado con configuración sintética I1-JWT-002.b [PA/P1] rechaza un token firmado con otro secreto" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/infrastructure/security/jwt.service.spec.ts">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-002.c [PA/P1] rechaza un token después de su expiración" name="servicio JWT aislado con configuración sintética I1-JWT-002.c [PA/P1] rechaza un token después de su expiración" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/infrastructure/security/jwt.service.spec.ts">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-002.d [PA/P1] rechaza una cadena malformada" name="servicio JWT aislado con configuración sintética I1-JWT-002.d [PA/P1] rechaza una cadena malformada" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/infrastructure/security/jwt.service.spec.ts">
+    </testcase>
+    <testcase classname="servicio JWT aislado con configuración sintética I1-JWT-003 [PC/PD/P1] caracteriza un JWT válido sin claims obligatorios" name="servicio JWT aislado con configuración sintética I1-JWT-003 [PC/PD/P1] caracteriza un JWT válido sin claims obligatorios" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/infrastructure/security/jwt.service.spec.ts">
+      <failure>JsonWebTokenError: invalid signature
+    at /home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jsonwebtoken/verify.js:171:19
+    at getSecret (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jsonwebtoken/verify.js:97:14)
+    at Object.module.exports [as verify] (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jsonwebtoken/verify.js:101:10)
+    at Object.verify [as verifyAccessToken] (/home/emma3tc/lab/randomfates/repos/randomfates-backend/src/infrastructure/security/jwt.service.ts:21:25)
+    at Object.&lt;anonymous&gt; (/home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/i1b/unit/infrastructure/security/jwt.service.spec.ts:99:33)
+    at Promise.finally.completed (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:1834:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:1774:10)
+    at _callCircusTest (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:1167:40)
+    at _runTestInContext (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:1103:3)
+    at runTestWithContext (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:996:5)
+    at _runTestsForDescribeBlockOnce (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:1008:11)
+    at _runTestsForDescribeBlock (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:824:5)
+    at _runTestsForDescribeBlockOnce (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:1003:11)
+    at _runTestsForDescribeBlock (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:824:5)
+    at run (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:789:3)
+    at runAndTransformResultsToJestFormat (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/jestAdapterInit.js:2300:21)
+    at jestAdapter (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-circus/build/runner.js:111:19)
+    at runTestInternal (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-runner/build/index.js:247:16)
+    at runTest (/home/emma3tc/lab/randomfates/repos/randomfates-backend/node_modules/jest-runner/build/index.js:315:7)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Raffles" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:32" time="0.308" tests="4">
+    <testcase classname="validadores Raffles I1-VAL-RAF-001 [PM/P1] aplica defaults, límites y passthrough actual" name="validadores Raffles I1-VAL-RAF-001 [PM/P1] aplica defaults, límites y passthrough actual" time="0.008" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/raffles/raffle.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Raffles I1-VAL-RAF-001 [PM/PC/P1] caracteriza defaults anidados y enums válidos" name="validadores Raffles I1-VAL-RAF-001 [PM/PC/P1] caracteriza defaults anidados y enums válidos" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/raffles/raffle.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Raffles I1-VAL-RAF-001 [PM/PC/P1] caracteriza defaults conservados por update parcial" name="validadores Raffles I1-VAL-RAF-001 [PM/PC/P1] caracteriza defaults conservados por update parcial" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/raffles/raffle.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Raffles I1-VAL-RAF-001 [PM/P1] coerciona query y restringe estados" name="validadores Raffles I1-VAL-RAF-001 [PM/P1] coerciona query y restringe estados" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/raffles/raffle.schemas.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Billing" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:33" time="0.294" tests="4">
+    <testcase classname="validadores Billing I1-VAL-BIL-001 [PA/P1] valida plan, precio y default de features" name="validadores Billing I1-VAL-BIL-001 [PA/P1] valida plan, precio y default de features" time="0.007" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/billing/billing.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Billing I1-VAL-BIL-001 [PA/P1] restringe meses 1..24 y aplica default" name="validadores Billing I1-VAL-BIL-001 [PA/P1] restringe meses 1..24 y aplica default" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/billing/billing.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Billing I1-VAL-BIL-001 [PA/P1] aplica paths PayPal por defecto" name="validadores Billing I1-VAL-BIL-001 [PA/P1] aplica paths PayPal por defecto" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/billing/billing.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Billing I1-VAL-BIL-001 [PA/P1] restringe referencias a 3..255 y defaults gateway" name="validadores Billing I1-VAL-BIL-001 [PA/P1] restringe referencias a 3..255 y defaults gateway" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/billing/billing.schemas.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="utilidades OTP con configuración sintética" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:33" time="0.23" tests="4">
+    <testcase classname="utilidades OTP con configuración sintética I1-OTP-001 [PM/P1] caracteriza seis dígitos y upper bound exclusivo" name="utilidades OTP con configuración sintética I1-OTP-001 [PM/P1] caracteriza seis dígitos y upper bound exclusivo" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/otp.spec.ts">
+    </testcase>
+    <testcase classname="utilidades OTP con configuración sintética I1-OTP-002 [PA/P1] genera un challenge exacto de 64 hex" name="utilidades OTP con configuración sintética I1-OTP-002 [PA/P1] genera un challenge exacto de 64 hex" time="0.001" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/otp.spec.ts">
+    </testcase>
+    <testcase classname="utilidades OTP con configuración sintética I1-OTP-003 [PA/P1] mantiene el hash y sensibiliza cada componente" name="utilidades OTP con configuración sintética I1-OTP-003 [PA/P1] mantiene el hash y sensibiliza cada componente" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/otp.spec.ts">
+    </testcase>
+    <testcase classname="utilidades OTP con configuración sintética I1-OTP-004 [PM/P1] caracteriza máscaras normales, cortas y entradas inválidas" name="utilidades OTP con configuración sintética I1-OTP-004 [PM/P1] caracteriza máscaras normales, cortas y entradas inválidas" time="0.007" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/otp.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Users" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:33" time="0.285" tests="3">
+    <testcase classname="validadores Users I1-VAL-USR-001 [PA/P1] coerciona y limita query de usuarios" name="validadores Users I1-VAL-USR-001 [PA/P1] coerciona y limita query de usuarios" time="0.007" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/users/user.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Users I1-VAL-USR-001 [PA/P1] restringe roles y estados a enums" name="validadores Users I1-VAL-USR-001 [PA/P1] restringe roles y estados a enums" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/users/user.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Users I1-VAL-USR-001 [PA/P1] normaliza email y exige password actual" name="validadores Users I1-VAL-USR-001 [PA/P1] normaliza email y exige password actual" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/users/user.schemas.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Auth" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:33" time="0.276" tests="3">
+    <testcase classname="validadores Auth I1-VAL-AUT-001 [PA/P1] normaliza email y aplica límites de password" name="validadores Auth I1-VAL-AUT-001 [PA/P1] normaliza email y aplica límites de password" time="0.008" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/auth/auth.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Auth I1-VAL-AUT-001 [PA/P1] aplica límites y opcionalidad de refresh/logout" name="validadores Auth I1-VAL-AUT-001 [PA/P1] aplica límites y opcionalidad de refresh/logout" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/auth/auth.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Auth I1-VAL-AUT-001 [PA/P1] valida challenge y OTP de seis dígitos" name="validadores Auth I1-VAL-AUT-001 [PA/P1] valida challenge y OTP de seis dígitos" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/auth/auth.schemas.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Prizes" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:34" time="0.269" tests="3">
+    <testcase classname="validadores Prizes I1-VAL-PRI-001 [PA/P0] limpia textos y aplica quantity 1 por defecto" name="validadores Prizes I1-VAL-PRI-001 [PA/P0] limpia textos y aplica quantity 1 por defecto" time="0.008" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/prizes/prize.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Prizes I1-VAL-PRI-001 [PA/P0] restringe quantity a enteros 1..100" name="validadores Prizes I1-VAL-PRI-001 [PA/P0] restringe quantity a enteros 1..100" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/prizes/prize.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Prizes I1-VAL-PRI-001 [PA/P0] aplica y limita paginación" name="validadores Prizes I1-VAL-PRI-001 [PA/P0] aplica y limita paginación" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/prizes/prize.schemas.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="protecciones I1-A" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:34" time="0.188" tests="2">
+    <testcase classname="protecciones I1-A rechaza imports de Prisma, mail, PayPal, realtime, app y server" name="protecciones I1-A rechaza imports de Prisma, mail, PayPal, realtime, app y server" time="0.01" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/guards/external-guards.spec.ts">
+    </testcase>
+    <testcase classname="protecciones I1-A permite imports puros y bloquea fetch" name="protecciones I1-A permite imports puros y bloquea fetch" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/guards/external-guards.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="asyncHandler" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:34" time="0.201" tests="1">
+    <testcase classname="asyncHandler I1-ASY-001 [PA/P1] delega rechazos una vez y no inventa errores al resolver" name="asyncHandler I1-ASY-001 [PA/P1] delega rechazos una vez y no inventa errores al resolver" time="0.005" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/async-handler.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="validadores Executions" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:34" time="0.257" tests="2">
+    <testcase classname="validadores Executions I1-VAL-EXE-001 [PA/P0] aplica force false y exige boolean" name="validadores Executions I1-VAL-EXE-001 [PA/P0] aplica force false y exige boolean" time="0.006" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/execution.schemas.spec.ts">
+    </testcase>
+    <testcase classname="validadores Executions I1-VAL-EXE-001 [PA/P0] coerciona paginación y restringe límites" name="validadores Executions I1-VAL-EXE-001 [PA/P0] coerciona paginación y restringe límites" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/modules/executions/execution.schemas.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="excepciones HTTP" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:35" time="0.176" tests="1">
+    <testcase classname="excepciones HTTP I1-EXC-001 [PA/P1] construye las seis clases con su contrato" name="excepciones HTTP I1-EXC-001 [PA/P1] construye las seis clases con su contrato" time="0.007" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/http.exception.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="utilidades criptográficas" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:35" time="0.207" tests="2">
+    <testcase classname="utilidades criptográficas I1-CRY-001 [PA/P0] coincide con el vector SHA-256 estándar de abc" name="utilidades criptográficas I1-CRY-001 [PA/P0] coincide con el vector SHA-256 estándar de abc" time="0.003" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/tokens.spec.ts">
+    </testcase>
+    <testcase classname="utilidades criptográficas I1-CRY-002 [PA/P1] genera tokens exactos desde 24 y 48 bytes controlados" name="utilidades criptográficas I1-CRY-002 [PA/P1] genera tokens exactos desde 24 y 48 bytes controlados" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/tokens.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="DTO de respuesta API" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:35" time="0.175" tests="2">
+    <testcase classname="DTO de respuesta API I1-DTO-001 [PA/P2] conserva contrato exacto con y sin meta" name="DTO de respuesta API I1-DTO-001 [PA/P2] conserva contrato exacto con y sin meta" time="0.004" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/api-response.spec.ts">
+    </testcase>
+    <testcase classname="DTO de respuesta API I1-DTO-002 [PM/P2] incluye details truthy y caracteriza falsy omitidos" name="DTO de respuesta API I1-DTO-002 [PM/P2] incluye details truthy y caracteriza falsy omitidos" time="0.002" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/api-response.spec.ts">
+    </testcase>
+  </testsuite>
+  <testsuite name="validador común" errors="0" failures="0" skipped="0" timestamp="2026-11-28T04:30:35" time="0.241" tests="1">
+    <testcase classname="validador común I1-VAL-COM-001 [PA/P1] acepta solo un objeto con UUID válido" name="validador común I1-VAL-COM-001 [PA/P1] acepta solo un objeto con UUID válido" time="0.006" file="../home/emma3tc/lab/randomfates/repos/randomfates-backend/tests/unit/shared/common.schemas.spec.ts">
+    </testcase>
+  </testsuite>
+</testsuites>

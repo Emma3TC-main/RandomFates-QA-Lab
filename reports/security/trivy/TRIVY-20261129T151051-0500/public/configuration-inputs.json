@@ -1,0 +1,12 @@
+[
+  {
+    "source": "repos/random-fates-frontend/Dockerfile",
+    "scan_input": "frontend/Dockerfile",
+    "sha256": "ecc957976ddcada83dfd1bcf0f11c7c19d5fc80f2d538fbc3c7f294fd63a6fe4"
+  },
+  {
+    "source": "infra/blackbox/docker-compose.blackbox.yml",
+    "scan_input": "blackbox/docker-compose.blackbox.yml",
+    "sha256": "3659a17b02332fb59d59a785d20548c35b7ac8787efb396151e9e3b8eaed24b3"
+  }
+]

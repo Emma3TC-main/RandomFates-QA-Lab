@@ -1,0 +1,21 @@
+infra/i2/generate-env.sh (strict validation; no source)
+verify sealed R2-03, I1-A and I1-B artifact manifests (current inputs evaluated separately)
+infra/i2/verify-ownership.sh --preflight (first)
+docker compose config --quiet
+infra/i2/verify-ownership.sh --preflight (immediately before compose)
+docker compose up -d --wait (I2 only)
+node scripts/i2-db-guard.cjs
+npx --no-install prisma validate
+npx --no-install prisma generate
+npx --no-install prisma migrate deploy
+node scripts/check-openapi-i2.cjs
+node scripts/check-openapi-i2-negative.cjs
+node scripts/test-evaluate-i2-results.cjs
+npx --no-install tsc -p tsconfig.json --noEmit
+npx --no-install tsc -p tsconfig.test.json --noEmit
+npx --no-install jest --config jest.integration.i2.config.cjs --ci --coverage --runInBand
+npx --no-install jest --config jest.i2.r2.config.cjs --ci --coverage --runInBand
+node scripts/evaluate-i2-results.cjs (inventario controlado + exits Jest)
+node scripts/generate-i2-traceability.cjs
+node scripts/i2-postgres-state.cjs --cleanup
+node scripts/generate-i2-r3-documents.cjs

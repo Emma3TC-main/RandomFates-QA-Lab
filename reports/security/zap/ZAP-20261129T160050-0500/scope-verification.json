@@ -1,0 +1,27 @@
+{
+  "preexisting_collection_files_verified": 400,
+  "changed_preexisting_collection_files": [],
+  "previous_zap_files_in_baseline": 92,
+  "unchanged_previous_zap_files": 91,
+  "volatile_previous_locks_changed": [
+    "session/untitled1.lck"
+  ],
+  "unexpected_previous_evidence_changes": [],
+  "remote_repositories_and_processes_unchanged": true,
+  "direct_database_access": false,
+  "browser_business_writes": 0,
+  "authentication_used": false,
+  "captures": 8,
+  "active_scans": {
+    "scans": []
+  },
+  "spider_scans": {
+    "scans": []
+  },
+  "ajax_spider": {
+    "status": "stopped"
+  },
+  "passive_queue_final": {
+    "recordsToScan": "0"
+  }
+}

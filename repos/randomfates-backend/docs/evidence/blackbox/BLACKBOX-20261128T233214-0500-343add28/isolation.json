@@ -1,0 +1,24 @@
+{
+  "ssh_host": "emma3tc-h81mhd2",
+  "project": "randomfates-blackbox",
+  "api_pid": 89481,
+  "api_port": 3001,
+  "database_target": {
+    "host": "127.0.0.1",
+    "port": 55434,
+    "database": "randomfates_blackbox"
+  },
+  "postgres_bind": "127.0.0.1:55434",
+  "verified": true,
+  "/health": {
+    "http": 200,
+    "success": true
+  },
+  "/health/db": {
+    "http": 200,
+    "success": true
+  },
+  "checked_at": "2026-11-28T23:35:42.728573-05:00",
+  "windows_base_url": "http://127.0.0.1:13001/v1",
+  "development_port_used": false
+}

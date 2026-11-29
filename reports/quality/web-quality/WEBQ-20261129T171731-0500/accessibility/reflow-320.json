@@ -1,0 +1,49 @@
+{
+  "viewport": {
+    "width": 320,
+    "height": 844
+  },
+  "scrollWidth": 320,
+  "overflow": false,
+  "visibleInputs": [
+    {
+      "placeholder": "Tu nombre",
+      "bounds": {
+        "x": 57,
+        "y": 3086.75,
+        "width": 206,
+        "height": 58,
+        "top": 3086.75,
+        "right": 263,
+        "bottom": 3144.75,
+        "left": 57
+      }
+    },
+    {
+      "placeholder": "correo@ejemplo.com",
+      "bounds": {
+        "x": 57,
+        "y": 3192.75,
+        "width": 206,
+        "height": 58,
+        "top": 3192.75,
+        "right": 263,
+        "bottom": 3250.75,
+        "left": 57
+      }
+    },
+    {
+      "placeholder": "Escribe tu mensaje...",
+      "bounds": {
+        "x": 57,
+        "y": 3298.75,
+        "width": 206,
+        "height": 178,
+        "top": 3298.75,
+        "right": 263,
+        "bottom": 3476.75,
+        "left": 57
+      }
+    }
+  ]
+}

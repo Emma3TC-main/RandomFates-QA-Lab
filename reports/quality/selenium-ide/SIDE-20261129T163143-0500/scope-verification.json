@@ -1,0 +1,43 @@
+{
+  "local_preexisting_files_verified": 451,
+  "changed_local_preexisting_files": [],
+  "remote": {
+    "repositories": {
+      "backend": {
+        "branch": "qa/lab-server",
+        "commit": "48bf31ee32752bf9d6b7505928738b0c0cafc8aa",
+        "status": "",
+        "tracked_files_verified": 2242,
+        "changed_files": []
+      },
+      "frontend": {
+        "branch": "main",
+        "commit": "bd6e7931b03004384ae14fd6116dabe46f766d80",
+        "status": "",
+        "tracked_files_verified": 147,
+        "changed_files": []
+      }
+    },
+    "isolation": {
+      "3001": {
+        "pid": 188046,
+        "port": 3001,
+        "database": "127.0.0.1:55434/randomfates_blackbox"
+      },
+      "5173": {
+        "pid": 184265,
+        "port": 5173,
+        "api_url": "http://127.0.0.1:13001/v1"
+      }
+    },
+    "same_service_processes": true,
+    "direct_database_access": false
+  },
+  "product_changes": false,
+  "direct_database_queries": false,
+  "successful_registration_or_login_executed": false,
+  "fixtures_created_or_deleted": false,
+  "new_dependencies_installed": false,
+  "no_commits_or_push": true,
+  "note": "No claim of complete DB immutability: normal read-only page loads may have internal backend effects not audited here."
+}

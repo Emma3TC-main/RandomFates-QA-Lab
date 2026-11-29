@@ -1,0 +1,3 @@
+{"caseId":"I3-CON-PAR-001-ADD","phase":"participant-guard-passed","monotonicNs":"4090029367999","wallClock":"2026-11-29T18:53:36.191Z","details":{"active":false}}
+{"caseId":"I3-CON-PAR-001-ADD","phase":"execution-snapshot-taken","monotonicNs":"4090045465971","wallClock":"2026-11-29T18:53:36.207Z","details":{}}
+{"caseId":"I3-CON-PAR-001-ADD","phase":"mutation-persisted","monotonicNs":"4090056833832","wallClock":"2026-11-29T18:53:36.219Z","details":{"status":201}}

@@ -1,0 +1,71 @@
+{
+  "caseId": "I3-ATO-EXE-001",
+  "type": "AP",
+  "initial": {
+    "raffle": {
+      "id": "7ca5e83d-19c6-4a03-a146-5fbc562a5ed3",
+      "state": "DRAFT",
+      "metrics": {
+        "executions": 0,
+        "participants": 0
+      },
+      "publicTokenDigest": null
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": []
+  },
+  "faultInjection": {
+    "injected": true,
+    "point": "inside transaction after result creation path and before raffle FINISHED"
+  },
+  "requests": [
+    {
+      "status": 500,
+      "body": {
+        "success": false,
+        "message": "I3 controlled in-transaction failure",
+        "error": {
+          "code": "INTERNAL_SERVER_ERROR",
+          "details": {}
+        }
+      }
+    }
+  ],
+  "final": {
+    "raffle": {
+      "id": "7ca5e83d-19c6-4a03-a146-5fbc562a5ed3",
+      "state": "DRAFT",
+      "metrics": {
+        "executions": 0,
+        "participants": 0
+      },
+      "publicTokenDigest": null
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": [
+      {
+        "id": "ed5e4f73-3179-4387-a033-8b4e04785597",
+        "status": "FAILED",
+        "seedHash": null,
+        "finishedAt": {},
+        "durationMs": 32,
+        "resultId": null,
+        "verificationHash": null,
+        "winners": [],
+        "events": [
+          "ExecutionFailed",
+          "ExecutionStarted"
+        ]
+      }
+    ]
+  },
+  "invariants": {
+    "failedExecutionRecorded": true,
+    "noResult": true,
+    "noWinners": true,
+    "raffleNotFinished": true
+  },
+  "verdict": "PASS"
+}

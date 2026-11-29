@@ -1,0 +1,3 @@
+{"caseId":"I3-CON-LIM-002","phase":"quota-read","monotonicNs":"4091350323060","wallClock":"2026-11-29T18:53:37.512Z","details":{"count":24}}
+{"caseId":"I3-CON-LIM-002","phase":"quota-read","monotonicNs":"4091350884991","wallClock":"2026-11-29T18:53:37.513Z","details":{"count":24}}
+{"caseId":"I3-CON-LIM-002","phase":"quota-read","monotonicNs":"4091358491352","wallClock":"2026-11-29T18:53:37.520Z","details":{"count":26}}

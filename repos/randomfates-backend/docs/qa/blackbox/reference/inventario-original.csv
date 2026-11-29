@@ -1,0 +1,133 @@
+﻿modulo,archivo,nombre,metodo,url,parametros,cuerpo_disponible,autenticacion,codigos_ejemplo,observaciones
+Audit,Audit/Consultar KPIs.yml,Consultar KPIs,GET,{{baseUrl}}/ops/kpis,[],(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;403;429,"Devuelve conteos de usuarios, sorteos, ejecuciones, resultados y participantes."
+Audit,Audit/Listar auditoría.yml,Listar auditoría,GET,{{baseUrl}}/ops/audit-logs,"[{""name"": ""page"", ""value"": ""1"", ""type"": ""query"", ""description"": ""Página solicitada.""}, {""name"": ""limit"", ""value"": ""20"", ""type"": ""query"", ""description"": ""Elementos por página.""}, {""name"": ""entityType"", ""value"": """", ""type"": ""query"", ""description"": ""Filtra por tipo exacto de entidad."", ""disabled"": true}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;403;429,"Ruta bajo ADMIN_API_SEGMENT (por defecto /ops), requiere ADMIN y MFA reciente."
+Auth,Auth/Cerrar sesión.yml,Cerrar sesión,POST,{{baseUrl}}/auth/logout,[],"{
+  ""refreshToken"": """"
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401,Con refreshToken revoca esa sesión; sin él revoca todas las sesiones activas del usuario.
+Auth,Auth/Consultar identidad.yml,Consultar identidad,GET,{{baseUrl}}/auth/me,[],(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401,Busca el usuario del JWT y puede devolver data:null si el usuario ya no existe. Actualmente no revoca el access token al desactivar la cuenta (I2-F-004).
+Auth,Auth/Iniciar login.yml,Iniciar login,POST,{{baseUrl}}/auth/login,[],"{
+  ""email"": """",
+  ""password"": """"
+}","""inherit""",200;400;401;429,Valida credenciales y crea challenge OTP; no emite tokens todavía.
+Auth,Auth/Reenviar OTP.yml,Reenviar OTP,POST,{{baseUrl}}/auth/otp/resend,[],"{
+  ""challengeToken"": """"
+}","""inherit""",200;400;401;429,Consume el challenge previo y crea un challenge nuevo.
+Auth,Auth/Registrar usuario.yml,Registrar usuario,POST,{{baseUrl}}/auth/register,[],"{
+  ""email"": """",
+  ""password"": """"
+}","""inherit""",201;400;409,Crea USER/EXPIRED y una sesión con tokens.
+Auth,Auth/Rotar refresh token.yml,Rotar refresh token,POST,{{baseUrl}}/auth/refresh,[],"{
+  ""refreshToken"": """"
+}","""inherit""",200;400;401,Revoca la sesión encontrada y crea una sesión nueva.
+Auth,Auth/Verificar OTP.yml,Verificar OTP,POST,{{baseUrl}}/auth/otp/verify,[],"{
+  ""challengeToken"": """",
+  ""otp"": """"
+}","""inherit""",200;400;401;429,Consume un challenge vigente y emite tokens con timestamp MFA.
+Billing,Billing/Aprobar pago mock.yml,Aprobar pago mock,POST,{{baseUrl}}/billing/payments/mock-approve,[],"{
+  ""subscriptionId"": """",
+  ""transactionReference"": """",
+  ""gatewayResponse"": {}
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;403;404;409;429,Operación administrativa que crea pago SUCCESS y activa beneficios.
+Billing,Billing/Cancelar suscripción.yml,Cancelar suscripción,POST,{{baseUrl}}/billing/subscription/cancel,[],(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;404,Desactiva la suscripción activa y devuelve rol USER/estado CANCELLED al usuario.
+Billing,Billing/Capturar orden PayPal.yml,Capturar orden PayPal,POST,{{baseUrl}}/billing/paypal/capture-order,[],"{
+  ""orderId"": """"
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;403;404;409,Captura una orden propia y activa Premium; es idempotente para pago SUCCESS.
+Billing,Billing/Consultar cuenta.yml,Consultar cuenta,GET,{{baseUrl}}/billing/account,[],(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;404,"Devuelve suscripción, pagos, entitlements y uso. PREMIUM expirado conserva tier Premium (I2-F-005)."
+Billing,Billing/Consultar suscripción activa.yml,Consultar suscripción activa,GET,{{baseUrl}}/billing/subscription,[],(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401,Devuelve la suscripción activa vigente o null.
+Billing,Billing/Crear orden PayPal.yml,Crear orden PayPal,POST,{{baseUrl}}/billing/paypal/create-order,[],"{
+  ""planId"": """",
+  ""successPath"": """",
+  ""cancelPath"": """"
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",201;400;401;403;404;409,"Crea suscripción pendiente, orden sandbox/mock y pago PENDING."
+Billing,Billing/Crear plan.yml,Crear plan,POST,{{baseUrl}}/billing/plans,[],"{
+  ""name"": """",
+  ""price"": 0,
+  ""features"": {}
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",201;400;401;403;409;429,Operación administrativa para crear un plan.
+Billing,Billing/Crear suscripción pendiente.yml,Crear suscripción pendiente,POST,{{baseUrl}}/billing/subscribe,[],"{
+  ""planId"": """",
+  ""months"": 0
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",201;400;401;404;409,Crea suscripción inactiva por el número de meses solicitado.
+Billing,Billing/Listar pagos.yml,Listar pagos,GET,{{baseUrl}}/billing/payments,[],(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401,Usuarios ven pagos propios; ADMIN ve hasta 50 pagos globales.
+Billing,Billing/Listar planes.yml,Listar planes,GET,{{baseUrl}}/billing/plans,[],(sin cuerpo),"""inherit""",200;500,Crea idempotentemente los cuatro planes por defecto y los lista.
+Executions,Executions/Consultar ejecución.yml,Consultar ejecución,GET,{{baseUrl}}/executions/:id,"[{""name"": ""id"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;403;404;500,"Devuelve grafo de sorteo, resultado, ganadores y eventos."
+Executions,Executions/Ejecutar sorteo.yml,Ejecutar sorteo,POST,{{baseUrl}}/raffles/:raffleId/executions,"[{""name"": ""raffleId"", ""value"": """", ""type"": ""path""}]","{
+  ""force"": false
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",201;400;401;403;404;409;500,"Persiste ejecución, resultado, ganadores y eventos. El código actual también acepta DRAFT (I2-F-002); force se valida pero no se usa."
+Executions,Executions/Listar ejecuciones.yml,Listar ejecuciones,GET,{{baseUrl}}/raffles/:raffleId/executions,"[{""name"": ""raffleId"", ""value"": """", ""type"": ""path""}, {""name"": ""page"", ""value"": ""1"", ""type"": ""query"", ""description"": ""Página solicitada.""}, {""name"": ""limit"", ""value"": ""20"", ""type"": ""query"", ""description"": ""Elementos por página.""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;403;404;500,Lista historial de ejecuciones del sorteo con control de propiedad.
+Health,Health/Estado de PostgreSQL.yml,Estado de PostgreSQL,GET,{{baseUrl}}/health/db,[],(sin cuerpo),"""inherit""",200;500,Ejecuta SELECT 1 mediante Prisma.
+Health,Health/Estado del proceso.yml,Estado del proceso,GET,{{baseUrl}}/health,[],(sin cuerpo),"""inherit""",200,Confirma que el proceso Express está operativo.
+Participants,Participants/Crear participante.yml,Crear participante,POST,{{baseUrl}}/raffles/:raffleId/participants,"[{""name"": ""raffleId"", ""value"": """", ""type"": ""path""}]","{
+  ""fullName"": """",
+  ""identifier"": """",
+  ""email"": """",
+  ""source"": ""MANUAL"",
+  ""metadata"": {}
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",201;400;401;403;404;409;500,"Crea participante sujeto a propiedad, estado, unicidad y entitlements."
+Participants,Participants/Eliminar participante.yml,Eliminar participante,DELETE,{{baseUrl}}/raffles/:raffleId/participants/:participantId,"[{""name"": ""raffleId"", ""value"": """", ""type"": ""path""}, {""name"": ""participantId"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;403;404;409;500,Marca deletedAt; rechaza ejecuciones activas y participantes ganadores por integridad.
+Participants,Participants/Importar participantes.yml,Importar participantes,POST,{{baseUrl}}/raffles/:raffleId/participants/bulk,"[{""name"": ""raffleId"", ""value"": """", ""type"": ""path""}]","{
+  ""filename"": """",
+  ""source"": ""MANUAL"",
+  ""participants"": [
+    {
+      ""fullName"": """",
+      ""identifier"": """",
+      ""email"": """",
+      ""source"": ""MANUAL"",
+      ""metadata"": {}
+    }
+  ]
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",201;400;401;403;404;409;500,Crea un ImportJob y participantes en transacción sujeto al plan.
+Participants,Participants/Listar participantes.yml,Listar participantes,GET,{{baseUrl}}/raffles/:raffleId/participants,"[{""name"": ""raffleId"", ""value"": """", ""type"": ""path""}, {""name"": ""page"", ""value"": ""1"", ""type"": ""query"", ""description"": ""Página solicitada.""}, {""name"": ""limit"", ""value"": ""50"", ""type"": ""query"", ""description"": ""Elementos por página.""}, {""name"": ""search"", ""value"": """", ""type"": ""query"", ""description"": ""Busca nombre, identificador o correo."", ""disabled"": true}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;403;404;500,Lista participantes activos con búsqueda y paginación.
+Prizes,Prizes/Crear premio.yml,Crear premio,POST,{{baseUrl}}/raffles/:raffleId/prizes,"[{""name"": ""raffleId"", ""value"": """", ""type"": ""path""}]","{
+  ""name"": """",
+  ""description"": """",
+  ""quantity"": 0
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",201;400;401;403;404;409;500,Crea premio si el sorteo admite cambios y pertenece al usuario.
+Prizes,Prizes/Eliminar premio.yml,Eliminar premio,DELETE,{{baseUrl}}/raffles/:raffleId/prizes/:prizeId,"[{""name"": ""raffleId"", ""value"": """", ""type"": ""path""}, {""name"": ""prizeId"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;403;404;409;500,"Elimina físicamente un premio si no lo impiden estado, propiedad o integridad referencial."
+Prizes,Prizes/Listar premios.yml,Listar premios,GET,{{baseUrl}}/raffles/:raffleId/prizes,"[{""name"": ""raffleId"", ""value"": """", ""type"": ""path""}, {""name"": ""page"", ""value"": ""1"", ""type"": ""query"", ""description"": ""Página solicitada.""}, {""name"": ""limit"", ""value"": ""50"", ""type"": ""query"", ""description"": ""Elementos por página.""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;403;404;500,Lista premios paginados con control de propiedad.
+Raffles,Raffles/Cancelar sorteo.yml,Cancelar sorteo,POST,{{baseUrl}}/raffles/:id/cancel,"[{""name"": ""id"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;403;404;409;500,Pasa a CANCELLED salvo que ya esté FINISHED.
+Raffles,Raffles/Consultar sorteo público.yml,Consultar sorteo público,GET,{{baseUrl}}/public/raffles/:publicToken,"[{""name"": ""publicToken"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"""inherit""",200;404,Busca un sorteo isPublic por publicToken y expone únicamente su proyección pública.
+Raffles,Raffles/Consultar sorteo.yml,Consultar sorteo,GET,{{baseUrl}}/raffles/:id,"[{""name"": ""id"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;403;404;500,Consulta por propiedad; UUID malformado está caracterizado por I2-F-001.
+Raffles,Raffles/Crear sorteo.yml,Crear sorteo,POST,{{baseUrl}}/raffles,[],"{
+  ""title"": """",
+  ""description"": """",
+  ""type"": ""ROULETTE"",
+  ""configuration"": {
+    ""winnersCount"": 0,
+    ""allowDuplicates"": false,
+    ""animation"": """",
+    ""rules"": []
+  },
+  ""isPublic"": false
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",201;400;401;403,Crea un sorteo DRAFT sujeto a entitlements.
+Raffles,Raffles/Eliminar sorteo lógicamente.yml,Eliminar sorteo lógicamente,DELETE,{{baseUrl}}/raffles/:id,"[{""name"": ""id"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;403;404;409;500,Marca deletedAt; rechaza sorteos FINISHED.
+Raffles,Raffles/Listar sorteos.yml,Listar sorteos,GET,{{baseUrl}}/raffles,"[{""name"": ""page"", ""value"": ""1"", ""type"": ""query"", ""description"": ""Página solicitada.""}, {""name"": ""limit"", ""value"": ""20"", ""type"": ""query"", ""description"": ""Elementos por página.""}, {""name"": ""state"", ""value"": ""DRAFT"", ""type"": ""query"", ""description"": ""Estado del sorteo."", ""disabled"": true}, {""name"": ""state"", ""value"": ""ACTIVE"", ""type"": ""query"", ""description"": ""Estado del sorteo."", ""disabled"": true}, {""name"": ""state"", ""value"": ""FINISHED"", ""type"": ""query"", ""description"": ""Estado del sorteo."", ""disabled"": true}, {""name"": ""state"", ""value"": ""CANCELLED"", ""type"": ""query"", ""description"": ""Estado del sorteo."", ""disabled"": true}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401,Lista sorteos propios; ADMIN puede listar todos.
+Raffles,Raffles/Modificar sorteo.yml,Modificar sorteo,PATCH,{{baseUrl}}/raffles/:id,"[{""name"": ""id"", ""value"": """", ""type"": ""path""}]","{
+  ""title"": """",
+  ""description"": """",
+  ""type"": ""ROULETTE"",
+  ""configuration"": {
+    ""winnersCount"": 0,
+    ""allowDuplicates"": false,
+    ""animation"": """",
+    ""rules"": []
+  },
+  ""isPublic"": false
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;403;404;409;500,Permite cambios únicamente en DRAFT o ACTIVE.
+Raffles,Raffles/Publicar sorteo.yml,Publicar sorteo,POST,{{baseUrl}}/raffles/:id/publish,"[{""name"": ""id"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;403;404;409;500,Requiere al menos un participante y un premio; pasa a ACTIVE y público.
+Results,Results/Caracterizar verificación.yml,Caracterizar verificación,GET,{{baseUrl}}/public/results/:verificationHash/verify,"[{""name"": ""verificationHash"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"""inherit""",200;404,Hace lookup por hash y devuelve valid:true sin recomputación criptográfica ni comprobar privacidad (I2-F-003/I2-F-006).
+Results,Results/Consultar resultado privado.yml,Consultar resultado privado,GET,{{baseUrl}}/results/:id,"[{""name"": ""id"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;401;403;404;500,Consulta resultado por propiedad o rol ADMIN.
+Results,Results/Consultar resultado público.yml,Consultar resultado público,GET,{{baseUrl}}/public/results/:verificationHash,"[{""name"": ""verificationHash"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"""inherit""",200;404,Solo devuelve resultados cuyo sorteo es público mediante una proyección sin datos internos.
+Users,Users/Actualizar estado o rol.yml,Actualizar estado o rol,PATCH,{{baseUrl}}/users/:id/status,"[{""name"": ""id"", ""value"": """", ""type"": ""path""}]","{
+  ""isActive"": false,
+  ""role"": ""ADMIN"",
+  ""subscriptionStatus"": ""ACTIVE""
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;403;404;429,"Actualiza isActive, role y/o subscriptionStatus de un usuario."
+Users,Users/Actualizar perfil propio.yml,Actualizar perfil propio,PATCH,{{baseUrl}}/users/me,[],"{
+  ""email"": """",
+  ""currentPassword"": """",
+  ""newPassword"": """"
+}","{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;404;409,Actualiza correo y/o contraseña; la contraseña nueva requiere la actual.
+Users,Users/Consultar usuario.yml,Consultar usuario,GET,{{baseUrl}}/users/:id,"[{""name"": ""id"", ""value"": """", ""type"": ""path""}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;403;404;429,Consulta administrativa por UUID validado con Zod.
+Users,Users/Listar usuarios.yml,Listar usuarios,GET,{{baseUrl}}/users,"[{""name"": ""page"", ""value"": ""1"", ""type"": ""query"", ""description"": ""Página solicitada.""}, {""name"": ""limit"", ""value"": ""20"", ""type"": ""query"", ""description"": ""Elementos por página.""}, {""name"": ""search"", ""value"": """", ""type"": ""query"", ""description"": ""Búsqueda parcial case-insensitive por correo."", ""disabled"": true}]",(sin cuerpo),"{""type"": ""bearer"", ""token"": ""{{token}}""}",200;400;401;403;429,Listado administrativo paginado y filtrable por correo.

@@ -1,0 +1,4 @@
+## qa/lab-server
+?? jest.integration.i3.config.cjs
+?? scripts/i3-postgres-state.cjs
+?? tests/i3/

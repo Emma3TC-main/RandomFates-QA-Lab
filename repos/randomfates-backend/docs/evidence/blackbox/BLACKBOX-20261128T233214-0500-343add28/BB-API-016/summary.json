@@ -1,0 +1,65 @@
+{
+  "case_id": "BB-API-016",
+  "state": "PASS",
+  "http_expected": 200,
+  "http_observed": 200,
+  "reason": "",
+  "attempted": true,
+  "started_at": "2026-11-28T23:36:05.434844-05:00",
+  "cli_exit_code": 0,
+  "response_time_ms": 28,
+  "assertions": [
+    {
+      "uid": "m5x6nDJU47rekoOQYLgld",
+      "lhsExpr": "res.status",
+      "rhsExpr": "eq 200",
+      "rhsOperand": "200",
+      "operator": "eq",
+      "status": "pass"
+    },
+    {
+      "uid": "5Izgph186cBlWTvn9ngUq",
+      "lhsExpr": "res.body.success",
+      "rhsExpr": "isTruthy",
+      "rhsOperand": "",
+      "operator": "isTruthy",
+      "status": "pass"
+    },
+    {
+      "uid": "_OoPFZw_moSmUpc84uojM",
+      "lhsExpr": "res.body.message",
+      "rhsExpr": "isString",
+      "rhsOperand": "",
+      "operator": "isString",
+      "status": "pass"
+    }
+  ],
+  "tests": [
+    {
+      "description": "BB-API-016 | HTTP 200",
+      "status": "pass",
+      "uid": "gKAl63Pr1gmeUPzQ7vmBx"
+    },
+    {
+      "description": "BB-API-016 | JSON y sobre de respuesta",
+      "status": "pass",
+      "uid": "jGasyvJ8cOIFhEgtO8b2a"
+    },
+    {
+      "description": "BB-API-016 | Campo data presente",
+      "status": "pass",
+      "uid": "2Q__REji_wmtH372xIcIz"
+    },
+    {
+      "description": "Ausencia explícita de suscripción",
+      "status": "pass",
+      "uid": "BbQOOk7R9j88Yxwd9OnCb"
+    }
+  ],
+  "reports": {
+    "json": "BB-API-016/results.json",
+    "junit": "BB-API-016/results.xml",
+    "html": "BB-API-016/results.html"
+  },
+  "finished_at": "2026-11-28T23:36:08.345556-05:00"
+}

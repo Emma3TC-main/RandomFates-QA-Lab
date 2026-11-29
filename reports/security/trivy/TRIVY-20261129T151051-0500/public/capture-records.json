@@ -1,0 +1,130 @@
+[
+  {
+    "filename": "01_HERRAMIENTA.png",
+    "section": "herramienta",
+    "pid": 21656,
+    "hwnd": 67452,
+    "title": "RandomFates · Trivy · TRIVY-20261129T151051-0500 - Google Chrome",
+    "captured_at": "2026-11-29T15:19:43.154826-05:00",
+    "size": [
+      1920,
+      1048
+    ],
+    "source": "Win32 desktop pixels of actual Chrome foreground window",
+    "report": "index.html#herramienta",
+    "report_type": "Academic visualization derived from actual Trivy JSON; not Trivy GUI",
+    "modified_pixels": false
+  },
+  {
+    "filename": "02_BACKEND_PRODUCCION.png",
+    "section": "backend-production",
+    "pid": 21656,
+    "hwnd": 67452,
+    "title": "RandomFates · Trivy · TRIVY-20261129T151051-0500 - Google Chrome",
+    "captured_at": "2026-11-29T15:19:43.820265-05:00",
+    "size": [
+      1920,
+      1048
+    ],
+    "source": "Win32 desktop pixels of actual Chrome foreground window",
+    "report": "index.html#backend-production",
+    "report_type": "Academic visualization derived from actual Trivy JSON; not Trivy GUI",
+    "modified_pixels": false
+  },
+  {
+    "filename": "03_BACKEND_DESARROLLO.png",
+    "section": "backend-production-development",
+    "pid": 21656,
+    "hwnd": 67452,
+    "title": "RandomFates · Trivy · TRIVY-20261129T151051-0500 - Google Chrome",
+    "captured_at": "2026-11-29T15:19:44.491219-05:00",
+    "size": [
+      1920,
+      1048
+    ],
+    "source": "Win32 desktop pixels of actual Chrome foreground window",
+    "report": "index.html#backend-production-development",
+    "report_type": "Academic visualization derived from actual Trivy JSON; not Trivy GUI",
+    "modified_pixels": false
+  },
+  {
+    "filename": "04_CVE_BACKEND.png",
+    "section": "cve-backend",
+    "pid": 21656,
+    "hwnd": 67452,
+    "title": "RandomFates · Trivy · TRIVY-20261129T151051-0500 - Google Chrome",
+    "captured_at": "2026-11-29T15:19:45.174951-05:00",
+    "size": [
+      1920,
+      1048
+    ],
+    "source": "Win32 desktop pixels of actual Chrome foreground window",
+    "report": "index.html#cve-backend",
+    "report_type": "Academic visualization derived from actual Trivy JSON; not Trivy GUI",
+    "modified_pixels": false
+  },
+  {
+    "filename": "05_FRONTEND_PRODUCCION.png",
+    "section": "frontend-production",
+    "pid": 21656,
+    "hwnd": 67452,
+    "title": "RandomFates · Trivy · TRIVY-20261129T151051-0500 - Google Chrome",
+    "captured_at": "2026-11-29T15:19:45.835328-05:00",
+    "size": [
+      1920,
+      1048
+    ],
+    "source": "Win32 desktop pixels of actual Chrome foreground window",
+    "report": "index.html#frontend-production",
+    "report_type": "Academic visualization derived from actual Trivy JSON; not Trivy GUI",
+    "modified_pixels": false
+  },
+  {
+    "filename": "06_FRONTEND_DESARROLLO.png",
+    "section": "frontend-production-development",
+    "pid": 21656,
+    "hwnd": 67452,
+    "title": "RandomFates · Trivy · TRIVY-20261129T151051-0500 - Google Chrome",
+    "captured_at": "2026-11-29T15:19:46.511079-05:00",
+    "size": [
+      1920,
+      1048
+    ],
+    "source": "Win32 desktop pixels of actual Chrome foreground window",
+    "report": "index.html#frontend-production-development",
+    "report_type": "Academic visualization derived from actual Trivy JSON; not Trivy GUI",
+    "modified_pixels": false
+  },
+  {
+    "filename": "07_CVE_FRONTEND.png",
+    "section": "cve-frontend",
+    "pid": 21656,
+    "hwnd": 67452,
+    "title": "RandomFates · Trivy · TRIVY-20261129T151051-0500 - Google Chrome",
+    "captured_at": "2026-11-29T15:19:47.171334-05:00",
+    "size": [
+      1920,
+      1048
+    ],
+    "source": "Win32 desktop pixels of actual Chrome foreground window",
+    "report": "index.html#cve-frontend",
+    "report_type": "Academic visualization derived from actual Trivy JSON; not Trivy GUI",
+    "modified_pixels": false
+  },
+  {
+    "filename": "08_COMPARACION_CONFIGURACION.png",
+    "section": "comparacion",
+    "pid": 21656,
+    "hwnd": 67452,
+    "title": "RandomFates · Trivy · TRIVY-20261129T151051-0500 - Google Chrome",
+    "captured_at": "2026-11-29T15:19:47.875838-05:00",
+    "size": [
+      1920,
+      1048
+    ],
+    "source": "Win32 desktop pixels of actual Chrome foreground window",
+    "report": "index.html#comparacion",
+    "report_type": "Academic visualization derived from actual Trivy JSON; not Trivy GUI",
+    "modified_pixels": false
+  }
+]

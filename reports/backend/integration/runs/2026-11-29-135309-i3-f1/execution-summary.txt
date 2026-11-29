@@ -1,0 +1,6 @@
+run_id=2026-11-29-135309-i3-f1
+preparation=PASS
+jest_exit=1
+functional_result=FAIL
+cleanup_exit=0
+incoming_exit=0

@@ -1,0 +1,1 @@
+{"caseId":"I3-ATO-PAY-001","phase":"fault-injected","monotonicNs":"4092186169435","wallClock":"2026-11-29T18:53:38.348Z","details":{"point":"gateway-create-order"}}

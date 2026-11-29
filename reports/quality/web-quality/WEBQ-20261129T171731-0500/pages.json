@@ -1,0 +1,55 @@
+[
+  {
+    "id": "home",
+    "path": "/",
+    "seo": true,
+    "reason": "Página pública extensa, recursos e interacción",
+    "url": "http://127.0.0.1:5173/",
+    "authentication": "none",
+    "devices": [
+      "desktop",
+      "mobile"
+    ],
+    "audits": [
+      "performance",
+      "accessibility",
+      "best-practices",
+      "seo"
+    ]
+  },
+  {
+    "id": "register",
+    "path": "/register",
+    "seo": false,
+    "reason": "Formulario de registro anónimo, SEO fuera del objetivo",
+    "url": "http://127.0.0.1:5173/register",
+    "authentication": "none",
+    "devices": [
+      "desktop",
+      "mobile"
+    ],
+    "audits": [
+      "performance",
+      "accessibility",
+      "best-practices"
+    ]
+  },
+  {
+    "id": "contact",
+    "path": "/contact",
+    "seo": true,
+    "reason": "Página informativa pública con formulario y ayuda",
+    "url": "http://127.0.0.1:5173/contact",
+    "authentication": "none",
+    "devices": [
+      "desktop",
+      "mobile"
+    ],
+    "audits": [
+      "performance",
+      "accessibility",
+      "best-practices",
+      "seo"
+    ]
+  }
+]

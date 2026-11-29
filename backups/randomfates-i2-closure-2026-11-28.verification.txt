@@ -1,0 +1,22 @@
+package_verification=PASS
+archive_entry_count=2671
+source_manifest_verification=PASS
+extracted_manifest_verification=PASS
+archive_listing_matches_file_list=PASS
+symlinks=0
+private_env_included=0
+recursive_backups_included=0
+historical_integrity=PASS
+r3_artifacts=303/303
+r3_inputs=124/124_before_after
+r2_03_artifacts=295/295
+i1a_original=6/6
+i1a_remediation=8/8
+i1b=42/42
+bundle_verification=PASS
+bundle_head=e4cf4232cfe43493da54a7775bed79f3a6a7e9ae refs/heads/qa/lab-server
+/home/emma3tc/lab/randomfates/backups/randomfates-backend-qa-lab-server-i2-2026-11-28.bundle is okay
+The bundle contains this ref:
+e4cf4232cfe43493da54a7775bed79f3a6a7e9ae refs/heads/qa/lab-server
+The bundle records a complete history.
+The bundle uses this hash algorithm: sha1

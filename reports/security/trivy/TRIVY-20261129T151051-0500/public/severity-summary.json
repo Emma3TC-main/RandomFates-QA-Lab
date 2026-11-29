@@ -1,0 +1,74 @@
+[
+  {
+    "scan": "backend-production",
+    "repository": "backend",
+    "scope": "PRODUCCION_SEGUN_LOCK",
+    "packages_analyzed": 208,
+    "vulnerability_occurrences": 61,
+    "unique_advisories": 61,
+    "vulnerable_package_versions": 11,
+    "without_fix": 0,
+    "severity": {
+      "CRITICAL": 1,
+      "HIGH": 13,
+      "MEDIUM": 42,
+      "LOW": 5,
+      "UNKNOWN": 0
+    },
+    "execution_exit_code": 0
+  },
+  {
+    "scan": "backend-production-development",
+    "repository": "backend",
+    "scope": "PRODUCCION_Y_DESARROLLO",
+    "packages_analyzed": 598,
+    "vulnerability_occurrences": 71,
+    "unique_advisories": 69,
+    "vulnerable_package_versions": 16,
+    "without_fix": 0,
+    "severity": {
+      "CRITICAL": 1,
+      "HIGH": 18,
+      "MEDIUM": 47,
+      "LOW": 5,
+      "UNKNOWN": 0
+    },
+    "execution_exit_code": 0
+  },
+  {
+    "scan": "frontend-production",
+    "repository": "frontend",
+    "scope": "PRODUCCION_SEGUN_LOCK",
+    "packages_analyzed": 1248,
+    "vulnerability_occurrences": 128,
+    "unique_advisories": 103,
+    "vulnerable_package_versions": 43,
+    "without_fix": 1,
+    "severity": {
+      "CRITICAL": 3,
+      "HIGH": 60,
+      "MEDIUM": 50,
+      "LOW": 15,
+      "UNKNOWN": 0
+    },
+    "execution_exit_code": 0
+  },
+  {
+    "scan": "frontend-production-development",
+    "repository": "frontend",
+    "scope": "PRODUCCION_Y_DESARROLLO",
+    "packages_analyzed": 1248,
+    "vulnerability_occurrences": 128,
+    "unique_advisories": 103,
+    "vulnerable_package_versions": 43,
+    "without_fix": 1,
+    "severity": {
+      "CRITICAL": 3,
+      "HIGH": 60,
+      "MEDIUM": 50,
+      "LOW": 15,
+      "UNKNOWN": 0
+    },
+    "execution_exit_code": 0
+  }
+]

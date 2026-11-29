@@ -1,0 +1,27 @@
+{
+  "text": "Completa correo, contraseña y confirmación.",
+  "role": null,
+  "ariaLive": null,
+  "id": "",
+  "active": "BUTTON",
+  "requiredFlags": [
+    {
+      "name": "email",
+      "required": false,
+      "ariaInvalid": null,
+      "describedBy": null
+    },
+    {
+      "name": "password",
+      "required": false,
+      "ariaInvalid": null,
+      "describedBy": null
+    },
+    {
+      "name": "confirmPassword",
+      "required": false,
+      "ariaInvalid": null,
+      "describedBy": null
+    }
+  ]
+}

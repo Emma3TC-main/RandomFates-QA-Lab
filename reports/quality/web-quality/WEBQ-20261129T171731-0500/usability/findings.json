@@ -1,0 +1,28 @@
+[
+  {
+    "ID": "UX-01",
+    "Pantalla": "Inicio: pie",
+    "Heuristica": "H1 Visibilidad del estado; H10 Ayuda",
+    "Accion": "Clic en Soporte y observación acotada de 3086 ms",
+    "Problema": "Sin cambio de URL, texto visible o diálogo en esa ventana de observación",
+    "Evidencia": "usability/support-three-second-observation.json; captures/12-support-affordance.png",
+    "Consecuencia_probable": "El usuario puede desconocer si la acción fue recibida o cómo obtener ayuda",
+    "Alcance_observado": "Una acción en una página, sin atribuir frecuencia poblacional",
+    "Severidad": "2/4, problema menor-moderado de orientación: no impide navegación general",
+    "Recomendacion": "Ofrecer destino o feedback coherente con el control, si su funcionalidad está prevista",
+    "Limitacion": "No prueba ausencia de implementación o de ventana externa; no es un estudio de usuarios"
+  },
+  {
+    "ID": "UX-02",
+    "Pantalla": "Registro",
+    "Heuristica": "H5 Prevención; H9 Reconocimiento y recuperación de errores",
+    "Accion": "Inspección de instrucciones y mensaje de campos vacíos",
+    "Problema": "La obligatoriedad no aparece marcada antes del intento y el mensaje no se asocia a cada control",
+    "Evidencia": "accessibility/register-settled-observations.json; accessibility/register-error-observation.json; captures/08-error-semantics.png",
+    "Consecuencia_probable": "Puede requerirse un intento adicional para descubrir qué falta; el mensaje visual orienta pero su asociación es limitada",
+    "Alcance_observado": "Un formulario y su estado vacío, sin registro real",
+    "Severidad": "2/4: recuperable con el mensaje, con riesgo adicional para tecnología asistiva",
+    "Recomendacion": "Hacer explícitos requisitos y asociar feedback; conservar datos cuando sea adecuado",
+    "Limitacion": "Juicio heurístico del evaluador; no tasa de error medida con participantes"
+  }
+]

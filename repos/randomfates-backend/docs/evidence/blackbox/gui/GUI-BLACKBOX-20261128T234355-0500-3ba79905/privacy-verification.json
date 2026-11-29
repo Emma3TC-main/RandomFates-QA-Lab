@@ -1,0 +1,14 @@
+{
+  "raw_capture_storage": "restricted temporary LOCALAPPDATA directory, removed after review",
+  "archived_images": "only visually reviewed safe PNG copies",
+  "opaque_redactions_only": true,
+  "USER_identity_and_email_redacted": true,
+  "verification_hash_value_not_visible": true,
+  "passwords_OTP_JWT_Authorization_and_challenge_tokens_not_visible": true,
+  "HTTP_JSON_functional_fields_and_counters_unchanged": true,
+  "temporary_bruno_profile_credentials_and_raw_captures_removed": true,
+  "remote_private_otp_log_empty_at_final_check": true,
+  "remote_private_otp_log_mode": "0600",
+  "manual_reviewed_png_count": 12,
+  "notes": "Variable names and endpoint placeholders are retained; private values are absent. SHA-256 hashes refer to PNG files, not private result hashes."
+}

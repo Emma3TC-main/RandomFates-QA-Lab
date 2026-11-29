@@ -1,0 +1,607 @@
+{
+  "run_id": "BLACKBOX-20261128T233214-0500-343add28",
+  "started_at": "2026-11-28T23:35:41.562106-05:00",
+  "finished_at": "2026-11-28T23:36:11.149988-05:00",
+  "base_url": "http://127.0.0.1:13001/v1",
+  "cli_version": "4.4.0",
+  "planned_cases": 9,
+  "actual_http_case_responses": 9,
+  "counts": {
+    "PASS": 9,
+    "FAIL": 0,
+    "BLOCKED": 0
+  },
+  "auth": [
+    {
+      "actor": "USER_A",
+      "started_at": "2026-11-28T23:35:43.228634-05:00",
+      "login_http": 200,
+      "verify_http": 200,
+      "me_http": 200,
+      "confirmed": true,
+      "role": "USER",
+      "active": true,
+      "confirmed_at": "2026-11-28T23:35:43.901420-05:00",
+      "mfa_source": "fresh login + OTP verification",
+      "mfa_window_seconds": null
+    },
+    {
+      "actor": "ADMIN",
+      "started_at": "2026-11-28T23:35:50.033714-05:00",
+      "login_http": 200,
+      "verify_http": 200,
+      "me_http": 200,
+      "confirmed": true,
+      "role": "ADMIN",
+      "active": true,
+      "confirmed_at": "2026-11-28T23:35:50.797178-05:00",
+      "mfa_source": "fresh login + OTP verification",
+      "mfa_window_seconds": 900
+    }
+  ],
+  "cleanup": {
+    "local_private_removed": true,
+    "remote_otp_log_cleared": 2,
+    "private_acl_inheritance_disabled": true
+  },
+  "global_error": null,
+  "cases": [
+    {
+      "case_id": "BB-API-004",
+      "state": "PASS",
+      "http_expected": 200,
+      "http_observed": 200,
+      "reason": "",
+      "attempted": true,
+      "started_at": "2026-11-28T23:35:44.149997-05:00",
+      "cli_exit_code": 0,
+      "response_time_ms": 18,
+      "assertions": [
+        {
+          "uid": "EOX8s8W5FHk_MgvBEYjOp",
+          "lhsExpr": "res.status",
+          "rhsExpr": "eq 200",
+          "rhsOperand": "200",
+          "operator": "eq",
+          "status": "pass"
+        },
+        {
+          "uid": "4QpAt4IeblHVYYWxM5Sa8",
+          "lhsExpr": "res.body.success",
+          "rhsExpr": "isTruthy",
+          "rhsOperand": "",
+          "operator": "isTruthy",
+          "status": "pass"
+        },
+        {
+          "uid": "rnSom3xvlK0tJ4n4lpx3q",
+          "lhsExpr": "res.body.message",
+          "rhsExpr": "isString",
+          "rhsOperand": "",
+          "operator": "isString",
+          "status": "pass"
+        }
+      ],
+      "tests": [
+        {
+          "description": "BB-API-004 | HTTP 200",
+          "status": "pass",
+          "uid": "tOoeufCThFUBFXYWKxxfT"
+        },
+        {
+          "description": "BB-API-004 | JSON y sobre de respuesta",
+          "status": "pass",
+          "uid": "lwf8bUOnL08cELzEh3Nz7"
+        },
+        {
+          "description": "BB-API-004 | Campo data presente",
+          "status": "pass",
+          "uid": "uIOFOHcuFgkWIKXHIlW8H"
+        },
+        {
+          "description": "Identidad corresponde al usuario y no expone contraseña",
+          "status": "pass",
+          "uid": "O9a_hXArOUNZ7h9FaQdMC"
+        }
+      ],
+      "reports": {
+        "json": "BB-API-004/results.json",
+        "junit": "BB-API-004/results.xml",
+        "html": "BB-API-004/results.html"
+      },
+      "finished_at": "2026-11-28T23:35:46.964827-05:00"
+    },
+    {
+      "case_id": "BB-API-005",
+      "state": "PASS",
+      "http_expected": 403,
+      "http_observed": 403,
+      "reason": "",
+      "attempted": true,
+      "started_at": "2026-11-28T23:35:46.965818-05:00",
+      "cli_exit_code": 0,
+      "response_time_ms": 23,
+      "assertions": [
+        {
+          "uid": "p7KPCarube9Xk495rE-o1",
+          "lhsExpr": "res.status",
+          "rhsExpr": "eq 403",
+          "rhsOperand": "403",
+          "operator": "eq",
+          "status": "pass"
+        },
+        {
+          "uid": "ujCuqMkP-822-P-x8hVaQ",
+          "lhsExpr": "res.body.success",
+          "rhsExpr": "isFalsy",
+          "rhsOperand": "",
+          "operator": "isFalsy",
+          "status": "pass"
+        },
+        {
+          "uid": "Q0WVs21jFdYU1zjsxIxiL",
+          "lhsExpr": "res.body.message",
+          "rhsExpr": "isString",
+          "rhsOperand": "",
+          "operator": "isString",
+          "status": "pass"
+        }
+      ],
+      "tests": [
+        {
+          "description": "BB-API-005 | HTTP 403",
+          "status": "pass",
+          "uid": "ZXwDPqoAGi-PH4-Ngi9E0"
+        },
+        {
+          "description": "BB-API-005 | JSON y sobre de respuesta",
+          "status": "pass",
+          "uid": "FFl6Oos-kVoC_Wf6cjkiV"
+        },
+        {
+          "description": "BB-API-005 | Error funcional estructurado",
+          "status": "pass",
+          "uid": "lQdEF0u8Ry5WhlSpizJJ5"
+        }
+      ],
+      "reports": {
+        "json": "BB-API-005/results.json",
+        "junit": "BB-API-005/results.xml",
+        "html": "BB-API-005/results.html"
+      },
+      "finished_at": "2026-11-28T23:35:49.787575-05:00"
+    },
+    {
+      "case_id": "BB-API-006",
+      "state": "PASS",
+      "http_expected": 400,
+      "http_observed": 400,
+      "reason": "",
+      "attempted": true,
+      "started_at": "2026-11-28T23:35:51.053289-05:00",
+      "admin_mfa_age_seconds": 0.489,
+      "cli_exit_code": 0,
+      "response_time_ms": 25,
+      "assertions": [
+        {
+          "uid": "sMyckpSVbxMbOiSMC38Ii",
+          "lhsExpr": "res.status",
+          "rhsExpr": "eq 400",
+          "rhsOperand": "400",
+          "operator": "eq",
+          "status": "pass"
+        },
+        {
+          "uid": "-n7J3iT7KMEOUpLKY89kP",
+          "lhsExpr": "res.body.success",
+          "rhsExpr": "isFalsy",
+          "rhsOperand": "",
+          "operator": "isFalsy",
+          "status": "pass"
+        },
+        {
+          "uid": "Vw5rZgZiaSZ92998jo1Fz",
+          "lhsExpr": "res.body.message",
+          "rhsExpr": "isString",
+          "rhsOperand": "",
+          "operator": "isString",
+          "status": "pass"
+        }
+      ],
+      "tests": [
+        {
+          "description": "BB-API-006 | HTTP 400",
+          "status": "pass",
+          "uid": "UFytzAMK_335ei1BekQcT"
+        },
+        {
+          "description": "BB-API-006 | JSON y sobre de respuesta",
+          "status": "pass",
+          "uid": "VatWmVkrqeQcBWKrpOZ7a"
+        },
+        {
+          "description": "BB-API-006 | Error funcional estructurado",
+          "status": "pass",
+          "uid": "7WcSsXWuYFj9NEDSJyDAf"
+        }
+      ],
+      "reports": {
+        "json": "BB-API-006/results.json",
+        "junit": "BB-API-006/results.xml",
+        "html": "BB-API-006/results.html"
+      },
+      "finished_at": "2026-11-28T23:35:53.901150-05:00"
+    },
+    {
+      "case_id": "BB-API-010",
+      "state": "PASS",
+      "http_expected": 404,
+      "http_observed": 404,
+      "reason": "",
+      "attempted": true,
+      "started_at": "2026-11-28T23:35:53.902231-05:00",
+      "cli_exit_code": 0,
+      "response_time_ms": 41,
+      "assertions": [
+        {
+          "uid": "KZk4Sk0vPOWRSe1DrjweH",
+          "lhsExpr": "res.status",
+          "rhsExpr": "eq 404",
+          "rhsOperand": "404",
+          "operator": "eq",
+          "status": "pass"
+        },
+        {
+          "uid": "1Yt3ODOV-VjJBIo-RvTh3",
+          "lhsExpr": "res.body.success",
+          "rhsExpr": "isFalsy",
+          "rhsOperand": "",
+          "operator": "isFalsy",
+          "status": "pass"
+        },
+        {
+          "uid": "vzBolDtrkpUOf7pIx7qhl",
+          "lhsExpr": "res.body.message",
+          "rhsExpr": "isString",
+          "rhsOperand": "",
+          "operator": "isString",
+          "status": "pass"
+        }
+      ],
+      "tests": [
+        {
+          "description": "BB-API-010 | HTTP 404",
+          "status": "pass",
+          "uid": "z1T0r_yCca1UJqcbG7GB_"
+        },
+        {
+          "description": "BB-API-010 | JSON y sobre de respuesta",
+          "status": "pass",
+          "uid": "3GuqV7dKxj-xRb6x8EbXn"
+        },
+        {
+          "description": "BB-API-010 | Error funcional estructurado",
+          "status": "pass",
+          "uid": "II12e5l6g3fU679jeAxGn"
+        }
+      ],
+      "reports": {
+        "json": "BB-API-010/results.json",
+        "junit": "BB-API-010/results.xml",
+        "html": "BB-API-010/results.html"
+      },
+      "finished_at": "2026-11-28T23:35:56.722050-05:00"
+    },
+    {
+      "case_id": "BB-API-011",
+      "state": "PASS",
+      "http_expected": 403,
+      "http_observed": 403,
+      "reason": "",
+      "attempted": true,
+      "started_at": "2026-11-28T23:35:56.723079-05:00",
+      "cli_exit_code": 0,
+      "response_time_ms": 29,
+      "assertions": [
+        {
+          "uid": "DzQEu8Fy-gXz_LLJTpAiV",
+          "lhsExpr": "res.status",
+          "rhsExpr": "eq 403",
+          "rhsOperand": "403",
+          "operator": "eq",
+          "status": "pass"
+        },
+        {
+          "uid": "xdWiEagUwB3riaxvDiphn",
+          "lhsExpr": "res.body.success",
+          "rhsExpr": "isFalsy",
+          "rhsOperand": "",
+          "operator": "isFalsy",
+          "status": "pass"
+        },
+        {
+          "uid": "1gbTpz31akxLjjVvGcKZN",
+          "lhsExpr": "res.body.message",
+          "rhsExpr": "isString",
+          "rhsOperand": "",
+          "operator": "isString",
+          "status": "pass"
+        }
+      ],
+      "tests": [
+        {
+          "description": "BB-API-011 | HTTP 403",
+          "status": "pass",
+          "uid": "kui-SZ527lDe3v1qY3v-d"
+        },
+        {
+          "description": "BB-API-011 | JSON y sobre de respuesta",
+          "status": "pass",
+          "uid": "eFJzwGV-nj07JJaKPf97Y"
+        },
+        {
+          "description": "BB-API-011 | Error funcional estructurado",
+          "status": "pass",
+          "uid": "jXR2F3YFxeDdWrOoiJPD3"
+        }
+      ],
+      "reports": {
+        "json": "BB-API-011/results.json",
+        "junit": "BB-API-011/results.xml",
+        "html": "BB-API-011/results.html"
+      },
+      "finished_at": "2026-11-28T23:35:59.620562-05:00"
+    },
+    {
+      "case_id": "BB-API-014",
+      "state": "PASS",
+      "http_expected": 403,
+      "http_observed": 403,
+      "reason": "",
+      "attempted": true,
+      "started_at": "2026-11-28T23:35:59.621639-05:00",
+      "cli_exit_code": 0,
+      "response_time_ms": 59,
+      "assertions": [
+        {
+          "uid": "e3Q7IJDS92_M7OAcYkCdt",
+          "lhsExpr": "res.status",
+          "rhsExpr": "eq 403",
+          "rhsOperand": "403",
+          "operator": "eq",
+          "status": "pass"
+        },
+        {
+          "uid": "LymmvKbpU0WqhJhz_4I0D",
+          "lhsExpr": "res.body.success",
+          "rhsExpr": "isFalsy",
+          "rhsOperand": "",
+          "operator": "isFalsy",
+          "status": "pass"
+        },
+        {
+          "uid": "mIQ8DOT7gYpvUcAowtAph",
+          "lhsExpr": "res.body.message",
+          "rhsExpr": "isString",
+          "rhsOperand": "",
+          "operator": "isString",
+          "status": "pass"
+        }
+      ],
+      "tests": [
+        {
+          "description": "BB-API-014 | HTTP 403",
+          "status": "pass",
+          "uid": "7cRKStl3FPKLBuAzKdSt8"
+        },
+        {
+          "description": "BB-API-014 | JSON y sobre de respuesta",
+          "status": "pass",
+          "uid": "tjOENB-D0nIEYD6SJ-u8J"
+        },
+        {
+          "description": "BB-API-014 | Error funcional estructurado",
+          "status": "pass",
+          "uid": "WBOz9oSRnAp-7fRrIvpTN"
+        }
+      ],
+      "reports": {
+        "json": "BB-API-014/results.json",
+        "junit": "BB-API-014/results.xml",
+        "html": "BB-API-014/results.html"
+      },
+      "finished_at": "2026-11-28T23:36:02.607196-05:00"
+    },
+    {
+      "case_id": "BB-API-015",
+      "state": "PASS",
+      "http_expected": 404,
+      "http_observed": 404,
+      "reason": "",
+      "attempted": true,
+      "started_at": "2026-11-28T23:36:02.609366-05:00",
+      "cli_exit_code": 0,
+      "response_time_ms": 38,
+      "assertions": [
+        {
+          "uid": "-zHSbSGzEACJPwiE8qFz9",
+          "lhsExpr": "res.status",
+          "rhsExpr": "eq 404",
+          "rhsOperand": "404",
+          "operator": "eq",
+          "status": "pass"
+        },
+        {
+          "uid": "wA07IkdFd_5UfDBkUy03T",
+          "lhsExpr": "res.body.success",
+          "rhsExpr": "isFalsy",
+          "rhsOperand": "",
+          "operator": "isFalsy",
+          "status": "pass"
+        },
+        {
+          "uid": "e-FQ6d3kKcBgHl-Lw5Qdo",
+          "lhsExpr": "res.body.message",
+          "rhsExpr": "isString",
+          "rhsOperand": "",
+          "operator": "isString",
+          "status": "pass"
+        }
+      ],
+      "tests": [
+        {
+          "description": "BB-API-015 | HTTP 404",
+          "status": "pass",
+          "uid": "9EAS2JyrDXnCWQY3IU2rO"
+        },
+        {
+          "description": "BB-API-015 | JSON y sobre de respuesta",
+          "status": "pass",
+          "uid": "GUtYZRujKl_bPLFNFyhlH"
+        },
+        {
+          "description": "BB-API-015 | Error funcional estructurado",
+          "status": "pass",
+          "uid": "9L9jxK0hPoLhAYZQYymX0"
+        }
+      ],
+      "reports": {
+        "json": "BB-API-015/results.json",
+        "junit": "BB-API-015/results.xml",
+        "html": "BB-API-015/results.html"
+      },
+      "finished_at": "2026-11-28T23:36:05.433808-05:00"
+    },
+    {
+      "case_id": "BB-API-016",
+      "state": "PASS",
+      "http_expected": 200,
+      "http_observed": 200,
+      "reason": "",
+      "attempted": true,
+      "started_at": "2026-11-28T23:36:05.434844-05:00",
+      "cli_exit_code": 0,
+      "response_time_ms": 28,
+      "assertions": [
+        {
+          "uid": "m5x6nDJU47rekoOQYLgld",
+          "lhsExpr": "res.status",
+          "rhsExpr": "eq 200",
+          "rhsOperand": "200",
+          "operator": "eq",
+          "status": "pass"
+        },
+        {
+          "uid": "5Izgph186cBlWTvn9ngUq",
+          "lhsExpr": "res.body.success",
+          "rhsExpr": "isTruthy",
+          "rhsOperand": "",
+          "operator": "isTruthy",
+          "status": "pass"
+        },
+        {
+          "uid": "_OoPFZw_moSmUpc84uojM",
+          "lhsExpr": "res.body.message",
+          "rhsExpr": "isString",
+          "rhsOperand": "",
+          "operator": "isString",
+          "status": "pass"
+        }
+      ],
+      "tests": [
+        {
+          "description": "BB-API-016 | HTTP 200",
+          "status": "pass",
+          "uid": "gKAl63Pr1gmeUPzQ7vmBx"
+        },
+        {
+          "description": "BB-API-016 | JSON y sobre de respuesta",
+          "status": "pass",
+          "uid": "jGasyvJ8cOIFhEgtO8b2a"
+        },
+        {
+          "description": "BB-API-016 | Campo data presente",
+          "status": "pass",
+          "uid": "2Q__REji_wmtH372xIcIz"
+        },
+        {
+          "description": "Ausencia explícita de suscripción",
+          "status": "pass",
+          "uid": "BbQOOk7R9j88Yxwd9OnCb"
+        }
+      ],
+      "reports": {
+        "json": "BB-API-016/results.json",
+        "junit": "BB-API-016/results.xml",
+        "html": "BB-API-016/results.html"
+      },
+      "finished_at": "2026-11-28T23:36:08.345556-05:00"
+    },
+    {
+      "case_id": "BB-API-017",
+      "state": "PASS",
+      "http_expected": 403,
+      "http_observed": 403,
+      "reason": "",
+      "attempted": true,
+      "started_at": "2026-11-28T23:36:08.347645-05:00",
+      "cli_exit_code": 0,
+      "response_time_ms": 22,
+      "assertions": [
+        {
+          "uid": "pmckSVCADtUl-iOSKD7pE",
+          "lhsExpr": "res.status",
+          "rhsExpr": "eq 403",
+          "rhsOperand": "403",
+          "operator": "eq",
+          "status": "pass"
+        },
+        {
+          "uid": "V5WHtoRXNyAP4N6Yul3RU",
+          "lhsExpr": "res.body.success",
+          "rhsExpr": "isFalsy",
+          "rhsOperand": "",
+          "operator": "isFalsy",
+          "status": "pass"
+        },
+        {
+          "uid": "twTPyu9auHWjXGT9HhS9A",
+          "lhsExpr": "res.body.message",
+          "rhsExpr": "isString",
+          "rhsOperand": "",
+          "operator": "isString",
+          "status": "pass"
+        }
+      ],
+      "tests": [
+        {
+          "description": "BB-API-017 | HTTP 403",
+          "status": "pass",
+          "uid": "Nd17FCi9lL8xQoJqU5U2W"
+        },
+        {
+          "description": "BB-API-017 | JSON y sobre de respuesta",
+          "status": "pass",
+          "uid": "2vxrc_Sk29bN_MY9cYcRj"
+        },
+        {
+          "description": "BB-API-017 | Error funcional estructurado",
+          "status": "pass",
+          "uid": "z0pTvWrDQsMEz57G3IMDD"
+        }
+      ],
+      "reports": {
+        "json": "BB-API-017/results.json",
+        "junit": "BB-API-017/results.xml",
+        "html": "BB-API-017/results.html"
+      },
+      "finished_at": "2026-11-28T23:36:11.138480-05:00"
+    }
+  ],
+  "excluded_cases": [
+    "BB-API-001..003 (not repeated)",
+    "BB-API-007..009",
+    "BB-API-012..013",
+    "BB-API-018..025"
+  ]
+}

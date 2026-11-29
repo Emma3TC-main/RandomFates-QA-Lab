@@ -1,0 +1,69 @@
+RandomFates backend — I1-B formal execution summary
+
+Execution date: 2026-11-26 (America/Lima)
+Branch: qa/lab-server
+HEAD: 063a3ca8f58e3fac4fd2fb0e0b5b7203961c38af
+I1-A baseline commit: 063a3ca8f58e3fac4fd2fb0e0b5b7203961c38af
+
+Recovered state
+- Clean backend tree at recovery; no partial I1-B files or reports existed.
+- A pre-existing backend `npm run dev` process was active. It was not stopped or used.
+- I1-B ran in a separate Jest process without server, ports, database or external services.
+
+Tool versions
+- Node.js: 20.20.2
+- npm: 10.8.2
+- Jest: 30.5.2
+- ts-jest: 29.4.15
+- TypeScript: 6.0.3
+- jest-junit: 17.0.0
+
+Isolation
+- Test discovery: tests/i1b/unit/**/*.spec.ts only.
+- `config/env` mapped to tests/i1b/fixtures/security.fixture.ts.
+- No dotenv or .env module execution.
+- Existing I1-A resolver and fetch guard inherited without modification.
+- No imports of Prisma, PostgreSQL, mail, PayPal, realtime, app, server, routes, controllers or services.
+- Cryptographic JWT signing and verification used real jsonwebtoken operations and synthetic secrets.
+
+Results
+- Productive type-check: PASS, exit 0.
+- Test type-check: PASS, exit 0.
+- Diagnostic Jest: 3/3 suites PASS; 25/25 tests PASS.
+- Formal Jest: 3/3 suites PASS; 25/25 tests PASS; 0 FAIL; 0 SKIP.
+- Mandatory catalog: 24/24 PASS.
+- Additional characterization: I1-JWT-003 PASS as observation of current behavior.
+
+Coverage universe
+- src/infrastructure/security/jwt.service.ts
+- src/shared/middlewares/auth.middleware.ts
+- src/shared/middlewares/admin-security.middleware.ts
+
+Coverage and DEC-I1B-03 gate
+- Statements: 115/115 = 100% — PASS >=80%.
+- Branches: 25/25 = 100% — PASS >=80%.
+- Functions: 5/5 = 100% — PASS >=80%.
+- Lines: 115/115 = 100% — PASS >=80%.
+
+The figures apply only to the three-file I1-B universe. They are not backend-global
+coverage and are not combined with I1-A.
+
+Characterizations and pending decisions
+- I1-MID-002.d.2: the exact 15-minute boundary is inclusive in current code.
+- I1-MID-002.f: a future MFA timestamp is currently accepted. DEC-I1-10 remains pending.
+- I1-JWT-003: a cryptographically valid JWT without required application claims is
+  accepted by verifyAccessToken at runtime because the payload is only type-asserted.
+- DIS-011 remains: authenticate trusts claims and does not revalidate current account state.
+
+Traceability limits
+- CR-01: gate satisfied only for the measured I1-B universe.
+- CR-06: this is partial unit-level evidence, not overall security compliance.
+- CR-05: I1-B does not establish result integrity, persistence or transaction guarantees.
+- TP-05: JWT and isolated middleware portion executed.
+
+Integrity
+- Tree input files: 20.
+- Canonical tree digest before Jest: ac0cce43e9232a7246001439dc6d51ed3da8586dbde5aeeb94fb5ee6c4cf16ef.
+- Canonical tree digest after Jest: ac0cce43e9232a7246001439dc6d51ed3da8586dbde5aeeb94fb5ee6c4cf16ef.
+- Before/after manifests: byte-identical.
+- Production source modifications: none.

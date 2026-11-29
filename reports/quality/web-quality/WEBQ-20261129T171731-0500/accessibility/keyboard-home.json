@@ -1,0 +1,162 @@
+[
+  {
+    "tag": "BUTTON",
+    "text": "Empezar gratis",
+    "name": "",
+    "href": null,
+    "ariaLabel": null,
+    "focusVisible": true,
+    "outline": "rgb(0, 0, 0) auto 3px",
+    "boxShadow": "none",
+    "bounds": {
+      "x": 60.5,
+      "y": 441,
+      "width": 339.328125,
+      "height": 58,
+      "top": 441,
+      "right": 399.828125,
+      "bottom": 499,
+      "left": 60.5
+    }
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Pagar con PayPal Sandbox",
+    "name": "",
+    "href": null,
+    "ariaLabel": null,
+    "focusVisible": true,
+    "outline": "rgb(0, 0, 0) auto 3px",
+    "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(34, 211, 238, 0.3) 0px 10px 15px -3px, rgba(34, 211, 238, 0.3) 0px 4px 6px -4px",
+    "bounds": {
+      "x": 497.828125,
+      "y": 441,
+      "width": 339.328125,
+      "height": 56,
+      "top": 441,
+      "right": 837.15625,
+      "bottom": 497,
+      "left": 497.828125
+    }
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Pagar con PayPal Sandbox",
+    "name": "",
+    "href": null,
+    "ariaLabel": null,
+    "focusVisible": true,
+    "outline": "rgb(0, 0, 0) auto 3px",
+    "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(34, 211, 238, 0.3) 0px 10px 15px -3px, rgba(34, 211, 238, 0.3) 0px 4px 6px -4px",
+    "bounds": {
+      "x": 935.15625,
+      "y": 441,
+      "width": 339.34375,
+      "height": 56,
+      "top": 441,
+      "right": 1274.5,
+      "bottom": 497,
+      "left": 935.15625
+    }
+  },
+  {
+    "tag": "A",
+    "text": "Mi cuenta",
+    "name": "",
+    "href": "/account",
+    "ariaLabel": null,
+    "focusVisible": true,
+    "outline": "rgb(16, 16, 16) auto 1px",
+    "boxShadow": "none",
+    "bounds": {
+      "x": 772.5,
+      "y": 564,
+      "width": 65.46875,
+      "height": 19,
+      "top": 564,
+      "right": 837.96875,
+      "bottom": 583,
+      "left": 772.5
+    }
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Crear cuenta",
+    "name": "",
+    "href": null,
+    "ariaLabel": null,
+    "focusVisible": true,
+    "outline": "rgb(16, 16, 16) auto 1px",
+    "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(34, 211, 238, 0.3) 0px 20px 25px -5px, rgba(34, 211, 238, 0.3) 0px 8px 10px -6px",
+    "bounds": {
+      "x": 583.90625,
+      "y": 440.1510009765625,
+      "width": 167.1875,
+      "height": 60,
+      "top": 440.1510009765625,
+      "right": 751.09375,
+      "bottom": 500.1510009765625,
+      "left": 583.90625
+    }
+  },
+  {
+    "tag": "A",
+    "text": "RandomFates\n\nSorteos digitales modernos",
+    "name": "",
+    "href": "/",
+    "ariaLabel": null,
+    "focusVisible": true,
+    "outline": "rgb(16, 16, 16) auto 1px",
+    "boxShadow": "none",
+    "bounds": {
+      "x": 51.5,
+      "y": 876.0182495117188,
+      "width": 384,
+      "height": 64,
+      "top": 876.0182495117188,
+      "right": 435.5,
+      "bottom": 940.0182495117188,
+      "left": 51.5
+    }
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Privacidad",
+    "name": "",
+    "href": null,
+    "ariaLabel": null,
+    "focusVisible": true,
+    "outline": "rgb(16, 16, 16) auto 1px",
+    "boxShadow": "none",
+    "bounds": {
+      "x": 1075.40625,
+      "y": 884,
+      "width": 63.40625,
+      "height": 20,
+      "top": 884,
+      "right": 1138.8125,
+      "bottom": 904,
+      "left": 1075.40625
+    }
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Términos",
+    "name": "",
+    "href": null,
+    "ariaLabel": null,
+    "focusVisible": true,
+    "outline": "rgb(16, 16, 16) auto 1px",
+    "boxShadow": "none",
+    "bounds": {
+      "x": 1158.8125,
+      "y": 884,
+      "width": 55.671875,
+      "height": 20,
+      "top": 884,
+      "right": 1214.484375,
+      "bottom": 904,
+      "left": 1158.8125
+    }
+  }
+]

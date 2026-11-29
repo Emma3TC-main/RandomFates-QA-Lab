@@ -1,0 +1,98 @@
+{
+  "caseId": "I3-CON-PRI-001",
+  "type": "CAR",
+  "initial": {
+    "raffle": {
+      "id": "6ce0785a-9007-4286-89e8-fc0daac4a182",
+      "state": "ACTIVE",
+      "metrics": {
+        "prizes": 1,
+        "participants": 3
+      },
+      "publicTokenDigest": "<redacted:sha256:425f1598669793ab5542d922e3b2b0ec33aa101d6aff1ee9078250a7867add12>"
+    },
+    "participantsActive": 3,
+    "prizes": 1,
+    "executions": []
+  },
+  "requests": {
+    "removal": {
+      "status": 200,
+      "body": {
+        "success": true,
+        "message": "Premio eliminado",
+        "data": {
+          "id": "0978bba1-0ce7-4524-9c2e-d27dd66eca2b",
+          "raffleId": "6ce0785a-9007-4286-89e8-fc0daac4a182",
+          "name": "prize-delete-prize-1",
+          "description": null,
+          "quantity": 1,
+          "createdAt": "2026-11-29T18:53:36.634Z"
+        }
+      }
+    },
+    "execution": {
+      "status": 500,
+      "body": {
+        "success": false,
+        "message": "\nInvalid `tx.result.create()` invocation in\n/home/emma3tc/lab/randomfates/repos/randomfates-backend/src/modules/executions/services/execution.service.ts:142:47\n\n  139   ],\n  140 });\n  141 \n→ 142 const createdResult = await tx.result.create(\nForeign key constraint violated on the constraint: `result_winners_prize_id_fkey`",
+        "error": {
+          "code": "INTERNAL_SERVER_ERROR",
+          "details": {
+            "code": "P2003",
+            "meta": {
+              "modelName": "Result",
+              "driverAdapterError": {
+                "name": "DriverAdapterError",
+                "cause": {
+                  "originalCode": "23503",
+                  "originalMessage": "insert or update on table \"result_winners\" violates foreign key constraint \"result_winners_prize_id_fkey\"",
+                  "kind": "ForeignKeyConstraintViolation",
+                  "constraint": {
+                    "index": "result_winners_prize_id_fkey"
+                  }
+                }
+              }
+            },
+            "clientVersion": "7.8.0",
+            "name": "PrismaClientKnownRequestError"
+          }
+        }
+      }
+    }
+  },
+  "final": {
+    "raffle": {
+      "id": "6ce0785a-9007-4286-89e8-fc0daac4a182",
+      "state": "ACTIVE",
+      "metrics": {
+        "prizes": 1,
+        "participants": 3
+      },
+      "publicTokenDigest": "<redacted:sha256:425f1598669793ab5542d922e3b2b0ec33aa101d6aff1ee9078250a7867add12>"
+    },
+    "participantsActive": 3,
+    "prizes": 0,
+    "executions": [
+      {
+        "id": "592ddc34-702a-4560-a90b-2f09b0a284a2",
+        "status": "FAILED",
+        "seedHash": null,
+        "finishedAt": {},
+        "durationMs": 71,
+        "resultId": null,
+        "verificationHash": null,
+        "winners": [],
+        "events": [
+          "ExecutionFailed",
+          "ExecutionStarted"
+        ]
+      }
+    ]
+  },
+  "invariants": {
+    "prizeMutationRejectedDuringExecution": false,
+    "noPartialResultOnFailure": true
+  },
+  "verdict": "FAIL"
+}

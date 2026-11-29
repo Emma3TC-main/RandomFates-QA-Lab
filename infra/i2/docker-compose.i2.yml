@@ -1,0 +1,32 @@
+name: randomfates-i2
+
+services:
+  postgres-i2:
+    image: postgres:16-alpine
+    container_name: randomfates-i2-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${I2_POSTGRES_USER:?I2_POSTGRES_USER is required}
+      POSTGRES_PASSWORD: ${I2_POSTGRES_PASSWORD:?I2_POSTGRES_PASSWORD is required}
+      POSTGRES_DB: ${I2_POSTGRES_DB:?I2_POSTGRES_DB is required}
+    ports:
+      - "127.0.0.1:${I2_POSTGRES_PORT:-55432}:5432"
+    volumes:
+      - randomfates_i2_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+    labels:
+      randomfates.qa.scope: i2
+      randomfates.qa.disposable: "true"
+
+volumes:
+  randomfates_i2_pgdata:
+    name: randomfates_i2_pgdata
+    labels:
+      randomfates.qa.scope: i2
+      randomfates.qa.disposable: "true"
+

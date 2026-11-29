@@ -1,0 +1,51 @@
+implemented=46
+documented=46
+semantic_errors=0
+manual_review_items=47
+manual: DELETE /raffles/{id}: service-layer 403/404/409 branches require review against integration evidence
+manual: DELETE /raffles/{raffleId}/participants/{participantId}: service-layer 403/404/409 branches require review against integration evidence
+manual: DELETE /raffles/{raffleId}/prizes/{prizeId}: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /auth/me: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /billing/account: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /billing/payments: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /billing/plans: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /billing/subscription: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /executions/{id}: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /health/db: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /health: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /ops/audit-logs: local query validator requires manual review at src/modules/audit/controllers/audit.controller.ts:5-9
+manual: GET /ops/audit-logs: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /ops/kpis: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /public/raffles/{publicToken}: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /public/results/{verificationHash}/verify: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /public/results/{verificationHash}: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /raffles/{id}: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /raffles/{raffleId}/executions: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /raffles/{raffleId}/participants: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /raffles/{raffleId}/prizes: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /raffles: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /results/{id}: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /users/{id}: service-layer 403/404/409 branches require review against integration evidence
+manual: GET /users: service-layer 403/404/409 branches require review against integration evidence
+manual: PATCH /raffles/{id}: service-layer 403/404/409 branches require review against integration evidence
+manual: PATCH /users/me: service-layer 403/404/409 branches require review against integration evidence
+manual: PATCH /users/{id}/status: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /auth/login: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /auth/logout: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /auth/otp/resend: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /auth/otp/verify: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /auth/refresh: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /auth/register: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /billing/payments/mock-approve: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /billing/paypal/capture-order: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /billing/paypal/create-order: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /billing/plans: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /billing/subscribe: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /billing/subscription/cancel: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /raffles/{id}/cancel: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /raffles/{id}/publish: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /raffles/{raffleId}/executions: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /raffles/{raffleId}/participants/bulk: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /raffles/{raffleId}/participants: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /raffles/{raffleId}/prizes: service-layer 403/404/409 branches require review against integration evidence
+manual: POST /raffles: service-layer 403/404/409 branches require review against integration evidence

@@ -1,0 +1,132 @@
+{
+  "id": "bb0199c7-ac45-4c59-977a-5a5df7c54e42",
+  "version": "3.0",
+  "name": "RandomFates - SIDE Blackbox complementaria",
+  "url": "http://127.0.0.1:5173",
+  "urls": [
+    "http://127.0.0.1:5173"
+  ],
+  "plugins": [],
+  "suites": [
+    {
+      "id": "629228b8-d8da-4156-9f4a-32123ffb244f",
+      "name": "New Suite",
+      "parallel": false,
+      "persistSession": false,
+      "tests": [
+        "5c522fe3-8371-4800-968b-84604feb95c5"
+      ],
+      "timeout": 30000
+    }
+  ],
+  "tests": [
+    {
+      "id": "5c522fe3-8371-4800-968b-84604feb95c5",
+      "name": "New Test",
+      "commands": [
+        {
+          "id": "f742e14c-bd71-4585-a047-5aeeb961c25d",
+          "command": "open",
+          "target": "/",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "linkText=Crear cuenta",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "f04840f4-5640-46d0-9158-d17990335a67",
+          "targets": [
+            [
+              "linkText=Crear cuenta",
+              "linkText"
+            ],
+            [
+              "css=.flex > a:nth-of-type(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//a[contains(text(),'Crear cuenta')])[1]",
+              "xpath:link"
+            ],
+            [
+              "xpath=(//div[@id='root']/header/nav/div[2]/a[2])[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=(//a[contains(@href, '/register')])[1]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//a[contains(.,'Crear cuenta')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=html",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "74732a54-6ecb-4558-84d3-000f33cc3131",
+          "targets": [
+            [
+              "css=html",
+              "css:finder"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.transition-all",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "c2756c20-5642-4597-9b83-267267312779",
+          "targets": [
+            [
+              "css=.transition-all",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='root']/div/div[2]/div/form/div[2]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Crear cuenta')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "runScript",
+          "target": "window.scrollTo(0,586)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "3c534bab-e5c7-451d-8770-3b0cbea2d051",
+          "targets": [
+            [
+              "window.scrollTo(0,586)",
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "dependencies": {},
+    "tests": [],
+    "jest": {
+      "extraGlobals": []
+    }
+  },
+  "timeout": 10000
+}

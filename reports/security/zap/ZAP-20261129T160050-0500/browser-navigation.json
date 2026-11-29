@@ -1,0 +1,295 @@
+{
+  "browser": "Chrome via CDP; no Playwright invoked",
+  "browser_version": "Chrome/158.0.8127.88",
+  "proxy": "127.0.0.1:18080",
+  "proxy_loopback_bypass_disabled": true,
+  "authentication": "none",
+  "navigations": [
+    {
+      "path": "/",
+      "observed": "Home rendered; API response and both ZAP history entries confirmed"
+    },
+    {
+      "requested": "/about",
+      "observed_path": "/about",
+      "visible_marker": "Conoce"
+    },
+    {
+      "requested": "/contact",
+      "observed_path": "/contact",
+      "visible_marker": "Ponte en contacto"
+    },
+    {
+      "requested": "/login",
+      "observed_path": "/login",
+      "visible_marker": "Iniciar sesión"
+    },
+    {
+      "requested": "/qa-zap-ruta-inexistente",
+      "observed_path": "/qa-zap-ruta-inexistente",
+      "visible_marker": "Esta ruleta"
+    },
+    {
+      "requested": "/account",
+      "observed_path": "/login",
+      "visible_marker": "Iniciar sesión"
+    }
+  ],
+  "explicit_read_only_fetches": [
+    {
+      "method": "GET",
+      "path": "/v1/health",
+      "expected": 200,
+      "observed": {
+        "status": 200,
+        "type": "cors"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/health/db",
+      "expected": 200,
+      "observed": {
+        "status": 200,
+        "type": "cors"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/auth/me",
+      "expected": 401,
+      "observed": {
+        "status": 401,
+        "type": "cors"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/qa-zap-missing-route",
+      "expected": 404,
+      "observed": {
+        "status": 404,
+        "type": "cors"
+      }
+    }
+  ],
+  "browser_responses": [
+    {
+      "url": "http://127.0.0.1:5173/",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "url": "http://127.0.0.1:5173/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/js/bundle.js",
+      "status": 200,
+      "mimeType": "application/javascript"
+    },
+    {
+      "url": "http://127.0.0.1:13001/v1/health",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:13001/v1/billing/plans",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:5173/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/media/Logo.ba6e5ee5808f1ffaf219.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/about",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/js/bundle.js",
+      "status": 304,
+      "mimeType": "application/javascript"
+    },
+    {
+      "url": "http://127.0.0.1:5173/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:5173/about.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/media/Logo.ba6e5ee5808f1ffaf219.png",
+      "status": 304,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/contact",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/js/bundle.js",
+      "status": 304,
+      "mimeType": "application/javascript"
+    },
+    {
+      "url": "http://127.0.0.1:5173/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/media/Logo.ba6e5ee5808f1ffaf219.png",
+      "status": 304,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/login",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/js/bundle.js",
+      "status": 304,
+      "mimeType": "application/javascript"
+    },
+    {
+      "url": "http://127.0.0.1:5173/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/media/Logo.ba6e5ee5808f1ffaf219.png",
+      "status": 304,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/qa-zap-ruta-inexistente",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/js/bundle.js",
+      "status": 304,
+      "mimeType": "application/javascript"
+    },
+    {
+      "url": "http://127.0.0.1:5173/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/media/Logo.ba6e5ee5808f1ffaf219.png",
+      "status": 304,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/media/404-roulette.7cb7a2144b9dbd0443ea.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/account",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/js/bundle.js",
+      "status": 304,
+      "mimeType": "application/javascript"
+    },
+    {
+      "url": "http://127.0.0.1:5173/manifest.json",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:5173/static/media/Logo.ba6e5ee5808f1ffaf219.png",
+      "status": 304,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:5173/logo192.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "http://127.0.0.1:13001/v1/health",
+      "status": 204,
+      "mimeType": ""
+    },
+    {
+      "url": "http://127.0.0.1:13001/v1/health",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:13001/v1/health/db",
+      "status": 204,
+      "mimeType": ""
+    },
+    {
+      "url": "http://127.0.0.1:13001/v1/health/db",
+      "status": 200,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:13001/v1/auth/me",
+      "status": 204,
+      "mimeType": ""
+    },
+    {
+      "url": "http://127.0.0.1:13001/v1/auth/me",
+      "status": 401,
+      "mimeType": "application/json"
+    },
+    {
+      "url": "http://127.0.0.1:13001/v1/qa-zap-missing-route",
+      "status": 204,
+      "mimeType": ""
+    },
+    {
+      "url": "http://127.0.0.1:13001/v1/qa-zap-missing-route",
+      "status": 404,
+      "mimeType": "application/json"
+    }
+  ],
+  "blocked_before_proxy": [],
+  "session_tokens_present": false
+}

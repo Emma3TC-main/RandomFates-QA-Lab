@@ -1,0 +1,27 @@
+{
+  "runId": "SIDE-20261129T163143-0500",
+  "remote_path": "/home/emma3tc/lab/randomfates/reports/quality/selenium-ide/SIDE-20261129T163143-0500",
+  "initial_remote_files": 2,
+  "preserved_initial_files": [
+    "scope-after.json",
+    "scope-before.json"
+  ],
+  "new_public_files_transferred": 59,
+  "existing_public_files_already_matching": 0,
+  "initial_integrity_check": {
+    "files_verified": 59,
+    "hash_mismatches": [],
+    "png_count": 12,
+    "side_present": true,
+    "report_present": true,
+    "matrix_present": true,
+    "all_remote_files": 61
+  },
+  "final_expected_delivery_files": 61,
+  "final_expected_remote_files": 63,
+  "sha256_manifest": "SHA256SUMS-CIERRE.txt",
+  "original_manifest_preserved": true,
+  "private_material_transferred": false,
+  "tests_repeated": false,
+  "note": "The final manifest covers this receipt and every other public file except itself; remote verification is performed after uploading both."
+}

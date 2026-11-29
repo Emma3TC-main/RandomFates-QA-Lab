@@ -1,0 +1,8 @@
+{
+  "text_files_checked": 41,
+  "secret_findings": [],
+  "authentication": "not used; no account password/OTP/JWT collected",
+  "images": "Eight real captures visually reviewed; no API settings/key, cookie values or authenticated data displayed",
+  "originals": "Restricted ACL under LOCALAPPDATA; not transferred",
+  "excluded_external_query": "Not exported; only origin and status retained"
+}

@@ -1,0 +1,11 @@
+﻿Heuristica,Evaluacion,Evidencia
+H1 Visibilidad del estado,UX-01: no feedback observado en Soporte; registro sí mostró feedback,support-three-second-observation.json; register-error-observation.json
+H2 Lenguaje del usuario,Etiquetas visibles en español y rutas comprensibles en la muestra; sin hallazgo adicional,contact-settled-observations.json
+H3 Control y libertad,Menú abre/cierra y permite navegar; no se evaluaron procesos transaccionales,mobile-menu-observation.json
+H4 Consistencia y estándares,"Navegación compartida visible; interacción anidada tratada en A11Y-03, sin crear un hallazgo UX duplicado",axe-contact-desktop-settled.json
+H5 Prevención de errores,UX-02: requisitos del registro poco explícitos antes del intento,register-settled-observations.json
+H6 Reconocimiento antes que recuerdo,Texto de enlaces y formulario disponible; sin problema adicional confirmado en las tareas,tasks.json
+H7 Flexibilidad y eficiencia,Tab y menú compacto recorridos; no se evaluaron usuarios expertos ni atajos de negocio,keyboard-home.json; mobile-menu-observation.json
+H8 Diseño estético y minimalista,Página de inicio extensa observada; no se declara sobrecarga cognitiva sin evidencia de usuarios,home-settled-observations.json
+H9 Reconocimiento y recuperación de errores,"Mensaje visual claro; asociación por campo limitada, UX-02/A11Y-05",register-error-observation.json
+H10 Ayuda y documentación,UX-01: la ayuda del pie no mostró respuesta durante observación; no se probó envío de contacto,support-three-second-observation.json

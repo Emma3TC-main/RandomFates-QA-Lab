@@ -1,0 +1,36 @@
+﻿toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+toBrunoAuth failed: Unsupported auth type
+BB-API\01-Lectura\BB-API-001 (200 OK) - 17 ms
+Tests
+   ✓ BB-API-001 | HTTP 200
+   ✓ BB-API-001 | JSON y sobre de respuesta
+   ✓ BB-API-001 | Campo data presente
+   ✓ Estado y timestamp presentes
+Assertions
+   ✓ res.status: eq 200
+   ✓ res.body.success: isTruthy
+   ✓ res.body.message: isString
+
+📊 Execution Summary
+┌───────────────┬──────────────┐
+│ Metric        │    Result    │
+├───────────────┼──────────────┤
+│ Status        │    ✓ PASS    │
+├───────────────┼──────────────┤
+│ Requests      │ 1 (1 Passed) │
+├───────────────┼──────────────┤
+│ Tests         │     4/4      │
+├───────────────┼──────────────┤
+│ Assertions    │     3/3      │
+├───────────────┼──────────────┤
+│ Duration (ms) │     268      │
+└───────────────┴──────────────┘
+Wrote html results to QA-BB\evidencias\RUN-20261128T225035-0500-2a6df7f9\BB-API-001\results.html
+Wrote json results to QA-BB\evidencias\RUN-20261128T225035-0500-2a6df7f9\BB-API-001\results.json
+Wrote junit results to QA-BB\evidencias\RUN-20261128T225035-0500-2a6df7f9\BB-API-001\results.xml

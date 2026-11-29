@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CapturePayPalOrderRequest",
+  "type": "object",
+  "required": ["orderId"],
+  "properties": {
+    "orderId": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 255,
+      "description": "ID de la orden PayPal devuelto como token en el return_url."
+    }
+  },
+  "additionalProperties": false
+}

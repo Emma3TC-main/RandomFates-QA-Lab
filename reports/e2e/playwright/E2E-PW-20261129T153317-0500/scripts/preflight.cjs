@@ -1,0 +1,23 @@
+const { chromium, expect } = require('@playwright/test');
+const fs = require('fs'); const path = require('path');
+const run = path.join(__dirname, 'runs', process.env.RF_RUN_ID);
+(async()=>{
+ const browser=await chromium.launch({channel:'chrome',headless:false});
+ const context=await browser.newContext({viewport:{width:1440,height:1000}});
+ const page=await context.newPage();const events=[];
+ page.on('response',r=>{const u=new URL(r.url());if(u.pathname.includes('/v1/'))events.push({method:r.request().method(),origin:u.origin,path:u.pathname,status:r.status()});});
+ const expected=page.waitForResponse(r=>r.url()==='http://127.0.0.1:13001/v1/health');
+ const main=await page.goto('http://127.0.0.1:5173/',{waitUntil:'domcontentloaded'});
+ const health=await expected;
+ await expect(page.getByRole('heading',{name:/Sorteos digitales en/i})).toBeVisible();
+ const headings=await page.getByRole('heading').allTextContents();
+ const links=await page.getByRole('link').evaluateAll(es=>es.map(e=>({text:e.innerText,href:e.getAttribute('href')})));
+ const buttons=await page.getByRole('button').allTextContents();
+ const unsafe=events.filter(e=>e.origin!=='http://127.0.0.1:13001');
+ if(main.status()!==200||health.status()!==200||unsafe.length)throw new Error('Frontend-to-blackbox verification failed');
+ const report={playwright:require('@playwright/test/package.json').version,node:process.version,browser:browser.version(),channel:'chrome',headed:true,frontStatus:main.status(),healthStatus:health.status(),network:events,headings,links,buttons,compatibility:'Windows10 documented in Playwright1.55.1; installed Chrome158 successfully launched and exercised, beyond release-tested Chrome140'};
+ fs.writeFileSync(path.join(run,'preflight.json'),JSON.stringify(report,null,2));
+ await page.screenshot({path:path.join(run,'private','preflight-home.png'),fullPage:false});
+ console.log(JSON.stringify({playwright:report.playwright,browser:report.browser,headed:true,frontStatus:main.status(),apiOrigin:events[0]?.origin,healthStatus:health.status(),headings:headings.slice(0,5),navLinks:links.filter(x=>x.href?.startsWith('/')).slice(0,15),buttons}));
+ await context.close();await browser.close();
+})().catch(e=>{console.error('PREFLIGHT_FAILURE '+e.name+': '+e.message.slice(0,180));process.exitCode=1;});

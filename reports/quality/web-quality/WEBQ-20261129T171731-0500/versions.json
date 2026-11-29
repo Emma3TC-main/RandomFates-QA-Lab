@@ -1,0 +1,15 @@
+{
+  "runId": "WEBQ-20261129T171731-0500",
+  "Windows": "Windows 10 IoT Enterprise LTSC build 19044 (entorno proporcionado y previamente verificado)",
+  "Node": "22.23.2",
+  "npm": "10.9.8",
+  "Chrome": "158.0.8127.88",
+  "DevTools_Lighthouse": "13.5.0 (Sep 18 2026), cabecera del bundle integrado local",
+  "measurement_Lighthouse": "13.6.0",
+  "standalone_axe_core": "4.14.1",
+  "Lighthouse_embedded_axe_core": "4.14.0 según environment.credits del LHR",
+  "installation": "Only independent LOCALAPPDATA RandomFates-QA/web-quality; 119 QA packages; no product dependency changes",
+  "Node_requirement_Lighthouse": ">=22.19",
+  "browser_modes": "Lighthouse: real installed Chrome headless, new launch per run. Manual/axe: temporary headed Chrome via CDP. No Playwright or Selenium suites invoked.",
+  "compatibility": "Node engine satisfied; actual Windows10/Chrome158 launches and all 18 Lighthouse audits completed. No claim of vendor certification for every OS/component combination."
+}

@@ -1,0 +1,64 @@
+{
+  "run_id": "RUN-20261128T225035-0500-2a6df7f9",
+  "case_id": "BB-API-002",
+  "state": "PASS",
+  "http_expected": 401,
+  "http_observed": 401,
+  "method": "GET",
+  "request_url": "http://127.0.0.1:13000/v1/auth/me",
+  "response_time_ms": 25,
+  "started_at": "2026-11-28T22:51:52.1676324-05:00",
+  "finished_at": "2026-11-28T22:51:55.2349312-05:00",
+  "cli_exit_code": 0,
+  "process_duration_ms": 3051,
+  "assertions": [
+    {
+      "uid": "nmYvJoFoqMkkbnSe2uH86",
+      "lhsExpr": "res.status",
+      "rhsExpr": "eq 401",
+      "rhsOperand": "401",
+      "operator": "eq",
+      "status": "pass"
+    },
+    {
+      "uid": "JVvv7NIB4t-id9ztug9SW",
+      "lhsExpr": "res.body.success",
+      "rhsExpr": "isFalsy",
+      "rhsOperand": "",
+      "operator": "isFalsy",
+      "status": "pass"
+    },
+    {
+      "uid": "9z4TeorKI2Y6W1wJfEbyv",
+      "lhsExpr": "res.body.message",
+      "rhsExpr": "isString",
+      "rhsOperand": "",
+      "operator": "isString",
+      "status": "pass"
+    }
+  ],
+  "tests": [
+    {
+      "description": "BB-API-002 | HTTP 401",
+      "status": "pass",
+      "uid": "n4aHLt52q3xoWXzKBGuO7"
+    },
+    {
+      "description": "BB-API-002 | JSON y sobre de respuesta",
+      "status": "pass",
+      "uid": "_uG2ZThRwzvE2eHCY5M-K"
+    },
+    {
+      "description": "BB-API-002 | Error funcional estructurado",
+      "status": "pass",
+      "uid": "Jf7fLRvdjTWs6Nxgdh4rJ"
+    }
+  ],
+  "supplemental_checks": {},
+  "reports": {
+    "json": "BB-API-002/results.json",
+    "junit": "BB-API-002/results.xml",
+    "html": "BB-API-002/results.html"
+  },
+  "warning": "toBrunoAuth failed: Unsupported auth type; no fatal, CLI exit 0"
+}

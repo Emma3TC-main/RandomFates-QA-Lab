@@ -1,0 +1,26 @@
+{
+  "backend": {
+    "path": "${LAB}/repos/randomfates-backend",
+    "commit": "48bf31ee32752bf9d6b7505928738b0c0cafc8aa",
+    "branch": "qa/lab-server",
+    "status_before": "",
+    "effective_lock": "package-lock.json",
+    "lockfileVersion": 3,
+    "input_sha256": {
+      "package.json": "82857383aa638f7609dc12444efe090b8191515d55ca5f0b2df048165fae33d1",
+      "package-lock.json": "31cb5a2a836c564d56fe6b258b49b084478e61ae09103403d82bcdf21d40eaa7"
+    }
+  },
+  "frontend": {
+    "path": "${LAB}/repos/random-fates-frontend",
+    "commit": "bd6e7931b03004384ae14fd6116dabe46f766d80",
+    "branch": "main",
+    "status_before": "",
+    "effective_lock": "package-lock.json",
+    "lockfileVersion": 3,
+    "input_sha256": {
+      "package.json": "a18d5512526ec41952a8e3a49474e3aaf3578662c5ca614e88f3d60615f0a319",
+      "package-lock.json": "a97956e8b8ba88fb1345d32b8ed99c6a0cd8d5e079d895e9f31ae2742cd3c2b9"
+    }
+  }
+}

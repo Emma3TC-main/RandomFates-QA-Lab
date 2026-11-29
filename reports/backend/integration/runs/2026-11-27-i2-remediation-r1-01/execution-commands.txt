@@ -1,0 +1,14 @@
+infra/i2/generate-env.sh (strict validation; no source)
+infra/i2/verify-ownership.sh --preflight
+docker compose config --quiet
+docker compose up -d --wait (I2 only)
+node scripts/i2-db-guard.cjs
+npx --no-install prisma validate
+npx --no-install prisma generate
+npx --no-install prisma migrate deploy
+node scripts/check-openapi-i2.cjs
+node scripts/check-openapi-i2-negative.cjs
+npx --no-install tsc -p tsconfig.json --noEmit
+npx --no-install tsc -p tsconfig.test.json --noEmit
+npx --no-install jest --config jest.integration.i2.config.cjs --ci --coverage --runInBand
+node scripts/i2-postgres-state.cjs --cleanup

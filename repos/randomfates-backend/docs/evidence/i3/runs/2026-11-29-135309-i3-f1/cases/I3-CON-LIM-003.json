@@ -1,0 +1,236 @@
+{
+  "caseId": "I3-CON-LIM-003",
+  "type": "AP",
+  "initial": {
+    "usage": 4
+  },
+  "requests": [
+    {
+      "status": 201,
+      "body": {
+        "success": true,
+        "message": "Sorteo ejecutado correctamente",
+        "data": {
+          "id": "93afd071-22d0-4413-9bb5-fe69f997b3fc",
+          "raffleId": "e0ee6051-6718-4475-a95f-fff040342bf5",
+          "status": "SUCCESS",
+          "seedHash": "80b5fc9ca2ace931526bb26681b5415e9af9d1878a8902dac5dd6cd9ee24106c",
+          "durationMs": 45,
+          "startedAt": "2026-11-29T18:53:37.677Z",
+          "finishedAt": "2026-11-29T18:53:37.705Z",
+          "raffle": {
+            "id": "e0ee6051-6718-4475-a95f-fff040342bf5",
+            "userId": "d41b6037-3b8d-47c6-91bb-e950104dbf19",
+            "title": "I3 execution limit A",
+            "description": null,
+            "type": "RANDOM_PICKER",
+            "state": "FINISHED",
+            "configuration": {},
+            "metrics": {
+              "prizes": 1,
+              "winners": 1,
+              "seedHash": "80b5fc9ca2ace931526bb26681b5415e9af9d1878a8902dac5dd6cd9ee24106c",
+              "participants": 1,
+              "fairnessPolicy": {
+                "recentWinnerWindow": 0,
+                "excludeRecentWinners": false
+              },
+              "lastExecutionId": "93afd071-22d0-4413-9bb5-fe69f997b3fc",
+              "randomEngineVersion": "UNIFORM_CRYPTO_SHUFFLE_V2"
+            },
+            "publicToken": null,
+            "isPublic": false,
+            "createdAt": "2026-11-29T18:53:37.574Z",
+            "updatedAt": "2026-11-29T18:53:37.699Z",
+            "deletedAt": null
+          },
+          "result": {
+            "id": "6786c21c-56d7-4b48-bedb-d89f0710c454",
+            "executionId": "93afd071-22d0-4413-9bb5-fe69f997b3fc",
+            "verificationHash": "5864ac7713dc6b52d22b4bc2dd41cafd92c93e028b06d54ca10b4390a9127452",
+            "createdAt": "2026-11-29T18:53:37.689Z",
+            "winners": [
+              {
+                "id": "cdd8931e-9e67-4c94-9154-03848b1b57b3",
+                "resultId": "6786c21c-56d7-4b48-bedb-d89f0710c454",
+                "participantId": "ea47fffe-73a5-4c33-8867-527e16a69caa",
+                "prizeId": "a78af01a-7848-40bd-a2bb-279a7b59ab71",
+                "position": 1,
+                "createdAt": "2026-11-29T18:53:37.689Z",
+                "participant": {
+                  "id": "ea47fffe-73a5-4c33-8867-527e16a69caa",
+                  "raffleId": "e0ee6051-6718-4475-a95f-fff040342bf5",
+                  "fullName": "I3 limit-exe-a",
+                  "identifier": "LIMIT-EXE-A",
+                  "email": null,
+                  "source": "MANUAL",
+                  "metadata": {},
+                  "createdAt": "2026-11-29T18:53:37.607Z",
+                  "updatedAt": "2026-11-29T18:53:37.607Z",
+                  "deletedAt": null
+                },
+                "prize": {
+                  "id": "a78af01a-7848-40bd-a2bb-279a7b59ab71",
+                  "raffleId": "e0ee6051-6718-4475-a95f-fff040342bf5",
+                  "name": "Limit prize A",
+                  "description": null,
+                  "quantity": 1,
+                  "createdAt": "2026-11-29T18:53:37.617Z"
+                }
+              }
+            ]
+          },
+          "events": [
+            {
+              "id": "d1684bee-7e85-4621-9ab9-3654517ed8ae",
+              "executionId": "93afd071-22d0-4413-9bb5-fe69f997b3fc",
+              "eventType": "ExecutionFinished",
+              "payload": {
+                "status": "SUCCESS"
+              },
+              "createdAt": "2026-11-29T18:53:37.708Z"
+            },
+            {
+              "id": "8db8ad7b-a82d-4f41-b8a0-e84710f1427a",
+              "executionId": "93afd071-22d0-4413-9bb5-fe69f997b3fc",
+              "eventType": "ExecutionStarted",
+              "payload": {
+                "status": "VALIDATING",
+                "raffleId": "e0ee6051-6718-4475-a95f-fff040342bf5"
+              },
+              "createdAt": "2026-11-29T18:53:37.681Z"
+            },
+            {
+              "id": "77d31011-5466-4acd-9d9a-9ec219f0a3f2",
+              "executionId": "93afd071-22d0-4413-9bb5-fe69f997b3fc",
+              "eventType": "ResultGenerated",
+              "payload": {
+                "resultId": "6786c21c-56d7-4b48-bedb-d89f0710c454",
+                "verificationHash": "5864ac7713dc6b52d22b4bc2dd41cafd92c93e028b06d54ca10b4390a9127452"
+              },
+              "createdAt": "2026-11-29T18:53:37.703Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "status": 201,
+      "body": {
+        "success": true,
+        "message": "Sorteo ejecutado correctamente",
+        "data": {
+          "id": "33bb2e02-1be2-4caf-b60f-be58322e6f68",
+          "raffleId": "c1cacaf6-2f6b-4f4d-a73b-394adbef435b",
+          "status": "SUCCESS",
+          "seedHash": "8b1938ee528e678377b748d99993e003dc28f691b8413de68fa2d79ad36e0c27",
+          "durationMs": 44,
+          "startedAt": "2026-11-29T18:53:37.678Z",
+          "finishedAt": "2026-11-29T18:53:37.708Z",
+          "raffle": {
+            "id": "c1cacaf6-2f6b-4f4d-a73b-394adbef435b",
+            "userId": "d41b6037-3b8d-47c6-91bb-e950104dbf19",
+            "title": "I3 execution limit B",
+            "description": null,
+            "type": "RANDOM_PICKER",
+            "state": "FINISHED",
+            "configuration": {},
+            "metrics": {
+              "prizes": 1,
+              "winners": 1,
+              "seedHash": "8b1938ee528e678377b748d99993e003dc28f691b8413de68fa2d79ad36e0c27",
+              "participants": 1,
+              "fairnessPolicy": {
+                "recentWinnerWindow": 0,
+                "excludeRecentWinners": false
+              },
+              "lastExecutionId": "33bb2e02-1be2-4caf-b60f-be58322e6f68",
+              "randomEngineVersion": "UNIFORM_CRYPTO_SHUFFLE_V2"
+            },
+            "publicToken": null,
+            "isPublic": false,
+            "createdAt": "2026-11-29T18:53:37.590Z",
+            "updatedAt": "2026-11-29T18:53:37.702Z",
+            "deletedAt": null
+          },
+          "result": {
+            "id": "534e2937-a84d-4f57-8e90-1c7705f3c09d",
+            "executionId": "33bb2e02-1be2-4caf-b60f-be58322e6f68",
+            "verificationHash": "f457f8d629a744afc390f405423b03178fb2090417bf0c1f443f518566308a46",
+            "createdAt": "2026-11-29T18:53:37.692Z",
+            "winners": [
+              {
+                "id": "60c63b62-a426-4a84-90ad-3a1518222374",
+                "resultId": "534e2937-a84d-4f57-8e90-1c7705f3c09d",
+                "participantId": "a34bcbc0-0e6a-49e1-bf52-6e7ce4867374",
+                "prizeId": "5b33d038-664c-4573-ba66-af0ed2c3cea4",
+                "position": 1,
+                "createdAt": "2026-11-29T18:53:37.692Z",
+                "participant": {
+                  "id": "a34bcbc0-0e6a-49e1-bf52-6e7ce4867374",
+                  "raffleId": "c1cacaf6-2f6b-4f4d-a73b-394adbef435b",
+                  "fullName": "I3 limit-exe-b",
+                  "identifier": "LIMIT-EXE-B",
+                  "email": null,
+                  "source": "MANUAL",
+                  "metadata": {},
+                  "createdAt": "2026-11-29T18:53:37.639Z",
+                  "updatedAt": "2026-11-29T18:53:37.639Z",
+                  "deletedAt": null
+                },
+                "prize": {
+                  "id": "5b33d038-664c-4573-ba66-af0ed2c3cea4",
+                  "raffleId": "c1cacaf6-2f6b-4f4d-a73b-394adbef435b",
+                  "name": "Limit prize B",
+                  "description": null,
+                  "quantity": 1,
+                  "createdAt": "2026-11-29T18:53:37.648Z"
+                }
+              }
+            ]
+          },
+          "events": [
+            {
+              "id": "0882b6a2-f92e-4b65-a8fe-6c567e409b69",
+              "executionId": "33bb2e02-1be2-4caf-b60f-be58322e6f68",
+              "eventType": "ExecutionFinished",
+              "payload": {
+                "status": "SUCCESS"
+              },
+              "createdAt": "2026-11-29T18:53:37.711Z"
+            },
+            {
+              "id": "fe006214-46b3-4344-871c-139ecdc0c3d0",
+              "executionId": "33bb2e02-1be2-4caf-b60f-be58322e6f68",
+              "eventType": "ExecutionStarted",
+              "payload": {
+                "status": "VALIDATING",
+                "raffleId": "c1cacaf6-2f6b-4f4d-a73b-394adbef435b"
+              },
+              "createdAt": "2026-11-29T18:53:37.682Z"
+            },
+            {
+              "id": "eea4fa7c-eb8e-4e04-9dea-b20d1f5d6c07",
+              "executionId": "33bb2e02-1be2-4caf-b60f-be58322e6f68",
+              "eventType": "ResultGenerated",
+              "payload": {
+                "resultId": "534e2937-a84d-4f57-8e90-1c7705f3c09d",
+                "verificationHash": "f457f8d629a744afc390f405423b03178fb2090417bf0c1f443f518566308a46"
+              },
+              "createdAt": "2026-11-29T18:53:37.706Z"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "final": {
+    "totalUsage": 6,
+    "metricRows": 1
+  },
+  "invariants": {
+    "maximumFive": false,
+    "oneMetricRow": true
+  },
+  "verdict": "FAIL"
+}

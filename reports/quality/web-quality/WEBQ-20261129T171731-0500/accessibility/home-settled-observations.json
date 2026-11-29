@@ -1,0 +1,177 @@
+{
+  "page": "home",
+  "url": "http://127.0.0.1:5173/",
+  "headings": [
+    {
+      "level": "H1",
+      "text": "RandomFates"
+    },
+    {
+      "level": "H1",
+      "text": "Sorteos digitales en tiempo real"
+    },
+    {
+      "level": "H2",
+      "text": "Todo lo que necesitas para sortear"
+    },
+    {
+      "level": "H3",
+      "text": "Participantes"
+    },
+    {
+      "level": "H3",
+      "text": "Transparencia"
+    },
+    {
+      "level": "H3",
+      "text": "Escalable"
+    },
+    {
+      "level": "H3",
+      "text": "Múltiples Premios"
+    },
+    {
+      "level": "H3",
+      "text": "Animaciones en Vivo"
+    },
+    {
+      "level": "H3",
+      "text": "Acceso Compartido"
+    },
+    {
+      "level": "H2",
+      "text": "2.4M+"
+    },
+    {
+      "level": "H2",
+      "text": "98K+"
+    },
+    {
+      "level": "H2",
+      "text": "99.9%"
+    },
+    {
+      "level": "H2",
+      "text": "120+"
+    },
+    {
+      "level": "H2",
+      "text": "Monitoreo en tiempo real"
+    },
+    {
+      "level": "H3",
+      "text": "Roulette #2041"
+    },
+    {
+      "level": "H3",
+      "text": "Slots #883"
+    },
+    {
+      "level": "H3",
+      "text": "Random Draw #712"
+    },
+    {
+      "level": "H2",
+      "text": "Comunidades que confían en RandomFates"
+    },
+    {
+      "level": "H2",
+      "text": "Del Excel manual a una plataforma transparente"
+    },
+    {
+      "level": "H3",
+      "text": "Problemas comunes"
+    },
+    {
+      "level": "H3",
+      "text": "Qué ofrece RandomFates"
+    },
+    {
+      "level": "H2",
+      "text": "Cuatro pasos hasta tu próximo ganador"
+    },
+    {
+      "level": "H3",
+      "text": "Crea tu sorteo"
+    },
+    {
+      "level": "H3",
+      "text": "Carga participantes"
+    },
+    {
+      "level": "H3",
+      "text": "Ejecuta en vivo"
+    },
+    {
+      "level": "H3",
+      "text": "Comparte resultados"
+    },
+    {
+      "level": "H3",
+      "text": "El frontend no decide el ganador"
+    },
+    {
+      "level": "H2",
+      "text": "Confianza por diseño"
+    },
+    {
+      "level": "H3",
+      "text": "¿Cómo se valida el resultado?"
+    },
+    {
+      "level": "H3",
+      "text": "¿Qué se almacena?"
+    },
+    {
+      "level": "H3",
+      "text": "¿Puedo exportarlo?"
+    },
+    {
+      "level": "H2",
+      "text": "Planes simples para empezar y escalar"
+    },
+    {
+      "level": "H3",
+      "text": "Free"
+    },
+    {
+      "level": "H3",
+      "text": "Premium Mensual"
+    },
+    {
+      "level": "H3",
+      "text": "Creator Pro"
+    },
+    {
+      "level": "H3",
+      "text": "Premium Anual"
+    },
+    {
+      "level": "H2",
+      "text": "¿Listo para tu próximo sorteo?"
+    },
+    {
+      "level": "H2",
+      "text": "RandomFates"
+    },
+    {
+      "level": "H3",
+      "text": "Plataforma"
+    }
+  ],
+  "forms": [],
+  "images": [
+    {
+      "alt": "RandomFates logo",
+      "src": "/static/media/Logo.ba6e5ee5808f1ffaf219.png"
+    },
+    {
+      "alt": "Random Fates Logo",
+      "src": "/static/media/Logo.ba6e5ee5808f1ffaf219.png"
+    },
+    {
+      "alt": "RandomFates logo",
+      "src": "/static/media/Logo.ba6e5ee5808f1ffaf219.png"
+    }
+  ]
+}

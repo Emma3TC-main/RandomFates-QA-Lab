@@ -1,0 +1,42 @@
+{
+  "id": "E2E-006",
+  "network": [
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:13001",
+      "path": "/v1/auth/login",
+      "status": 200,
+      "time": "2026-11-29T20:41:58.890Z"
+    }
+  ],
+  "console": [
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+    },
+    {
+      "type": "warning",
+      "text": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+    }
+  ],
+  "pageErrors": [],
+  "failedResources": [],
+  "blockedWrites": [],
+  "figures": [
+    {
+      "case": "E2E-006",
+      "action": "otp-challenge",
+      "expected": "Login crea desafío, requiere OTP",
+      "observed": "Pantalla OTP sin access token final",
+      "file": "E2E-006-otp-challenge.png"
+    }
+  ],
+  "checks": [
+    {
+      "assertion": "POST /auth/login devuelve 200 y desafío OTP, sin sesión final",
+      "result": "PASS"
+    }
+  ],
+  "status": "passed",
+  "durationMs": 1662
+}

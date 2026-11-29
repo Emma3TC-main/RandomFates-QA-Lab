@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-29T00:09:48.150468-05:00",
+  "existing_files_checked": 204,
+  "modified_or_removed_existing_files": [],
+  "yaml_files_unchanged": 88,
+  "historical_matrix_unchanged": true,
+  "historical_CLI_reports_unchanged": true,
+  "historical_scripts_unchanged": true,
+  "GUI_csv_separate": true,
+  "PNG_files": 12,
+  "all_PNG_opened": true,
+  "PNG_SHA256_verified": true,
+  "original_bruno_pid": 18124,
+  "capture_bruno_pid": 18404,
+  "capture_hwnd": 2163990,
+  "temporary_profile_removed": true
+}

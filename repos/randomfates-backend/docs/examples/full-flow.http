@@ -1,0 +1,87 @@
+### Health
+GET http://localhost:3000/v1/health
+
+### Register
+POST http://localhost:3000/v1/auth/register
+Content-Type: application/json
+
+{
+  "email": "{{syntheticEmail}}",
+  "password": "{{syntheticPassword}}"
+}
+
+### Login
+POST http://localhost:3000/v1/auth/login
+Content-Type: application/json
+
+{
+  "email": "{{syntheticEmail}}",
+  "password": "{{syntheticPassword}}"
+}
+
+### Verificar OTP de la cuenta sintética (no registrar el valor en evidencias)
+POST http://localhost:3000/v1/auth/otp/verify
+Content-Type: application/json
+
+{
+  "challengeToken": "{{challengeToken}}",
+  "otp": "{{syntheticOtp}}"
+}
+
+### Crear sorteo
+POST http://localhost:3000/v1/raffles
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "title": "Sorteo lanzamiento RandomFates",
+  "description": "Demo de ruleta verificable",
+  "type": "ROULETTE",
+  "configuration": {
+    "winnersCount": 1,
+    "animation": "roulette"
+  },
+  "isPublic": true
+}
+
+### Crear premio
+POST http://localhost:3000/v1/raffles/{{raffleId}}/prizes
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "name": "Gift card",
+  "description": "Premio principal",
+  "quantity": 1
+}
+
+### Crear participante manual (válido en Free)
+POST http://localhost:3000/v1/raffles/{{raffleId}}/participants
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "fullName": "Participante Sintético Uno",
+  "identifier": "I2-DEMO-001"
+}
+
+### Crear segundo participante manual
+POST http://localhost:3000/v1/raffles/{{raffleId}}/participants
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "fullName": "Participante Sintético Dos",
+  "identifier": "I2-DEMO-002"
+}
+
+### Publicar
+POST http://localhost:3000/v1/raffles/{{raffleId}}/publish
+Authorization: Bearer {{accessToken}}
+
+### Ejecutar
+POST http://localhost:3000/v1/raffles/{{raffleId}}/executions
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{}

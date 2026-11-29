@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<testsuites>
+  <testsuite name="BB-API-006 - Usuario UUID malformado" file="BB-API\01-Lectura\BB-API-006.yml" errors="0" failures="0" skipped="0" tests="6" timestamp="2026-11-29T04:35:53.826" hostname="DESKTOP-LFBN0IP" time="0.294">
+    <testcase name="res.status eq 400" status="pass" classname="BB-API\01-Lectura\BB-API-006" time="0.049"/>
+    <testcase name="res.body.success isFalsy" status="pass" classname="BB-API\01-Lectura\BB-API-006" time="0.049"/>
+    <testcase name="res.body.message isString" status="pass" classname="BB-API\01-Lectura\BB-API-006" time="0.049"/>
+    <testcase name="BB-API-006 | HTTP 400" status="pass" classname="BB-API\01-Lectura\BB-API-006" time="0.049"/>
+    <testcase name="BB-API-006 | JSON y sobre de respuesta" status="pass" classname="BB-API\01-Lectura\BB-API-006" time="0.049"/>
+    <testcase name="BB-API-006 | Error funcional estructurado" status="pass" classname="BB-API\01-Lectura\BB-API-006" time="0.049"/>
+  </testsuite>
+</testsuites>

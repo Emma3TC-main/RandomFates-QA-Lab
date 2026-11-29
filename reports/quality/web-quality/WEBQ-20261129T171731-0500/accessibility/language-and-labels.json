@@ -1,0 +1,25 @@
+{
+  "url": "http://127.0.0.1:5173/contact",
+  "lang": "en",
+  "bodyLanguageSample": "RandomFates",
+  "mainElements": 0,
+  "formLabels": [
+    {
+      "text": "Nombre",
+      "htmlFor": ""
+    },
+    {
+      "text": "Correo electrónico",
+      "htmlFor": ""
+    },
+    {
+      "text": "Mensaje",
+      "htmlFor": ""
+    }
+  ],
+  "placeholders": [
+    "Tu nombre",
+    "correo@ejemplo.com",
+    "Escribe tu mensaje..."
+  ]
+}

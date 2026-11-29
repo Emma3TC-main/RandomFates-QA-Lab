@@ -1,0 +1,27 @@
+BB-API\01-Lectura\BB-API-017 (403 Forbidden) - 22 ms
+Tests
+   ✓ BB-API-017 | HTTP 403
+   ✓ BB-API-017 | JSON y sobre de respuesta
+   ✓ BB-API-017 | Error funcional estructurado
+Assertions
+   ✓ res.status: eq 403
+   ✓ res.body.success: isFalsy
+   ✓ res.body.message: isString
+
+📊 Execution Summary
+┌───────────────┬──────────────┐
+│ Metric        │    Result    │
+├───────────────┼──────────────┤
+│ Status        │    ✓ PASS    │
+├───────────────┼──────────────┤
+│ Requests      │ 1 (1 Passed) │
+├───────────────┼──────────────┤
+│ Tests         │     3/3      │
+├───────────────┼──────────────┤
+│ Assertions    │     3/3      │
+├───────────────┼──────────────┤
+│ Duration (ms) │     292      │
+└───────────────┴──────────────┘
+Wrote html results to [PRIVATE_TEMP]\BB-API-017\results.html
+Wrote json results to [PRIVATE_TEMP]\BB-API-017\results.json
+Wrote junit results to [PRIVATE_TEMP]\BB-API-017\results.xml

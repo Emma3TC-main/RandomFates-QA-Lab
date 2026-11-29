@@ -1,0 +1,19 @@
+{
+  "run_id": "BLACKBOX-20261128T233214-0500-343add28",
+  "native_reports_sanitized": 27,
+  "native_assertions_pass": 27,
+  "native_tests_pass": 29,
+  "junit_checks_pass": 56,
+  "verdicts_preserved": true,
+  "headers_and_bodies_omitted": true,
+  "private_result_reference_redacted_in_urls": true,
+  "local_private_removed": true,
+  "original_source_files_unchanged_before_matrix_update": 127,
+  "yaml_files_unchanged": 88,
+  "matrix_totals": {
+    "PASS": 12,
+    "BLOCKED": 5,
+    "NOT_EXECUTED": 8
+  },
+  "admin_mfa_age_seconds": 0.489
+}

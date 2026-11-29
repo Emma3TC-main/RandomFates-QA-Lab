@@ -1,0 +1,1504 @@
+{
+  "case": "SIDE-008",
+  "attempt": "attempt1",
+  "test_id": "de47d992-48b2-5b2a-8ef6-43adb19a893e",
+  "test_name": "SIDE-008 | Recuperación desde NotFound por historial",
+  "startUTC": "2026-11-29T21:47:00.589910+00:00",
+  "endUTC": "2026-11-29T21:47:02.171556+00:00",
+  "wall_time_ms": 1582,
+  "native": {
+    "status": "idle",
+    "result": {
+      "state": "passed",
+      "lastCommand": {
+        "command": "assert",
+        "target": "observedPath",
+        "value": "/contact",
+        "id": "2e648c99-6cab-5382-bab2-a58f959999ac"
+      }
+    },
+    "playback": {
+      "commands": {
+        "a52436f4-7810-5e90-b961-1a5e394ace36": {
+          "id": "a52436f4-7810-5e90-b961-1a5e394ace36",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/register",
+            "value": "",
+            "id": "a52436f4-7810-5e90-b961-1a5e394ace36"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "f7f7acff-f5b4-5512-af60-6132437fc28d": {
+          "id": "f7f7acff-f5b4-5512-af60-6132437fc28d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[name=\"email\"]",
+            "value": "",
+            "id": "f7f7acff-f5b4-5512-af60-6132437fc28d"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "e9701697-d512-5f84-9f46-f76af70d1aef": {
+          "id": "e9701697-d512-5f84-9f46-f76af70d1aef",
+          "callstackIndex": 0,
+          "command": {
+            "command": "click",
+            "target": "css=form button",
+            "value": "",
+            "id": "e9701697-d512-5f84-9f46-f76af70d1aef"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "411aa2f7-d84b-5406-ab43-ac7c15eac5b5": {
+          "id": "411aa2f7-d84b-5406-ab43-ac7c15eac5b5",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+            "value": "",
+            "id": "411aa2f7-d84b-5406-ab43-ac7c15eac5b5"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "8b8137a3-28ac-58f5-9e78-7ba5776b5c48": {
+          "id": "8b8137a3-28ac-58f5-9e78-7ba5776b5c48",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertText",
+            "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+            "value": "Completa correo, contraseña y confirmación.",
+            "id": "8b8137a3-28ac-58f5-9e78-7ba5776b5c48"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "9835094e-5012-56b0-93a5-e39eb0772c1f": {
+          "id": "9835094e-5012-56b0-93a5-e39eb0772c1f",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "9835094e-5012-56b0-93a5-e39eb0772c1f"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c": {
+          "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/register",
+            "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c"
+          },
+          "state": "passed",
+          "testID": "86e1f09b-1110-5b2f-9c62-176970976236"
+        },
+        "8fc7a699-3fa2-55b2-8717-f5a098cb5937": {
+          "id": "8fc7a699-3fa2-55b2-8717-f5a098cb5937",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/register",
+            "value": "",
+            "id": "8fc7a699-3fa2-55b2-8717-f5a098cb5937"
+          },
+          "state": "passed",
+          "testID": "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e"
+        },
+        "45ba3879-a7df-525b-bd14-e36508e8519f": {
+          "id": "45ba3879-a7df-525b-bd14-e36508e8519f",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[name=\"email\"]",
+            "value": "",
+            "id": "45ba3879-a7df-525b-bd14-e36508e8519f"
+          },
+          "state": "passed",
+          "testID": "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e"
+        },
+        "9ab2ca2f-9409-5647-9a48-76ff8fd1fdfe": {
+          "id": "9ab2ca2f-9409-5647-9a48-76ff8fd1fdfe",
+          "callstackIndex": 0,
+          "command": {
+            "command": "type",
+            "target": "css=input[name=\"email\"]",
+            "value": "sin-arroba",
+            "id": "9ab2ca2f-9409-5647-9a48-76ff8fd1fdfe"
+          },
+          "state": "passed",
+          "testID": "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e"
+        },
+        "4a4711d0-15e1-51f7-955d-e594fd35fb26": {
+          "id": "4a4711d0-15e1-51f7-955d-e594fd35fb26",
+          "callstackIndex": 0,
+          "command": {
+            "command": "click",
+            "target": "css=form button",
+            "value": "",
+            "id": "4a4711d0-15e1-51f7-955d-e594fd35fb26"
+          },
+          "state": "passed",
+          "testID": "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e"
+        },
+        "31165e81-590f-5349-960c-2e3aa7a8f9e7": {
+          "id": "31165e81-590f-5349-960c-2e3aa7a8f9e7",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return document.querySelector(\"input[name=email]\").validity.typeMismatch;",
+            "value": "typeMismatch",
+            "id": "31165e81-590f-5349-960c-2e3aa7a8f9e7"
+          },
+          "state": "passed",
+          "testID": "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e"
+        },
+        "fdc29180-1de3-54a2-afdb-a5b7506e69c3": {
+          "id": "fdc29180-1de3-54a2-afdb-a5b7506e69c3",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "typeMismatch",
+            "value": "true",
+            "id": "fdc29180-1de3-54a2-afdb-a5b7506e69c3"
+          },
+          "state": "passed",
+          "testID": "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e"
+        },
+        "0fce3a0c-ce87-5e6e-b4e6-d89a31802c96": {
+          "id": "0fce3a0c-ce87-5e6e-b4e6-d89a31802c96",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return document.querySelector(\"input[name=email]\").validationMessage.length > 0;",
+            "value": "nativeMessage",
+            "id": "0fce3a0c-ce87-5e6e-b4e6-d89a31802c96"
+          },
+          "state": "passed",
+          "testID": "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e"
+        },
+        "269cc21f-f8a5-54e4-a937-feacfb56421c": {
+          "id": "269cc21f-f8a5-54e4-a937-feacfb56421c",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "nativeMessage",
+            "value": "true",
+            "id": "269cc21f-f8a5-54e4-a937-feacfb56421c"
+          },
+          "state": "passed",
+          "testID": "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e"
+        },
+        "d02cc294-04f4-5f92-871e-5ef3f52f18db": {
+          "id": "d02cc294-04f4-5f92-871e-5ef3f52f18db",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "d02cc294-04f4-5f92-871e-5ef3f52f18db"
+          },
+          "state": "passed",
+          "testID": "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e"
+        },
+        "cedd7300-5d07-5bd5-befe-847e49bec491": {
+          "id": "cedd7300-5d07-5bd5-befe-847e49bec491",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/register",
+            "id": "cedd7300-5d07-5bd5-befe-847e49bec491"
+          },
+          "state": "passed",
+          "testID": "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e"
+        },
+        "7a036abe-1443-59e2-bf5c-1776a04c4a3b": {
+          "id": "7a036abe-1443-59e2-bf5c-1776a04c4a3b",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/register",
+            "value": "",
+            "id": "7a036abe-1443-59e2-bf5c-1776a04c4a3b"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "79d0c89e-7003-55f6-8ef5-438f7e00befe": {
+          "id": "79d0c89e-7003-55f6-8ef5-438f7e00befe",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[name=\"email\"]",
+            "value": "",
+            "id": "79d0c89e-7003-55f6-8ef5-438f7e00befe"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "bc35f3bb-188a-51e2-af62-2d36d754e4ce": {
+          "id": "bc35f3bb-188a-51e2-af62-2d36d754e4ce",
+          "callstackIndex": 0,
+          "command": {
+            "command": "type",
+            "target": "css=input[name=\"email\"]",
+            "value": "sin-arroba",
+            "id": "bc35f3bb-188a-51e2-af62-2d36d754e4ce"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "d284d9b2-563c-53fb-9d41-96c6a7b26526": {
+          "id": "d284d9b2-563c-53fb-9d41-96c6a7b26526",
+          "callstackIndex": 0,
+          "command": {
+            "command": "click",
+            "target": "css=form button",
+            "value": "",
+            "id": "d284d9b2-563c-53fb-9d41-96c6a7b26526"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "8ee10272-c6e7-5c7a-8823-7019c6c148cf": {
+          "id": "8ee10272-c6e7-5c7a-8823-7019c6c148cf",
+          "callstackIndex": 0,
+          "command": {
+            "command": "type",
+            "target": "css=input[name=\"email\"]",
+            "value": "side.consultoria@example.invalid",
+            "id": "8ee10272-c6e7-5c7a-8823-7019c6c148cf"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "fa2d9549-55fd-5b06-8744-a5ae37793872": {
+          "id": "fa2d9549-55fd-5b06-8744-a5ae37793872",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return document.querySelector(\"input[name=email]\").validity.valid;",
+            "value": "emailValid",
+            "id": "fa2d9549-55fd-5b06-8744-a5ae37793872"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "87b5dc5a-4ed4-54c0-91fc-17fa47ec8d88": {
+          "id": "87b5dc5a-4ed4-54c0-91fc-17fa47ec8d88",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "emailValid",
+            "value": "true",
+            "id": "87b5dc5a-4ed4-54c0-91fc-17fa47ec8d88"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "90cbeb1f-4c6d-5432-adeb-e6943b4398b5": {
+          "id": "90cbeb1f-4c6d-5432-adeb-e6943b4398b5",
+          "callstackIndex": 0,
+          "command": {
+            "command": "click",
+            "target": "css=form button",
+            "value": "",
+            "id": "90cbeb1f-4c6d-5432-adeb-e6943b4398b5"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "ec9f6a12-8b2d-5fa7-9484-9c84c99f5166": {
+          "id": "ec9f6a12-8b2d-5fa7-9484-9c84c99f5166",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+            "value": "",
+            "id": "ec9f6a12-8b2d-5fa7-9484-9c84c99f5166"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "d90bd18a-cec2-558a-b2fb-d10e0ab70782": {
+          "id": "d90bd18a-cec2-558a-b2fb-d10e0ab70782",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertText",
+            "target": "xpath=//div[text()=\"Completa correo, contraseña y confirmación.\"]",
+            "value": "Completa correo, contraseña y confirmación.",
+            "id": "d90bd18a-cec2-558a-b2fb-d10e0ab70782"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "5c1ed52a-d4e8-5e82-b154-8d04448c9eab": {
+          "id": "5c1ed52a-d4e8-5e82-b154-8d04448c9eab",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertValue",
+            "target": "css=input[name=\"email\"]",
+            "value": "side.consultoria@example.invalid",
+            "id": "5c1ed52a-d4e8-5e82-b154-8d04448c9eab"
+          },
+          "state": "passed",
+          "testID": "52b03e06-b5e8-50d9-959b-025a2d1ce90a"
+        },
+        "60b9bec0-c465-59d3-ac93-af78b5148963": {
+          "id": "60b9bec0-c465-59d3-ac93-af78b5148963",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/register",
+            "value": "",
+            "id": "60b9bec0-c465-59d3-ac93-af78b5148963"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "136f0ce0-4a53-5351-97bc-b4c0860c349d": {
+          "id": "136f0ce0-4a53-5351-97bc-b4c0860c349d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[name=\"email\"]",
+            "value": "",
+            "id": "136f0ce0-4a53-5351-97bc-b4c0860c349d"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "3165177f-d794-555b-94f2-98b9e8f182de": {
+          "id": "3165177f-d794-555b-94f2-98b9e8f182de",
+          "callstackIndex": 0,
+          "command": {
+            "command": "type",
+            "target": "css=input[name=\"email\"]",
+            "value": "side.consultoria@example.invalid",
+            "id": "3165177f-d794-555b-94f2-98b9e8f182de"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "7c1a1649-8936-537e-af66-316fd8ee129f": {
+          "id": "7c1a1649-8936-537e-af66-316fd8ee129f",
+          "callstackIndex": 0,
+          "command": {
+            "command": "type",
+            "target": "css=input[name=\"password\"]",
+            "value": "Negativa8A",
+            "id": "7c1a1649-8936-537e-af66-316fd8ee129f"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "490cc08e-8576-536a-9727-0df5818e322d": {
+          "id": "490cc08e-8576-536a-9727-0df5818e322d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "type",
+            "target": "css=input[name=\"confirmPassword\"]",
+            "value": "Negativa8B",
+            "id": "490cc08e-8576-536a-9727-0df5818e322d"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "18647b08-1db6-57e5-8307-d7b9ef94c7fd": {
+          "id": "18647b08-1db6-57e5-8307-d7b9ef94c7fd",
+          "callstackIndex": 0,
+          "command": {
+            "command": "click",
+            "target": "css=form button",
+            "value": "",
+            "id": "18647b08-1db6-57e5-8307-d7b9ef94c7fd"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "25842d50-91ea-5425-91ca-fa39f5f12bc3": {
+          "id": "25842d50-91ea-5425-91ca-fa39f5f12bc3",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//div[text()=\"Las contraseñas no coinciden.\"]",
+            "value": "",
+            "id": "25842d50-91ea-5425-91ca-fa39f5f12bc3"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "c2067a64-8da3-5ad0-b4db-26c63f53b15d": {
+          "id": "c2067a64-8da3-5ad0-b4db-26c63f53b15d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertText",
+            "target": "xpath=//div[text()=\"Las contraseñas no coinciden.\"]",
+            "value": "Las contraseñas no coinciden.",
+            "id": "c2067a64-8da3-5ad0-b4db-26c63f53b15d"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "8ee401d7-f9e6-590f-a436-b0e8a8aee457": {
+          "id": "8ee401d7-f9e6-590f-a436-b0e8a8aee457",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertValue",
+            "target": "css=input[name=\"email\"]",
+            "value": "side.consultoria@example.invalid",
+            "id": "8ee401d7-f9e6-590f-a436-b0e8a8aee457"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "8f2c099c-d24a-5d1b-822e-8946a777f02a": {
+          "id": "8f2c099c-d24a-5d1b-822e-8946a777f02a",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertValue",
+            "target": "css=input[name=\"password\"]",
+            "value": "Negativa8A",
+            "id": "8f2c099c-d24a-5d1b-822e-8946a777f02a"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "d84133ef-85cf-5dba-bbd9-2fe6240181bc": {
+          "id": "d84133ef-85cf-5dba-bbd9-2fe6240181bc",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertValue",
+            "target": "css=input[name=\"confirmPassword\"]",
+            "value": "Negativa8B",
+            "id": "d84133ef-85cf-5dba-bbd9-2fe6240181bc"
+          },
+          "state": "passed",
+          "testID": "d9b79d4a-026d-5834-afc1-02fa037e53fa"
+        },
+        "7f5d10be-7cb7-5843-8e57-28eff12c7c4e": {
+          "id": "7f5d10be-7cb7-5843-8e57-28eff12c7c4e",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/about",
+            "value": "",
+            "id": "7f5d10be-7cb7-5843-8e57-28eff12c7c4e"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "233a3436-89dc-5440-af3e-685e49928c92": {
+          "id": "233a3436-89dc-5440-af3e-685e49928c92",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//h1[contains(normalize-space(.),\"Conoce\")]",
+            "value": "",
+            "id": "233a3436-89dc-5440-af3e-685e49928c92"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "df6be818-65c8-5cd9-b85a-b4f93215d540": {
+          "id": "df6be818-65c8-5cd9-b85a-b4f93215d540",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/contact",
+            "value": "",
+            "id": "df6be818-65c8-5cd9-b85a-b4f93215d540"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "16cf7e14-9d91-5e7c-9bc8-40b2243db16c": {
+          "id": "16cf7e14-9d91-5e7c-9bc8-40b2243db16c",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "16cf7e14-9d91-5e7c-9bc8-40b2243db16c"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "b7c09785-c767-55da-8be8-6013c2b6e7b6": {
+          "id": "b7c09785-c767-55da-8be8-6013c2b6e7b6",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "history.back();",
+            "value": "",
+            "id": "b7c09785-c767-55da-8be8-6013c2b6e7b6"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "b067c9a7-9190-55f5-b884-1a7bf0cc77af": {
+          "id": "b067c9a7-9190-55f5-b884-1a7bf0cc77af",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//h1[contains(normalize-space(.),\"Conoce\")]",
+            "value": "",
+            "id": "b067c9a7-9190-55f5-b884-1a7bf0cc77af"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "26815283-f1bf-5cd6-8a93-d26d196f8d36": {
+          "id": "26815283-f1bf-5cd6-8a93-d26d196f8d36",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "26815283-f1bf-5cd6-8a93-d26d196f8d36"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "15c41b38-442c-5033-ad9f-e60f6cdb7029": {
+          "id": "15c41b38-442c-5033-ad9f-e60f6cdb7029",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/about",
+            "id": "15c41b38-442c-5033-ad9f-e60f6cdb7029"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "cfa29c2e-c7f3-5c96-ac2b-970070c43a5c": {
+          "id": "cfa29c2e-c7f3-5c96-ac2b-970070c43a5c",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "history.forward();",
+            "value": "",
+            "id": "cfa29c2e-c7f3-5c96-ac2b-970070c43a5c"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "70ef4eb6-1f41-5d7a-bcc2-02914898a5cb": {
+          "id": "70ef4eb6-1f41-5d7a-bcc2-02914898a5cb",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "70ef4eb6-1f41-5d7a-bcc2-02914898a5cb"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "695c2da7-bcfc-573c-86e5-83b8997a0175": {
+          "id": "695c2da7-bcfc-573c-86e5-83b8997a0175",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "695c2da7-bcfc-573c-86e5-83b8997a0175"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "f77dd610-491c-551a-b854-6c954c148330": {
+          "id": "f77dd610-491c-551a-b854-6c954c148330",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/contact",
+            "id": "f77dd610-491c-551a-b854-6c954c148330"
+          },
+          "state": "passed",
+          "testID": "2bde6fa0-6348-5fac-a8fc-60daca86fde3"
+        },
+        "60490c1f-1c68-57df-804e-3cdadb7eb24d": {
+          "id": "60490c1f-1c68-57df-804e-3cdadb7eb24d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/about",
+            "value": "",
+            "id": "60490c1f-1c68-57df-804e-3cdadb7eb24d"
+          },
+          "state": "passed",
+          "testID": "dee2d26d-c701-5f77-bfba-6cac5182618c"
+        },
+        "49f3f11f-cf89-5c2b-a038-bd729f23a7e4": {
+          "id": "49f3f11f-cf89-5c2b-a038-bd729f23a7e4",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//h1[contains(normalize-space(.),\"Conoce\")]",
+            "value": "",
+            "id": "49f3f11f-cf89-5c2b-a038-bd729f23a7e4"
+          },
+          "state": "passed",
+          "testID": "dee2d26d-c701-5f77-bfba-6cac5182618c"
+        },
+        "3eacf674-9af9-5100-8c14-673ea7be54ec": {
+          "id": "3eacf674-9af9-5100-8c14-673ea7be54ec",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "setTimeout(() => location.reload(), 0); return true;",
+            "value": "",
+            "id": "3eacf674-9af9-5100-8c14-673ea7be54ec"
+          },
+          "state": "passed",
+          "testID": "dee2d26d-c701-5f77-bfba-6cac5182618c"
+        },
+        "c608bff9-1a5d-58aa-8246-f9da1ac1a646": {
+          "id": "c608bff9-1a5d-58aa-8246-f9da1ac1a646",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//h1[contains(normalize-space(.),\"Conoce\")]",
+            "value": "",
+            "id": "c608bff9-1a5d-58aa-8246-f9da1ac1a646"
+          },
+          "state": "passed",
+          "testID": "dee2d26d-c701-5f77-bfba-6cac5182618c"
+        },
+        "9f4e5c77-e45e-51ab-8e73-f7cc532acae1": {
+          "id": "9f4e5c77-e45e-51ab-8e73-f7cc532acae1",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return performance.getEntriesByType(\"navigation\")[0].type;",
+            "value": "navigationType",
+            "id": "9f4e5c77-e45e-51ab-8e73-f7cc532acae1"
+          },
+          "state": "passed",
+          "testID": "dee2d26d-c701-5f77-bfba-6cac5182618c"
+        },
+        "6d57e63f-86ff-52d8-96ce-6fa0fe1852b6": {
+          "id": "6d57e63f-86ff-52d8-96ce-6fa0fe1852b6",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "navigationType",
+            "value": "reload",
+            "id": "6d57e63f-86ff-52d8-96ce-6fa0fe1852b6"
+          },
+          "state": "passed",
+          "testID": "dee2d26d-c701-5f77-bfba-6cac5182618c"
+        },
+        "8506b894-1c68-5079-a78a-b27e6af3a88c": {
+          "id": "8506b894-1c68-5079-a78a-b27e6af3a88c",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "8506b894-1c68-5079-a78a-b27e6af3a88c"
+          },
+          "state": "passed",
+          "testID": "dee2d26d-c701-5f77-bfba-6cac5182618c"
+        },
+        "adf46b7f-f23f-5f87-b2be-7676efd742a8": {
+          "id": "adf46b7f-f23f-5f87-b2be-7676efd742a8",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/about",
+            "id": "adf46b7f-f23f-5f87-b2be-7676efd742a8"
+          },
+          "state": "passed",
+          "testID": "dee2d26d-c701-5f77-bfba-6cac5182618c"
+        },
+        "bd4591fb-45a4-51c6-b76f-b8b57494c2cc": {
+          "id": "bd4591fb-45a4-51c6-b76f-b8b57494c2cc",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/register",
+            "value": "",
+            "id": "bd4591fb-45a4-51c6-b76f-b8b57494c2cc"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "6f366c2b-643a-59d1-b9d0-fb41de2df091": {
+          "id": "6f366c2b-643a-59d1-b9d0-fb41de2df091",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[name=\"email\"]",
+            "value": "",
+            "id": "6f366c2b-643a-59d1-b9d0-fb41de2df091"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "f8738cee-a50a-5bdb-b8e7-17eb330f85d1": {
+          "id": "f8738cee-a50a-5bdb-b8e7-17eb330f85d1",
+          "callstackIndex": 0,
+          "command": {
+            "command": "type",
+            "target": "css=input[name=\"email\"]",
+            "value": "side.consultoria@example.invalid",
+            "id": "f8738cee-a50a-5bdb-b8e7-17eb330f85d1"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "2a799597-bf9c-5a3f-89b6-55f6da624f45": {
+          "id": "2a799597-bf9c-5a3f-89b6-55f6da624f45",
+          "callstackIndex": 0,
+          "command": {
+            "command": "click",
+            "target": "linkText=Inicia sesión",
+            "value": "",
+            "id": "2a799597-bf9c-5a3f-89b6-55f6da624f45"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "ba5ea690-2ddf-5fab-8a5b-93aecece69b8": {
+          "id": "ba5ea690-2ddf-5fab-8a5b-93aecece69b8",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[type=\"password\"]",
+            "value": "",
+            "id": "ba5ea690-2ddf-5fab-8a5b-93aecece69b8"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "971400c0-f81f-5833-9582-1df96819324a": {
+          "id": "971400c0-f81f-5833-9582-1df96819324a",
+          "callstackIndex": 0,
+          "command": {
+            "command": "type",
+            "target": "css=input[type=\"password\"]",
+            "value": "",
+            "id": "971400c0-f81f-5833-9582-1df96819324a"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "1d778dc8-e390-5271-bf1e-37ef1599dafb": {
+          "id": "1d778dc8-e390-5271-bf1e-37ef1599dafb",
+          "callstackIndex": 0,
+          "command": {
+            "command": "type",
+            "target": "css=input[type=\"email\"]",
+            "value": "",
+            "id": "1d778dc8-e390-5271-bf1e-37ef1599dafb"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "3cf4d9b0-7076-5815-b401-09b208942fcb": {
+          "id": "3cf4d9b0-7076-5815-b401-09b208942fcb",
+          "callstackIndex": 0,
+          "command": {
+            "command": "click",
+            "target": "linkText=Registrar nueva cuenta",
+            "value": "",
+            "id": "3cf4d9b0-7076-5815-b401-09b208942fcb"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "9bfcbd0d-b216-57d3-9926-a56d64e08cd0": {
+          "id": "9bfcbd0d-b216-57d3-9926-a56d64e08cd0",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[name=\"confirmPassword\"]",
+            "value": "",
+            "id": "9bfcbd0d-b216-57d3-9926-a56d64e08cd0"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "44de7585-0d17-5acf-93cb-0b409954b388": {
+          "id": "44de7585-0d17-5acf-93cb-0b409954b388",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertValue",
+            "target": "css=input[name=\"email\"]",
+            "value": "",
+            "id": "44de7585-0d17-5acf-93cb-0b409954b388"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "439e5098-9d31-5e57-824b-c30868cef56c": {
+          "id": "439e5098-9d31-5e57-824b-c30868cef56c",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertValue",
+            "target": "css=input[name=\"password\"]",
+            "value": "",
+            "id": "439e5098-9d31-5e57-824b-c30868cef56c"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "20f744c4-8482-5203-8f24-8f4d470b62c8": {
+          "id": "20f744c4-8482-5203-8f24-8f4d470b62c8",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertValue",
+            "target": "css=input[name=\"confirmPassword\"]",
+            "value": "",
+            "id": "20f744c4-8482-5203-8f24-8f4d470b62c8"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "644c7b33-d85d-5933-9b9f-c7e5b0fb5f47": {
+          "id": "644c7b33-d85d-5933-9b9f-c7e5b0fb5f47",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "644c7b33-d85d-5933-9b9f-c7e5b0fb5f47"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "cf0b65d5-60be-5092-8fe7-cc98bb88f3e6": {
+          "id": "cf0b65d5-60be-5092-8fe7-cc98bb88f3e6",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/register",
+            "id": "cf0b65d5-60be-5092-8fe7-cc98bb88f3e6"
+          },
+          "state": "passed",
+          "testID": "339f52fc-2723-5788-be57-4492a9e2d4d0"
+        },
+        "53f9b7c2-948f-51f4-80ad-515ecab76e8f": {
+          "id": "53f9b7c2-948f-51f4-80ad-515ecab76e8f",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/contact",
+            "value": "",
+            "id": "53f9b7c2-948f-51f4-80ad-515ecab76e8f"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        },
+        "888c1820-ab54-58ce-b777-66c90fab8615": {
+          "id": "888c1820-ab54-58ce-b777-66c90fab8615",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "888c1820-ab54-58ce-b777-66c90fab8615"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        },
+        "750b4166-5095-5984-81ed-3408430d6ab3": {
+          "id": "750b4166-5095-5984-81ed-3408430d6ab3",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/qa-side-ruta-inexistente",
+            "value": "",
+            "id": "750b4166-5095-5984-81ed-3408430d6ab3"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        },
+        "2bc7f366-6ff3-51ba-98f6-1cf687e4ba8d": {
+          "id": "2bc7f366-6ff3-51ba-98f6-1cf687e4ba8d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//h1[contains(.,\"Esta ruleta\")]",
+            "value": "",
+            "id": "2bc7f366-6ff3-51ba-98f6-1cf687e4ba8d"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        },
+        "f26d967b-c2b7-51dc-8a89-45257a3930d6": {
+          "id": "f26d967b-c2b7-51dc-8a89-45257a3930d6",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "history.back();",
+            "value": "",
+            "id": "f26d967b-c2b7-51dc-8a89-45257a3930d6"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        },
+        "23497557-d8f6-5432-a5bb-78edd0471680": {
+          "id": "23497557-d8f6-5432-a5bb-78edd0471680",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "23497557-d8f6-5432-a5bb-78edd0471680"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        },
+        "4e090c8d-d91e-53cb-bd83-ec80ded88e11": {
+          "id": "4e090c8d-d91e-53cb-bd83-ec80ded88e11",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertElementPresent",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "4e090c8d-d91e-53cb-bd83-ec80ded88e11"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        },
+        "293c3578-eeab-5ead-bd2c-da0e6f7410a8": {
+          "id": "293c3578-eeab-5ead-bd2c-da0e6f7410a8",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "293c3578-eeab-5ead-bd2c-da0e6f7410a8"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        },
+        "2e648c99-6cab-5382-bab2-a58f959999ac": {
+          "id": "2e648c99-6cab-5382-bab2-a58f959999ac",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/contact",
+            "id": "2e648c99-6cab-5382-bab2-a58f959999ac"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      },
+      "currentIndex": -1,
+      "currentTestIndex": 0,
+      "stopIndex": -1,
+      "tests": [],
+      "testResults": {
+        "86e1f09b-1110-5b2f-9c62-176970976236": {
+          "state": "passed",
+          "lastCommand": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/register",
+            "id": "e0f05d66-bc97-58e2-ad7b-a85cd3a3d98c"
+          }
+        },
+        "e3b1b6dc-04d2-5ed1-bec8-50a84f19d54e": {
+          "state": "passed",
+          "lastCommand": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/register",
+            "id": "cedd7300-5d07-5bd5-befe-847e49bec491"
+          }
+        },
+        "52b03e06-b5e8-50d9-959b-025a2d1ce90a": {
+          "state": "passed",
+          "lastCommand": {
+            "command": "assertValue",
+            "target": "css=input[name=\"email\"]",
+            "value": "side.consultoria@example.invalid",
+            "id": "5c1ed52a-d4e8-5e82-b154-8d04448c9eab"
+          }
+        },
+        "d9b79d4a-026d-5834-afc1-02fa037e53fa": {
+          "state": "passed",
+          "lastCommand": {
+            "command": "assertValue",
+            "target": "css=input[name=\"confirmPassword\"]",
+            "value": "Negativa8B",
+            "id": "d84133ef-85cf-5dba-bbd9-2fe6240181bc"
+          }
+        },
+        "2bde6fa0-6348-5fac-a8fc-60daca86fde3": {
+          "state": "passed",
+          "lastCommand": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/contact",
+            "id": "f77dd610-491c-551a-b854-6c954c148330"
+          }
+        },
+        "dee2d26d-c701-5f77-bfba-6cac5182618c": {
+          "state": "passed",
+          "lastCommand": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/about",
+            "id": "adf46b7f-f23f-5f87-b2be-7676efd742a8"
+          }
+        },
+        "339f52fc-2723-5788-be57-4492a9e2d4d0": {
+          "state": "passed",
+          "lastCommand": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/register",
+            "id": "cf0b65d5-60be-5092-8fe7-cc98bb88f3e6"
+          }
+        },
+        "de47d992-48b2-5b2a-8ef6-43adb19a893e": {
+          "state": "passed",
+          "lastCommand": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/contact",
+            "id": "2e648c99-6cab-5382-bab2-a58f959999ac"
+          }
+        }
+      }
+    },
+    "activeTest": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+  },
+  "native_events": [
+    {
+      "kind": "onPlayUpdate",
+      "timeUTC": "2026-11-29T21:47:01.023Z",
+      "args": [
+        {
+          "state": "prep",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e",
+          "intermediate": false
+        }
+      ]
+    },
+    {
+      "kind": "onPlayUpdate",
+      "timeUTC": "2026-11-29T21:47:01.083Z",
+      "args": [
+        {
+          "state": "playing",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e",
+          "intermediate": false
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.113Z",
+      "args": [
+        {
+          "id": "53f9b7c2-948f-51f4-80ad-515ecab76e8f",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/contact",
+            "value": "",
+            "id": "53f9b7c2-948f-51f4-80ad-515ecab76e8f"
+          },
+          "state": "executing",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.206Z",
+      "args": [
+        {
+          "id": "53f9b7c2-948f-51f4-80ad-515ecab76e8f",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/contact",
+            "value": "",
+            "id": "53f9b7c2-948f-51f4-80ad-515ecab76e8f"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.229Z",
+      "args": [
+        {
+          "id": "888c1820-ab54-58ce-b777-66c90fab8615",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "888c1820-ab54-58ce-b777-66c90fab8615"
+          },
+          "state": "executing",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.323Z",
+      "args": [
+        {
+          "id": "888c1820-ab54-58ce-b777-66c90fab8615",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "888c1820-ab54-58ce-b777-66c90fab8615"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.349Z",
+      "args": [
+        {
+          "id": "750b4166-5095-5984-81ed-3408430d6ab3",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/qa-side-ruta-inexistente",
+            "value": "",
+            "id": "750b4166-5095-5984-81ed-3408430d6ab3"
+          },
+          "state": "executing",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.498Z",
+      "args": [
+        {
+          "id": "750b4166-5095-5984-81ed-3408430d6ab3",
+          "callstackIndex": 0,
+          "command": {
+            "command": "open",
+            "target": "/qa-side-ruta-inexistente",
+            "value": "",
+            "id": "750b4166-5095-5984-81ed-3408430d6ab3"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.521Z",
+      "args": [
+        {
+          "id": "2bc7f366-6ff3-51ba-98f6-1cf687e4ba8d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//h1[contains(.,\"Esta ruleta\")]",
+            "value": "",
+            "id": "2bc7f366-6ff3-51ba-98f6-1cf687e4ba8d"
+          },
+          "state": "executing",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.561Z",
+      "args": [
+        {
+          "id": "2bc7f366-6ff3-51ba-98f6-1cf687e4ba8d",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "xpath=//h1[contains(.,\"Esta ruleta\")]",
+            "value": "",
+            "id": "2bc7f366-6ff3-51ba-98f6-1cf687e4ba8d"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.584Z",
+      "args": [
+        {
+          "id": "f26d967b-c2b7-51dc-8a89-45257a3930d6",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "history.back();",
+            "value": "",
+            "id": "f26d967b-c2b7-51dc-8a89-45257a3930d6"
+          },
+          "state": "executing",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.676Z",
+      "args": [
+        {
+          "id": "f26d967b-c2b7-51dc-8a89-45257a3930d6",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "history.back();",
+            "value": "",
+            "id": "f26d967b-c2b7-51dc-8a89-45257a3930d6"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.701Z",
+      "args": [
+        {
+          "id": "23497557-d8f6-5432-a5bb-78edd0471680",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "23497557-d8f6-5432-a5bb-78edd0471680"
+          },
+          "state": "executing",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.746Z",
+      "args": [
+        {
+          "id": "23497557-d8f6-5432-a5bb-78edd0471680",
+          "callstackIndex": 0,
+          "command": {
+            "command": "waitForElementVisible",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "23497557-d8f6-5432-a5bb-78edd0471680"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.778Z",
+      "args": [
+        {
+          "id": "4e090c8d-d91e-53cb-bd83-ec80ded88e11",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertElementPresent",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "4e090c8d-d91e-53cb-bd83-ec80ded88e11"
+          },
+          "state": "executing",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.832Z",
+      "args": [
+        {
+          "id": "4e090c8d-d91e-53cb-bd83-ec80ded88e11",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assertElementPresent",
+            "target": "css=input[placeholder=\"Tu nombre\"]",
+            "value": "",
+            "id": "4e090c8d-d91e-53cb-bd83-ec80ded88e11"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.857Z",
+      "args": [
+        {
+          "id": "293c3578-eeab-5ead-bd2c-da0e6f7410a8",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "293c3578-eeab-5ead-bd2c-da0e6f7410a8"
+          },
+          "state": "executing",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.886Z",
+      "args": [
+        {
+          "id": "293c3578-eeab-5ead-bd2c-da0e6f7410a8",
+          "callstackIndex": 0,
+          "command": {
+            "command": "executeScript",
+            "target": "return location.pathname;",
+            "value": "observedPath",
+            "id": "293c3578-eeab-5ead-bd2c-da0e6f7410a8"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.911Z",
+      "args": [
+        {
+          "id": "2e648c99-6cab-5382-bab2-a58f959999ac",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/contact",
+            "id": "2e648c99-6cab-5382-bab2-a58f959999ac"
+          },
+          "state": "executing",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onStepUpdate",
+      "timeUTC": "2026-11-29T21:47:01.936Z",
+      "args": [
+        {
+          "id": "2e648c99-6cab-5382-bab2-a58f959999ac",
+          "callstackIndex": 0,
+          "command": {
+            "command": "assert",
+            "target": "observedPath",
+            "value": "/contact",
+            "id": "2e648c99-6cab-5382-bab2-a58f959999ac"
+          },
+          "state": "passed",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e"
+        }
+      ]
+    },
+    {
+      "kind": "onPlayUpdate",
+      "timeUTC": "2026-11-29T21:47:02.029Z",
+      "args": [
+        {
+          "state": "finished",
+          "testID": "de47d992-48b2-5b2a-8ef6-43adb19a893e",
+          "intermediate": false
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "command": "open",
+      "target": "/contact",
+      "value": "",
+      "id": "53f9b7c2-948f-51f4-80ad-515ecab76e8f"
+    },
+    {
+      "command": "waitForElementVisible",
+      "target": "css=input[placeholder=\"Tu nombre\"]",
+      "value": "",
+      "id": "888c1820-ab54-58ce-b777-66c90fab8615"
+    },
+    {
+      "command": "open",
+      "target": "/qa-side-ruta-inexistente",
+      "value": "",
+      "id": "750b4166-5095-5984-81ed-3408430d6ab3"
+    },
+    {
+      "command": "waitForElementVisible",
+      "target": "xpath=//h1[contains(.,\"Esta ruleta\")]",
+      "value": "",
+      "id": "2bc7f366-6ff3-51ba-98f6-1cf687e4ba8d"
+    },
+    {
+      "command": "executeScript",
+      "target": "history.back();",
+      "value": "",
+      "id": "f26d967b-c2b7-51dc-8a89-45257a3930d6"
+    },
+    {
+      "command": "waitForElementVisible",
+      "target": "css=input[placeholder=\"Tu nombre\"]",
+      "value": "",
+      "id": "23497557-d8f6-5432-a5bb-78edd0471680"
+    },
+    {
+      "command": "assertElementPresent",
+      "target": "css=input[placeholder=\"Tu nombre\"]",
+      "value": "",
+      "id": "4e090c8d-d91e-53cb-bd83-ec80ded88e11"
+    },
+    {
+      "command": "executeScript",
+      "target": "return location.pathname;",
+      "value": "observedPath",
+      "id": "293c3578-eeab-5ead-bd2c-da0e6f7410a8"
+    },
+    {
+      "command": "assert",
+      "target": "observedPath",
+      "value": "/contact",
+      "id": "2e648c99-6cab-5382-bab2-a58f959999ac"
+    }
+  ],
+  "execution": "Actual Selenium IDE GUI PLAY button; native state and native playback events observed, never overwritten"
+}

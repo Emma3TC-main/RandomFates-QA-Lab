@@ -1,0 +1,99 @@
+{
+  "prior_candidates": [
+    {
+      "source_alias": "prior-json-01",
+      "sha256": "a98ec9c47664849cef18be2466edf303879083df807ffcbb25770d5a4d4e7f30",
+      "format": "Not an exported JSON result",
+      "template_syntax_present": true
+    },
+    {
+      "source_alias": "prior-json-02",
+      "sha256": "3a72166f4dbc247fa8f05b5a8df02c2b20cb02867924f457db6281ce2f095d82",
+      "format": "Not an exported JSON result",
+      "template_syntax_present": true
+    },
+    {
+      "source_alias": "prior-json-03",
+      "sha256": "cf3a323b47373c717ad6988bacba48377e514e1b9b3762a0339194a729f9798f",
+      "format": "Not an exported JSON result",
+      "template_syntax_present": true
+    },
+    {
+      "source_alias": "prior-json-04",
+      "sha256": "af51b9b19c8e7a524782c29fd3e1eaca189672206ddd6a7bcc1f5038708e7db6",
+      "format": "Not an exported JSON result",
+      "template_syntax_present": true
+    }
+  ],
+  "usable_prior_json_exports": 0,
+  "current_rules_comparison": [
+    {
+      "plugin_id": "10020",
+      "risk": "Medium",
+      "current_instances": 6,
+      "present_in_available_prior_json": null,
+      "interpretation": "UNKNOWN: no usable prior exported JSON baseline"
+    },
+    {
+      "plugin_id": "10021",
+      "risk": "Low",
+      "current_instances": 9,
+      "present_in_available_prior_json": null,
+      "interpretation": "UNKNOWN: no usable prior exported JSON baseline"
+    },
+    {
+      "plugin_id": "10027",
+      "risk": "Informational",
+      "current_instances": 27,
+      "present_in_available_prior_json": null,
+      "interpretation": "UNKNOWN: no usable prior exported JSON baseline"
+    },
+    {
+      "plugin_id": "10037",
+      "risk": "Low",
+      "current_instances": 9,
+      "present_in_available_prior_json": null,
+      "interpretation": "UNKNOWN: no usable prior exported JSON baseline"
+    },
+    {
+      "plugin_id": "10038",
+      "risk": "Medium",
+      "current_instances": 6,
+      "present_in_available_prior_json": null,
+      "interpretation": "UNKNOWN: no usable prior exported JSON baseline"
+    },
+    {
+      "plugin_id": "10096",
+      "risk": "Low",
+      "current_instances": 2,
+      "present_in_available_prior_json": null,
+      "interpretation": "UNKNOWN: no usable prior exported JSON baseline"
+    },
+    {
+      "plugin_id": "10098",
+      "risk": "Medium",
+      "current_instances": 9,
+      "present_in_available_prior_json": null,
+      "interpretation": "UNKNOWN: no usable prior exported JSON baseline"
+    },
+    {
+      "plugin_id": "10109",
+      "risk": "Informational",
+      "current_instances": 6,
+      "present_in_available_prior_json": null,
+      "interpretation": "UNKNOWN: no usable prior exported JSON baseline"
+    }
+  ],
+  "background_from_user": [
+    "Forwarded IP headers and rate limiting",
+    "Possible XSS and 403 responses",
+    "Vulnerable dependencies"
+  ],
+  "not_retested": [
+    "Rate-limit bypass",
+    "XSS exploitation",
+    "Dependency scan"
+  ],
+  "method": "Only report candidates inspected structurally; no prior sessions opened",
+  "limitation": "Previous campaign export not available in examined location; JSON candidates are report templates, not prior results."
+}

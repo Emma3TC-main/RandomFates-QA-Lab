@@ -1,0 +1,99 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "BB-API\\01-Lectura\\BB-API-011.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "http://127.0.0.1:13001/v1/raffles/[FIXTURE_FIXTURES_FOREIGNEXECUTION_RAFFLEID]",
+          "headers": {}
+        },
+        "response": {
+          "status": 403,
+          "statusText": "Forbidden",
+          "headers": {},
+          "url": "http://127.0.0.1/v1/raffles/[FIXTURE_FIXTURES_FOREIGNEXECUTION_RAFFLEID]",
+          "responseTime": 29,
+          "duration": 29,
+          "size": 105
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [
+          {
+            "uid": "DzQEu8Fy-gXz_LLJTpAiV",
+            "lhsExpr": "res.status",
+            "rhsExpr": "eq 403",
+            "rhsOperand": "403",
+            "operator": "eq",
+            "status": "pass"
+          },
+          {
+            "uid": "xdWiEagUwB3riaxvDiphn",
+            "lhsExpr": "res.body.success",
+            "rhsExpr": "isFalsy",
+            "rhsOperand": "",
+            "operator": "isFalsy",
+            "status": "pass"
+          },
+          {
+            "uid": "1gbTpz31akxLjjVvGcKZN",
+            "lhsExpr": "res.body.message",
+            "rhsExpr": "isString",
+            "rhsOperand": "",
+            "operator": "isString",
+            "status": "pass"
+          }
+        ],
+        "testResults": [
+          {
+            "description": "BB-API-011 | HTTP 403",
+            "status": "pass",
+            "uid": "kui-SZ527lDe3v1qY3v-d"
+          },
+          {
+            "description": "BB-API-011 | JSON y sobre de respuesta",
+            "status": "pass",
+            "uid": "eFJzwGV-nj07JJaKPf97Y"
+          },
+          {
+            "description": "BB-API-011 | Error funcional estructurado",
+            "status": "pass",
+            "uid": "jXR2F3YFxeDdWrOoiJPD3"
+          }
+        ],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 0.2996191,
+        "name": "BB-API-011 - Sorteo de otro propietario",
+        "suitename": "C:\\Users\\PC\\OneDrive\\Documentos\\bruno\\RandomFates Backend API\\BB-API\\01-Lectura\\BB-API-011",
+        "path": "BB-API\\01-Lectura\\BB-API-011.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 1,
+      "passedRequests": 1,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 3,
+      "passedAssertions": 3,
+      "failedAssertions": 0,
+      "totalTests": 3,
+      "passedTests": 3,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

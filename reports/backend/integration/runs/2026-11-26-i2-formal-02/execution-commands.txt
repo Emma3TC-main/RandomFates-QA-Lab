@@ -1,0 +1,15 @@
+npm ci
+qa/api/i2/run-i2.sh with I2_RUN_ID=2026-11-26-i2-formal-02
+node scripts/i2-db-guard.cjs
+docker compose --project-name randomfates-i2 ... config --quiet
+docker compose --project-name randomfates-i2 ... up -d --wait
+infra/i2/verify-ownership.sh
+npx prisma validate
+npx prisma generate
+npx prisma migrate deploy
+npx tsc -p tsconfig.json --noEmit
+npx tsc -p tsconfig.test.json --noEmit
+npx jest --config jest.integration.i2.config.cjs --ci --coverage
+
+Ellipses replace local file paths. Secret values were never command arguments or captured.
+

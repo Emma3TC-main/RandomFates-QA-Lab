@@ -1,0 +1,233 @@
+jest-haste-map: Haste module naming collision: Flot
+  The following files share their name; please adjust your hasteImpl:
+    * <rootDir>/docs/evidence/performance/jmeter/results/discarded/perf02-10h/dashboard/sbadmin2-1.0.7/bower_components/flot/package.json
+    * <rootDir>/docs/evidence/performance/jmeter/results/discarded/perf02-20h/dashboard/sbadmin2-1.0.7/bower_components/flot/package.json
+
+FAIL tests/i3/integration/concurrency-integrity.integration.spec.ts (10.989 s)
+  I3 dynamic concurrency, atomicity and integrity
+    ✕ I3-CON-EXE-001 rejects duplicate concurrent execution (850 ms)
+    ✕ I3-CON-RAF-001A keeps duplicate publish responses coherent (200 ms)
+    ✕ I3-CON-RAF-001C serializes publish against cancel (197 ms)
+    ✕ I3-CON-EXE-002 prevents SUCCESS result followed by cancellation (243 ms)
+    ✕ I3-CON-PAR-001-ADD blocks participant addition after execution snapshot (254 ms)
+    ✕ I3-CON-PAR-001-DELETE blocks participant deletion after execution snapshot (238 ms)
+    ✕ I3-CON-PRI-001 characterizes prize deletion during execution (245 ms)
+    ✕ I3-CON-PAY-001 preserves concurrent capture idempotency (180 ms)
+    ✕ I3-CON-LIM-001 enforces Free raffle maximum concurrently (113 ms)
+    ✕ I3-CON-LIM-002 enforces Free participant maximum concurrently (463 ms)
+    ✕ I3-CON-LIM-003 enforces monthly execution maximum concurrently (263 ms)
+    ✓ I3-ATO-EXE-001 rolls back the principal execution transaction (186 ms)
+    ✕ I3-ATO-EXE-002 remains consistent after a post-commit failure (175 ms)
+    ✓ I3-ATO-PAR-001 keeps the losing concurrent import atomic (113 ms)
+    ✓ I3-ATO-PAY-001 characterizes gateway failure after subscription creation (87 ms)
+    ✓ I3-INT-RES-001 validates a healthy persisted execution graph (214 ms)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-EXE-001 rejects duplicate concurrent execution
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      107 |     const pass = statuses.join(",") === "201,409" && final.executions.filter((execution) => execution.status === "SUCCESS").length === 1 && final.executions.filter((execution) => execution.resultId).length === 1;
+      108 |     writeCaseEvidence(caseId, { type: "AP", initial, requests: responses.map(responseEvidence), final, invariants: { oneAdmittedOneRejected: statuses.join(",") === "201,409", oneSuccessfulExecution: final.executions.filter((execution) => execution.status === "SUCCESS").length === 1, oneResult: final.executions.filter((execution) => execution.resultId).length === 1 }, verdict: pass ? "PASS" : "FAIL" });
+    > 109 |     expect(pass).toBe(true);
+          |                  ^
+      110 |   });
+      111 |
+      112 |   test("I3-CON-RAF-001A keeps duplicate publish responses coherent", async () => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:109:18)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-RAF-001A keeps duplicate publish responses coherent
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      134 |     const coherent = responses.every((response) => response.status === 200) && returnedDigests.every((digest) => digest === final.raffle?.publicTokenDigest);
+      135 |     writeCaseEvidence(caseId, { type: "CAR", initial, requests: responses.map(responseEvidence), returnedTokenDigests: returnedDigests, final, invariants: { everySuccessfulResponseMatchesPersistedToken: coherent }, verdict: coherent ? "PASS" : "FAIL" });
+    > 136 |     expect(coherent).toBe(true);
+          |                      ^
+      137 |   });
+      138 |
+      139 |   test("I3-CON-RAF-001C serializes publish against cancel", async () => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:136:22)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-RAF-001C serializes publish against cancel
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      160 |     const serialized = !(publish.status === 200 && cancel.status === 200);
+      161 |     writeCaseEvidence(caseId, { type: "AP/CAR", initial, requests: { publish: responseEvidence(publish), cancel: responseEvidence(cancel) }, final, invariants: { notTwoContradictorySuccesses: serialized }, verdict: serialized ? "PASS" : "FAIL" });
+    > 162 |     expect(serialized).toBe(true);
+          |                        ^
+      163 |   });
+      164 |
+      165 |   test("I3-CON-EXE-002 prevents SUCCESS result followed by cancellation", async () => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:162:24)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-EXE-002 prevents SUCCESS result followed by cancellation
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      186 |     const inconsistent = final.raffle?.state === "CANCELLED" && final.executions.some((item) => item.status === "SUCCESS" && item.resultId);
+      187 |     writeCaseEvidence(caseId, { type: "AP", initial, requests: { execution: responseEvidence(execution), cancel: responseEvidence(cancel) }, final, invariants: { noSuccessResultWithCancelledRaffle: !inconsistent }, verdict: inconsistent ? "FAIL" : "PASS" });
+    > 188 |     expect(inconsistent).toBe(false);
+          |                          ^
+      189 |   });
+      190 |
+      191 |   const participantRace = async (mode: "ADD" | "DELETE") => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:188:26)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-PAR-001-ADD blocks participant addition after execution snapshot
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      229 |   };
+      230 |
+    > 231 |   test("I3-CON-PAR-001-ADD blocks participant addition after execution snapshot", async () => { expect(await participantRace("ADD")).toBe(true); });
+          |                                                                                                                                      ^
+      232 |   test("I3-CON-PAR-001-DELETE blocks participant deletion after execution snapshot", async () => { expect(await participantRace("DELETE")).toBe(true); });
+      233 |
+      234 |   test("I3-CON-PRI-001 characterizes prize deletion during execution", async () => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:231:134)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-PAR-001-DELETE blocks participant deletion after execution snapshot
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      230 |
+      231 |   test("I3-CON-PAR-001-ADD blocks participant addition after execution snapshot", async () => { expect(await participantRace("ADD")).toBe(true); });
+    > 232 |   test("I3-CON-PAR-001-DELETE blocks participant deletion after execution snapshot", async () => { expect(await participantRace("DELETE")).toBe(true); });
+          |                                                                                                                                            ^
+      233 |
+      234 |   test("I3-CON-PRI-001 characterizes prize deletion during execution", async () => {
+      235 |     const caseId = "I3-CON-PRI-001";
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:232:140)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-PRI-001 characterizes prize deletion during execution
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      257 |     const safe = removal.status >= 400;
+      258 |     writeCaseEvidence(caseId, { type: "CAR", initial, requests: { removal: responseEvidence(removal), execution: responseEvidence(execution) }, final, invariants: { prizeMutationRejectedDuringExecution: safe, noPartialResultOnFailure: final.executions.every((item) => item.status !== "FAILED" || !item.resultId) }, verdict: safe ? "PASS" : "FAIL" });
+    > 259 |     expect(safe).toBe(true);
+          |                  ^
+      260 |   });
+      261 |
+      262 |   test("I3-CON-PAY-001 preserves concurrent capture idempotency", async () => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:259:18)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-PAY-001 preserves concurrent capture idempotency
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      289 |     const pass = responses.every((response) => response.status === 200) && audits === 1 && activeSubscriptions === 1 && explicitlyIdempotent;
+      290 |     writeCaseEvidence(caseId, { type: "AP", initial, requests: responses.map(responseEvidence), final, invariants: { oneApprovalAudit: audits === 1, oneActiveSubscription: activeSubscriptions === 1, oneRequestReportedAlreadyCaptured: explicitlyIdempotent }, verdict: pass ? "PASS" : "FAIL" });
+    > 291 |     expect(pass).toBe(true);
+          |                  ^
+      292 |   });
+      293 |
+      294 |   test("I3-CON-LIM-001 enforces Free raffle maximum concurrently", async () => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:291:18)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-LIM-001 enforces Free raffle maximum concurrently
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      311 |     const pass = finalCount <= 3 && responses.filter((response) => response.status === 201).length === 1;
+      312 |     writeCaseEvidence(caseId, { type: "AP", initial, requests: responses.map(responseEvidence), final: { userRaffles: finalCount }, invariants: { maximumThree: finalCount <= 3 }, verdict: pass ? "PASS" : "FAIL" });
+    > 313 |     expect(pass).toBe(true);
+          |                  ^
+      314 |   });
+      315 |
+      316 |   test("I3-CON-LIM-002 enforces Free participant maximum concurrently", async () => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:313:18)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-LIM-002 enforces Free participant maximum concurrently
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      333 |     const pass = finalCount <= 25 && responses.filter((response) => response.status === 201).length === 1;
+      334 |     writeCaseEvidence(caseId, { type: "AP", initial, requests: responses.map(responseEvidence), final: { activeParticipants: finalCount }, invariants: { maximumTwentyFive: finalCount <= 25 }, verdict: pass ? "PASS" : "FAIL" });
+    > 335 |     expect(pass).toBe(true);
+          |                  ^
+      336 |   });
+      337 |
+      338 |   test("I3-CON-LIM-003 enforces monthly execution maximum concurrently", async () => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:335:18)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-CON-LIM-003 enforces monthly execution maximum concurrently
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      360 |     const pass = totalUsage <= 5 && responses.filter((response) => response.status === 201).length === 1 && metrics.length === 1;
+      361 |     writeCaseEvidence(caseId, { type: "AP", initial, requests: responses.map(responseEvidence), final: { totalUsage, metricRows: metrics.length }, invariants: { maximumFive: totalUsage <= 5, oneMetricRow: metrics.length === 1 }, verdict: pass ? "PASS" : "FAIL" });
+    > 362 |     expect(pass).toBe(true);
+          |                  ^
+      363 |   });
+      364 |
+      365 |   test("I3-ATO-EXE-001 rolls back the principal execution transaction", async () => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:362:18)
+
+  ● I3 dynamic concurrency, atomicity and integrity › I3-ATO-EXE-002 remains consistent after a post-commit failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      401 |     const inconsistent = final.executions.some((execution) => execution.status === "FAILED" && execution.resultId) || (final.raffle?.state === "FINISHED" && final.executions.some((execution) => execution.status === "FAILED"));
+      402 |     writeCaseEvidence(caseId, { type: "AP/CAR", initial, faultInjection: { injected, point: "after transaction commit at ResultGenerated" }, requests: [responseEvidence(response)], final, invariants: { noFailedExecutionWithResult: !final.executions.some((execution) => execution.status === "FAILED" && execution.resultId), noFinishedRaffleWithFailedExecution: !(final.raffle?.state === "FINISHED" && final.executions.some((execution) => execution.status === "FAILED")) }, verdict: inconsistent ? "FAIL" : "PASS" });
+    > 403 |     expect(inconsistent).toBe(false);
+          |                          ^
+      404 |   });
+      405 |
+      406 |   test("I3-ATO-PAR-001 keeps the losing concurrent import atomic", async () => {
+
+      at Object.<anonymous> (tests/i3/integration/concurrency-integrity.integration.spec.ts:403:26)
+
+Test Suites: 1 failed, 1 total
+Tests:       12 failed, 4 passed, 16 total
+Snapshots:   0 total
+Time:        11.322 s
+Ran all test suites.

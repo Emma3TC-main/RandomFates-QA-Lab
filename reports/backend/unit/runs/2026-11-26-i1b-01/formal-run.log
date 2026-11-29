@@ -1,0 +1,19 @@
+PASS RandomFates backend I1-B tests/i1b/unit/shared/auth.middleware.spec.ts (5.317 s)
+PASS RandomFates backend I1-B tests/i1b/unit/infrastructure/security/jwt.service.spec.ts
+PASS RandomFates backend I1-B tests/i1b/unit/shared/admin-security.middleware.spec.ts
+-------------------------------|---------|----------|---------|---------|-------------------
+File                           | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------------------|---------|----------|---------|---------|-------------------
+All files                      |     100 |      100 |     100 |     100 |                   
+ infrastructure/security       |     100 |      100 |     100 |     100 |                   
+  jwt.service.ts               |     100 |      100 |     100 |     100 |                   
+ shared/middlewares            |     100 |      100 |     100 |     100 |                   
+  admin-security.middleware.ts |     100 |      100 |     100 |     100 |                   
+  auth.middleware.ts           |     100 |      100 |     100 |     100 |                   
+-------------------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 3 passed, 3 total
+Tests:       25 passed, 25 total
+Snapshots:   0 total
+Time:        7.578 s
+Ran all test suites.

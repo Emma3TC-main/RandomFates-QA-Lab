@@ -1,0 +1,88 @@
+{
+  "caseId": "I3-ATO-EXE-002",
+  "type": "AP/CAR",
+  "initial": {
+    "raffle": {
+      "id": "a2ae5daf-f345-422a-ab3d-592ccbcbe32b",
+      "state": "DRAFT",
+      "metrics": {
+        "executions": 0,
+        "participants": 0
+      },
+      "publicTokenDigest": null
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": []
+  },
+  "faultInjection": {
+    "injected": true,
+    "point": "after transaction commit at ResultGenerated"
+  },
+  "requests": [
+    {
+      "status": 500,
+      "body": {
+        "success": false,
+        "message": "I3 controlled post-commit failure",
+        "error": {
+          "code": "INTERNAL_SERVER_ERROR",
+          "details": {}
+        }
+      }
+    }
+  ],
+  "final": {
+    "raffle": {
+      "id": "a2ae5daf-f345-422a-ab3d-592ccbcbe32b",
+      "state": "FINISHED",
+      "metrics": {
+        "prizes": 2,
+        "winners": 2,
+        "seedHash": "38c48fb5854a7ec03fb6b14b7dbd58f8ca6a2ece97b6db5f4d82c8b74f5a787b",
+        "participants": 3,
+        "fairnessPolicy": {
+          "recentWinnerWindow": 0,
+          "excludeRecentWinners": false
+        },
+        "lastExecutionId": "8dc6cd0d-db3a-4be8-b5b9-91677ec32476",
+        "randomEngineVersion": "UNIFORM_CRYPTO_SHUFFLE_V2"
+      },
+      "publicTokenDigest": null
+    },
+    "participantsActive": 3,
+    "prizes": 2,
+    "executions": [
+      {
+        "id": "8dc6cd0d-db3a-4be8-b5b9-91677ec32476",
+        "status": "FAILED",
+        "seedHash": "38c48fb5854a7ec03fb6b14b7dbd58f8ca6a2ece97b6db5f4d82c8b74f5a787b",
+        "finishedAt": {},
+        "durationMs": 32,
+        "resultId": "9858b0a2-a457-4a79-9e12-34a530a46b85",
+        "verificationHash": "48cfed4832a3d9097394445f53676437e17ecf8b2ed0451e49a28633f0682303",
+        "winners": [
+          {
+            "participantId": "86cdd79b-7665-41ca-b854-4396bc0ced58",
+            "prizeId": "e6188114-fe71-4218-a089-db36cf23468f",
+            "position": 1
+          },
+          {
+            "participantId": "0afc44e9-d61a-47f7-b1ee-d44853547cac",
+            "prizeId": "e90ffad6-c17a-4446-bb4e-7c9269d994bf",
+            "position": 2
+          }
+        ],
+        "events": [
+          "ExecutionFailed",
+          "ExecutionStarted"
+        ]
+      }
+    ]
+  },
+  "invariants": {
+    "noFailedExecutionWithResult": false,
+    "noFinishedRaffleWithFailedExecution": false
+  },
+  "verdict": "FAIL"
+}

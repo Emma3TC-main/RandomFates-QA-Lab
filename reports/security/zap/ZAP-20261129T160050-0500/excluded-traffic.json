@@ -1,0 +1,12 @@
+{
+  "virtual_tree_nodes": 12,
+  "out_of_context": [
+    {
+      "history_id": "1",
+      "origin": "http://clients2.google.com",
+      "method": "GET",
+      "status": 200,
+      "reason": "Automatic Chrome background clock request before CDP attachment; outside context, not passively assessed; query withheld"
+    }
+  ]
+}
